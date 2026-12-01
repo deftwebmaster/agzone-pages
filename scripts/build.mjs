@@ -191,13 +191,14 @@ function loadContent() {
 }
 
 function chrome() {
-  const html = fs.readFileSync(path.join(root, 'products/stainless-steel-aquascaping-tool-set/index.html'), 'utf8');
+  const html = fs.readFileSync(path.join(root, 'products/index.html'), 'utf8');
   const start = html.indexOf('<a class="skip-link"');
   const main = html.indexOf('<main');
   const afterMain = html.indexOf('</main>') + '</main>'.length;
   const end = html.lastIndexOf('</body>');
-  if (start < 0 || main < 0 || end < 0) throw new Error('Could not read the shared page chrome from the product template.');
-  return { before: html.slice(start, main), after: html.slice(afterMain, end) };
+  if (start < 0 || main < 0 || end < 0) throw new Error('Could not read the shared page chrome from the catalog.');
+  const forDetailPage = (fragment) => fragment.replace(/\b(href|src|action)="\.\.\//g, '$1="../../');
+  return { before: forDetailPage(html.slice(start, main)), after: forDetailPage(html.slice(afterMain, end)) };
 }
 
 function page({ title, description, canonicalPath, ogType, image, imageAlt, preload, bodyAttrs, main, jsonLd }) {
@@ -309,6 +310,13 @@ function guidePage(guide) {
   });
 }
 
+function productLinks(products, prefix, summaries = false) {
+  return products.map((product) => {
+    const summary = summaries ? ` — ${esc(product.summary)}` : '';
+    return `<li><a href="${prefix}products/${product.slug}/">${esc(product.name)}</a>${summary}</li>`;
+  }).join('');
+}
+
 function categoryPage(category, catalog, credits) {
   const og = ogFor(category.photo, category.photoAlt);
   const credit = (credits.images || []).find((item) => item.file === category.photo);
@@ -319,7 +327,7 @@ function categoryPage(category, catalog, credits) {
     ? `<img src="../../assets/images/photos/${category.photo}-1200.webp" srcset="../../assets/images/photos/${category.photo}-480.webp 480w, ../../assets/images/photos/${category.photo}-800.webp 800w, ../../assets/images/photos/${category.photo}-1200.webp 1200w" sizes="100vw" alt="" fetchpriority="high" decoding="async">`
     : '';
   const creditHtml = credit ? `<p class="page-header__credit">Photo: ${esc(credit.author)}, ${esc(credit.license)}</p>` : '';
-  const noscript = products.map((product) => `<li><a href="../../products/${product.slug}/">${esc(product.name)}</a> — ${esc(product.summary)}</li>`).join('');
+  const noscript = productLinks(products, '../../', true);
   const pager = others.map((item) => `<li><a href="../../categories/${item.id}/">${item.photo ? `<img src="../../assets/images/photos/${item.photo}-thumb.webp" alt="" width="52" height="52" loading="lazy">` : ''}${esc(item.name)}</a></li>`).join('');
   return page({
     title,
@@ -395,6 +403,21 @@ function publishPages(data) {
   return written;
 }
 
+function updateCatalogFallbacks(catalog) {
+  const update = (file, links) => {
+    const html = fs.readFileSync(file, 'utf8');
+    writeIfChanged(file, html.replace(
+      /(<!-- catalog-links -->)[\s\S]*?(<!-- \/catalog-links -->)/,
+      () => `<!-- catalog-links --><ul>${links}</ul><!-- /catalog-links -->`
+    ));
+  };
+  update(path.join(root, 'products/index.html'), productLinks(catalog.products, '../'));
+  for (const category of catalog.categories) {
+    const products = catalog.products.filter((product) => product.category === category.id);
+    update(path.join(root, 'categories', category.id, 'index.html'), productLinks(products, '../../', true));
+  }
+}
+
 function prune(dir, valid) {
   const folder = path.join(root, dir);
   if (!fs.existsSync(folder)) return;
@@ -409,7 +432,13 @@ function prune(dir, valid) {
 
 function updateSitemap(data) {
   const file = path.join(root, 'sitemap.xml');
-  let xml = fs.readFileSync(file, 'utf8');
+  let xml = fs.readFileSync(file, 'utf8')
+    .split('\n')
+    .filter((line) => {
+      const route = line.match(/<loc>https:\/\/aquagearzone\.com\/(products|categories|guides)\/([a-z0-9-]+)\/<\/loc>/);
+      return !route || fs.existsSync(path.join(root, route[1], route[2], 'index.html'));
+    })
+    .join('\n');
   const lastmod = data.catalog.updated || new Date().toISOString().slice(0, 10);
   const add = (loc, changefreq, priority) => {
     if (xml.includes(`<loc>${loc}</loc>`)) return;
@@ -428,6 +457,7 @@ const dataChanged = [
   writeIfChanged(path.join(root, 'data/guides.json'), `${JSON.stringify(data.guides, null, 2)}\n`)
 ].filter(Boolean).length;
 const pages = publishPages(data);
+updateCatalogFallbacks(data.catalog);
 prune('products', new Set(data.catalog.products.map((product) => product.slug)));
 prune('guides', new Set(data.guides.guides.map((guide) => guide.slug)));
 prune('categories', new Set(data.catalog.categories.map((category) => category.id)));

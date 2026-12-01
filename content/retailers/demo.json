@@ -1,9 +1,0 @@
-{
-  "position": 0,
-  "id": "demo",
-  "name": "Demo retailer",
-  "website": null,
-  "affiliateProgram": null,
-  "status": "demo",
-  "note": "Placeholder used throughout the prototype. Replace with a real retailer record per product."
-}

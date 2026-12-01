@@ -8,7 +8,7 @@ const output = join(root, 'dist');
 const publicPaths = [
   '404.html', 'index.html', 'robots.txt', 'site.webmanifest', 'sitemap.xml',
   'about', 'affiliate-disclosure', 'assets', 'categories', 'contact', 'data',
-  'guides', 'image-credits', 'privacy', 'products', 'retailer-preview', 'terms'
+  'guides', 'image-credits', 'privacy', 'products', 'terms'
 ];
 
 rmSync(output, { recursive: true, force: true });

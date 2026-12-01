@@ -87,7 +87,7 @@ content:
         type: reference
         options: { collection: guides, multiple: true, value: '{fields.slug}', label: '{fields.title}' }
       - { name: tags, type: string, list: true }
-      - { name: demo, label: Demonstration listing, type: boolean, default: true }
+      - { name: demo, label: Demonstration listing, type: boolean, default: false }
 
   - name: guides
     label: Guides

@@ -14,8 +14,7 @@ const pages = {
   category: () => import('./pages/category.js'),
   product: () => import('./pages/product.js'),
   guides: () => import('./pages/guides.js'),
-  guide: () => import('./pages/guide.js'),
-  'retailer-preview': () => import('./pages/retailer-preview.js')
+  guide: () => import('./pages/guide.js')
 };
 
 initHeader();

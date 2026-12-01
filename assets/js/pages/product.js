@@ -180,27 +180,22 @@ function galleryHTML(images) {
 }
 
 function buyBox(p, catalog) {
-  const offers = p.offers?.length ? p.offers : [{ retailer: 'demo', url: null, affiliate: false }];
-  const anyAffiliate = offers.some((o) => o.url && o.affiliate);
-  const anyDemo = offers.some((o) => !o.url);
+  const offers = (p.offers || []).filter((offer) => offer.url);
+  const anyAffiliate = offers.some((offer) => offer.affiliate);
   const rows = offers.map((o) => {
     const r = catalog.retailerById.get(o.retailer) || { name: o.retailer };
     const common = `data-track="outbound" data-product-id="${esc(p.id)}" data-product-name="${esc(p.name)}" data-retailer="${esc(r.name)}"`;
-    const link = o.url
-      ? `<a class="btn btn--primary btn--block" href="${esc(o.url)}" target="_blank" rel="${o.affiliate ? 'sponsored ' : ''}noopener noreferrer" ${common}>View at ${esc(r.name)} ${icons.external}<span class="sr-only"> (opens in a new tab)</span></a>`
-      : `<a class="btn btn--primary btn--block" href="${url('retailer-preview/')}?product=${encodeURIComponent(p.slug)}" rel="nofollow" ${common} data-demo="true">View at Retailer ${icons.arrow}</a>`;
     return `<div class="offer">
-      <div class="offer__retailer"><span>Retailer: <strong>${esc(o.url ? r.name : 'Not yet linked (demo)')}</strong></span><span>Price shown at retailer</span></div>
-      ${link}
+      <div class="offer__retailer"><span>Retailer: <strong>${esc(r.name)}</strong></span><span>Price shown at retailer</span></div>
+      <a class="btn btn--primary btn--block" href="${esc(o.url)}" target="_blank" rel="${o.affiliate ? 'sponsored ' : ''}noopener noreferrer" ${common}>View at ${esc(r.name)} ${icons.external}<span class="sr-only"> (opens in a new tab)</span></a>
     </div>`;
   }).join('');
 
   return `<section class="buy-box" id="where-to-buy" aria-labelledby="buy-title">
-    <div class="buy-box__head"><h2 id="buy-title">Where to buy</h2>${anyDemo ? '<span class="pill pill--demo">Demo link</span>' : ''}</div>
+    <div class="buy-box__head"><h2 id="buy-title">Where to buy</h2></div>
     ${anyAffiliate ? `<p class="buy-box__note">Affiliate disclosure: we may earn a commission if you buy through this link, at no extra cost to you. <a href="${url('affiliate-disclosure/')}">How this works</a>.</p>` : ''}
-    ${rows}
+    ${rows || '<p class="buy-box__note">Retailer links are currently unavailable for this product.</p>'}
     <p class="buy-box__note"><strong>AquaGearZone doesn't sell products or take orders.</strong> Purchases, current pricing, shipping and returns are handled entirely on the retailer's website.</p>
-    ${anyDemo ? '<p class="buy-box__note">Prototype: no retailer has been connected to this listing. The button opens a preview page instead of a store.</p>' : ''}
   </section>`;
 }
 

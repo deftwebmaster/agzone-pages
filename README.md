@@ -1,4 +1,4 @@
-# AquaGearZone.com — prototype (work in progress)
+# AquaGearZone.com
 
 Static HTML/CSS/vanilla JS site. Upload the folder to any web host (domain root or a sub-folder).
 Local preview: `python3 -m http.server 8765` in this folder, then open http://127.0.0.1:8765/.
@@ -7,7 +7,7 @@ After changing content in Pages CMS, run `node scripts/build.mjs` first so the p
 ## Structure
 - `index.html`, `products/`, `products/<slug>/`, `categories/<id>/`, `guides/`, `about/`, policy pages, `404.html`
 - `content/` — source files edited in Pages CMS (products, categories, guides, and the rest)
-- `data/products.json` — published catalog (products, categories, setups, retailers). Includes manufacturer-sourced Hygger listings and clearly marked demonstrations
+- `data/products.json` — published catalog (products, categories, setups, retailers). Includes manufacturer-sourced Hygger listings
 - `data/guides.json` — published guide metadata and article HTML; `data/image-credits.json` — photo licences (Wikimedia Commons)
 - `assets/css/main.css` — design system; `assets/js/main.js` + `modules/` + `pages/` — ES modules
 - `assets/js/config.js` — GA4 ID placeholder (empty = analytics disabled) and consent settings
