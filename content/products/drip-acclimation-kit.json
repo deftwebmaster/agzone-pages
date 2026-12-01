@@ -1,0 +1,74 @@
+{
+  "position": 11,
+  "id": "agz-0012",
+  "slug": "drip-acclimation-kit",
+  "name": "Drip Acclimation Kit with Flow Control Valve",
+  "brand": "Shoalwater",
+  "category": "shrimp-tank-essentials",
+  "setups": [
+    "shrimp"
+  ],
+  "featured": false,
+  "summary": "Slowly blend tank water into a shipping bag or container before introducing shrimp.",
+  "description": "Drip acclimation gradually mixes your tank water with the water new shrimp arrived in, so they adjust to differences in temperature and water chemistry over time rather than all at once. This kit includes tubing, an adjustable valve to set a slow drip rate, and a clip to hold the tubing on the tank rim.",
+  "features": [
+    "Adjustable flow valve for a slow, steady drip",
+    "Clip holds tubing on the tank edge",
+    "Flexible airline-style tubing"
+  ],
+  "specs": [
+    {
+      "name": "Tubing length",
+      "value": "3 m (10 ft)"
+    },
+    {
+      "name": "Tubing size",
+      "value": "4 mm (3/16 in)"
+    },
+    {
+      "name": "Includes",
+      "value": "Flow valve, rim clip"
+    }
+  ],
+  "tankSize": {
+    "minGallons": 1,
+    "maxGallons": 100,
+    "note": "Works with any tank; use a clean container below the tank."
+  },
+  "suitableFor": [
+    "Adding new shrimp",
+    "Moving shrimp between tanks with different water"
+  ],
+  "pros": [
+    "Simple and reusable",
+    "Fine control of drip rate",
+    "Useful for snails and fish too"
+  ],
+  "limitations": [
+    "Needs a clean container placed lower than the tank",
+    "Requires supervision so the container does not overflow",
+    "Siphon must be started by hand"
+  ],
+  "image": {
+    "src": "assets/images/products/drip-acclimation-kit.svg",
+    "alt": "Illustration of coiled clear tubing with a blue flow valve and a water drip"
+  },
+  "gallery": [],
+  "offers": [
+    {
+      "retailer": "demo",
+      "url": null,
+      "affiliate": false,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [
+    "5-gallon-shrimp-tank-equipment"
+  ],
+  "tags": [
+    "acclimation",
+    "drip",
+    "new shrimp"
+  ],
+  "demo": true
+}

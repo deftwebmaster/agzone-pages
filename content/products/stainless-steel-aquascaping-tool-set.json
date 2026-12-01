@@ -1,0 +1,119 @@
+{
+  "position": 0,
+  "id": "agz-0001",
+  "slug": "stainless-steel-aquascaping-tool-set",
+  "name": "Stainless Steel Aquascaping Tool Set, 5-Piece",
+  "brand": "Mossline",
+  "category": "aquascaping-tools",
+  "setups": [
+    "planted",
+    "nano",
+    "shrimp"
+  ],
+  "featured": true,
+  "summary": "Two tweezers, two scissors and a substrate spatula in a roll-up case — the core kit for planting and trimming.",
+  "description": "A five-piece set covering the jobs you do most often in a planted aquarium: placing stems and small plants, trimming carpets and stem groups, and shaping substrate. Each tool is roughly 25–27 cm long, which reaches the bottom of typical nano and medium-sized tanks while keeping your hand out of the water. The set stores in a zip-up roll case so the tips stay protected between maintenance sessions.",
+  "features": [
+    "Straight tweezers (27 cm) for planting stems, pushing roots into substrate and placing moss",
+    "Curved tweezers (27 cm) for working around hardscape and reaching behind rocks and wood",
+    "Wave scissors (25 cm) for cutting stem plants and thinning dense growth",
+    "Curved scissors (25 cm) with a downward bend for trimming carpets close to the substrate",
+    "Flat substrate spatula (25 cm) for smoothing slopes and terraces",
+    "Brushed stainless steel finish and a zip-up storage case with elastic loops"
+  ],
+  "specs": [
+    {
+      "name": "Pieces",
+      "value": "5 (2 tweezers, 2 scissors, 1 spatula)"
+    },
+    {
+      "name": "Material",
+      "value": "Stainless steel"
+    },
+    {
+      "name": "Tweezer length",
+      "value": "27 cm (10.6 in)"
+    },
+    {
+      "name": "Scissor length",
+      "value": "25 cm (9.8 in)"
+    },
+    {
+      "name": "Spatula length",
+      "value": "25 cm (9.8 in)"
+    },
+    {
+      "name": "Finish",
+      "value": "Brushed"
+    },
+    {
+      "name": "Storage",
+      "value": "Zip-up roll case with elastic loops"
+    }
+  ],
+  "tankSize": {
+    "minGallons": 3,
+    "maxGallons": 40,
+    "note": "Comfortable for tanks up to about 30 cm (12 in) deep. Deeper tanks benefit from 38 cm or longer tools."
+  },
+  "suitableFor": [
+    "Planting a new nano or medium aquascape",
+    "Routine trimming of stem plants and carpets",
+    "Shrimp tanks where you want to rearrange moss and plants without netting animals",
+    "Smoothing and re-sloping substrate after maintenance"
+  ],
+  "pros": [
+    "Covers planting, trimming and substrate work in one set",
+    "Lengths suit the most common nano and medium tank depths",
+    "Curved scissors make carpet trimming more practical than straight blades",
+    "Roll case protects tips and keeps the set together"
+  ],
+  "limitations": [
+    "27 cm tweezers are short for tanks deeper than about 30 cm",
+    "Stainless steel can still spot or tarnish if stored wet — rinse and dry after use",
+    "Tweezer tips are sharp; work slowly around shrimp and fish",
+    "No spring scissors included for very fine carpet work"
+  ],
+  "image": {
+    "src": "assets/images/products/stainless-steel-aquascaping-tool-set.svg",
+    "alt": "Illustration of a five-piece aquascaping tool set: two tweezers, two scissors and a spatula on a navy roll-up case"
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/stainless-steel-aquascaping-tool-set-tweezers.svg",
+      "alt": "Illustration comparing straight and curved tweezer tips",
+      "caption": "Straight and curved tweezer tips (illustration)"
+    },
+    {
+      "src": "assets/images/products/stainless-steel-aquascaping-tool-set-scissors.svg",
+      "alt": "Illustration comparing wave-edged and curved scissor blades",
+      "caption": "Wave and curved scissor blades (illustration)"
+    },
+    {
+      "photo": "planting-anubias-tweezers",
+      "alt": "An aquascaper planting Anubias on driftwood with long tweezers",
+      "caption": "Tweezers in use in a planted aquarium. Context photo — not the listed product."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "demo",
+      "url": null,
+      "affiliate": false,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [
+    "choosing-aquascaping-tools",
+    "5-gallon-shrimp-tank-equipment"
+  ],
+  "tags": [
+    "tweezers",
+    "scissors",
+    "spatula",
+    "planting",
+    "trimming",
+    "aquascape"
+  ],
+  "demo": true
+}

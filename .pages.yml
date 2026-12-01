@@ -1,0 +1,191 @@
+media:
+  input: assets/images
+  output: /assets/images
+
+components:
+  position:
+    type: number
+  slug:
+    type: string
+    required: true
+    description: Use lowercase letters, numbers and hyphens.
+  name:
+    type: string
+    required: true
+
+content:
+  - name: products
+    label: Products
+    type: collection
+    path: content/products
+    format: json
+    filename: '{fields.slug}.json'
+    view:
+      primary: name
+      fields: [name, category, demo]
+    fields:
+      - { name: position, component: position }
+      - { name: id, label: Product ID, component: name }
+      - { name: slug, component: slug }
+      - { name: name, component: name }
+      - { name: brand, component: name }
+      - name: category
+        type: reference
+        required: true
+        options: { collection: categories, value: '{fields.id}', label: '{fields.name}' }
+      - name: setups
+        type: reference
+        options: { collection: setups, multiple: true, value: '{fields.id}', label: '{fields.name}' }
+      - { name: featured, type: boolean }
+      - { name: summary, type: text, required: true }
+      - { name: description, type: text, required: true }
+      - { name: features, type: string, list: true }
+      - name: specs
+        type: object
+        list: true
+        fields:
+          - { name: name, component: name }
+          - { name: value, type: string }
+      - name: tankSize
+        label: Tank size
+        type: object
+        fields:
+          - { name: minGallons, label: Minimum gallons, type: number }
+          - { name: maxGallons, label: Maximum gallons, type: number }
+          - { name: note, type: string }
+      - { name: suitableFor, label: Suitable for, type: string, list: true }
+      - { name: pros, type: string, list: true }
+      - { name: limitations, type: string, list: true }
+      - name: image
+        type: object
+        fields:
+          - { name: src, label: Image, type: image, required: true }
+          - { name: alt, label: Alt text, type: string, required: true }
+      - name: gallery
+        type: object
+        list: true
+        fields:
+          - { name: photo, label: Existing photo ID, type: string }
+          - { name: src, label: Uploaded image, type: image }
+          - { name: alt, label: Alt text, type: string }
+          - { name: caption, type: string }
+      - name: offers
+        type: object
+        list: true
+        fields:
+          - name: retailer
+            type: reference
+            required: true
+            options: { collection: retailers, value: '{fields.id}', label: '{fields.name}' }
+          - { name: url, label: URL, type: string }
+          - { name: affiliate, type: boolean }
+          - { name: lastChecked, label: Last checked, type: date }
+      - name: relatedGuides
+        label: Related guides
+        type: reference
+        options: { collection: guides, multiple: true, value: '{fields.slug}', label: '{fields.title}' }
+      - { name: tags, type: string, list: true }
+      - { name: demo, label: Demonstration listing, type: boolean, default: true }
+
+  - name: guides
+    label: Guides
+    type: collection
+    path: content/guides
+    format: json
+    filename: '{fields.slug}.json'
+    view:
+      primary: title
+      fields: [title, topic, published]
+    fields:
+      - { name: position, component: position }
+      - { name: slug, component: slug }
+      - { name: title, component: name }
+      - { name: shortTitle, label: Short title, type: string }
+      - { name: description, type: text, required: true }
+      - name: topic
+        type: reference
+        required: true
+        options: { collection: topics, value: '{fields.id}', label: '{fields.name}' }
+      - { name: type, type: string }
+      - { name: photo, label: Existing photo ID, type: string }
+      - { name: photoAlt, label: Photo alt text, type: string }
+      - { name: cover, label: Uploaded cover, type: image }
+      - { name: readingMinutes, label: Reading time in minutes, type: number }
+      - { name: published, type: date }
+      - { name: updated, type: date }
+      - { name: featured, type: boolean }
+      - name: relatedProducts
+        label: Related products
+        type: reference
+        options: { collection: products, multiple: true, value: '{fields.slug}', label: '{fields.name}' }
+      - name: body
+        label: Article HTML
+        type: code
+        options: { format: html }
+
+  - name: categories
+    label: Categories
+    type: collection
+    path: content/categories
+    format: json
+    filename: '{fields.id}.json'
+    view: { primary: name }
+    fields:
+      - { name: position, component: position }
+      - { name: id, label: Category ID, component: slug }
+      - { name: name, component: name }
+      - { name: shortName, label: Short name, type: string }
+      - { name: tagline, type: string }
+      - { name: description, type: text, required: true }
+      - { name: intro, label: Introduction, type: text }
+      - { name: photo, label: Existing photo ID, type: string }
+      - { name: photoAlt, label: Photo alt text, type: string }
+
+  - name: setups
+    label: Setups
+    type: collection
+    path: content/setups
+    format: json
+    filename: '{fields.id}.json'
+    view: { primary: name }
+    fields:
+      - { name: position, component: position }
+      - { name: id, label: Setup ID, component: slug }
+      - { name: name, component: name }
+
+  - name: retailers
+    label: Retailers
+    type: collection
+    path: content/retailers
+    format: json
+    filename: '{fields.id}.json'
+    view: { primary: name }
+    fields:
+      - { name: position, component: position }
+      - { name: id, label: Retailer ID, component: slug }
+      - { name: name, component: name }
+      - { name: website, type: string }
+      - { name: affiliateProgram, label: Affiliate program, type: string }
+      - { name: status, type: string }
+      - { name: note, type: text }
+
+  - name: topics
+    label: Guide topics
+    type: collection
+    path: content/topics
+    format: json
+    filename: '{fields.id}.json'
+    view: { primary: name }
+    fields:
+      - { name: position, component: position }
+      - { name: id, label: Topic ID, component: slug }
+      - { name: name, component: name }
+
+  - name: catalog
+    label: Catalog settings
+    type: file
+    path: content/catalog.json
+    fields:
+      - { name: schemaVersion, label: Schema version, type: number, required: true }
+      - { name: updated, type: date }
+      - { name: notice, type: text }

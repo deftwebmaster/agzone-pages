@@ -1,0 +1,93 @@
+{
+  "position": 5,
+  "id": "agz-0006",
+  "slug": "rimless-low-iron-nano-aquarium-5-gallon",
+  "name": "Rimless Low-Iron Nano Aquarium, 5 Gallon",
+  "brand": "Fernbank Aquatics",
+  "category": "nano-aquariums",
+  "setups": [
+    "nano",
+    "shrimp",
+    "planted"
+  ],
+  "featured": true,
+  "summary": "Clear low-iron glass and polished edges in a popular 36 cm footprint.",
+  "description": "A rimless 5-gallon aquarium made from low-iron glass, which has less of the green tint found in standard float glass. The 36 × 22 cm footprint fits many desks and shelves and is a common size for shrimp tanks and small aquascapes. Like all rimless tanks, it should sit on a flat, level surface with the included leveling mat.",
+  "features": [
+    "Low-iron glass for a clearer view",
+    "Polished edges and clear silicone seams",
+    "Popular 36 cm footprint with many compatible accessories",
+    "Leveling mat included"
+  ],
+  "specs": [
+    {
+      "name": "Volume",
+      "value": "Approx. 5.4 US gal (20.6 L)"
+    },
+    {
+      "name": "Dimensions",
+      "value": "36 × 22 × 26 cm (14.2 × 8.7 × 10.2 in)"
+    },
+    {
+      "name": "Glass",
+      "value": "Low-iron, 5 mm"
+    },
+    {
+      "name": "Edges",
+      "value": "Polished"
+    },
+    {
+      "name": "Included",
+      "value": "Leveling mat"
+    }
+  ],
+  "tankSize": {
+    "minGallons": 5,
+    "maxGallons": 5,
+    "note": "Fits lids and lights designed for 36 cm tanks."
+  },
+  "suitableFor": [
+    "Shrimp tanks",
+    "Nano aquascapes",
+    "Desk aquariums"
+  ],
+  "pros": [
+    "Clearer glass than standard float glass",
+    "Common size makes finding lids and lights easy",
+    "Clean rimless look for aquascaping"
+  ],
+  "limitations": [
+    "Rimless tanks need a flat, level surface and the mat",
+    "No lid included — evaporation and jumping need separate solutions",
+    "Glass and water together weigh roughly 25 kg (55 lb) when filled; confirm furniture can support it"
+  ],
+  "image": {
+    "src": "assets/images/products/rimless-low-iron-nano-aquarium-5-gallon.svg",
+    "alt": "Illustration of a clear rimless glass aquarium with substrate and plants on a leveling mat"
+  },
+  "gallery": [
+    {
+      "photo": "nano-tank-boraras",
+      "alt": "A small planted aquarium with grassy plants, a stone and tiny red fish",
+      "caption": "Example planted nano tank. Context photo — not the listed product."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "demo",
+      "url": null,
+      "affiliate": false,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [
+    "5-gallon-shrimp-tank-equipment"
+  ],
+  "tags": [
+    "tank",
+    "rimless",
+    "5 gallon",
+    "low iron"
+  ],
+  "demo": true
+}

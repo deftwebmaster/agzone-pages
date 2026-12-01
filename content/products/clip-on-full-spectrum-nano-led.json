@@ -1,0 +1,93 @@
+{
+  "position": 18,
+  "id": "agz-0019",
+  "slug": "clip-on-full-spectrum-nano-led",
+  "name": "Clip-On Full-Spectrum Nano LED",
+  "brand": "Lumora",
+  "category": "lighting-equipment",
+  "setups": [
+    "planted",
+    "nano",
+    "shrimp"
+  ],
+  "featured": true,
+  "summary": "Gooseneck LED with dimming and a built-in timer for rimless tanks.",
+  "description": "A compact clip-on LED designed for rimless nano tanks. The gooseneck arm lets you angle light across the layout, and the built-in timer handles a consistent photoperiod without a separate plug timer. Ten dimming levels help match the light to low or medium light plants and reduce the risk of algae in a new tank.",
+  "features": [
+    "Full-spectrum white with red and blue LEDs",
+    "10 dimming levels",
+    "Built-in 6/8/10-hour timer",
+    "Gooseneck arm and padded clamp"
+  ],
+  "specs": [
+    {
+      "name": "Power",
+      "value": "10 W"
+    },
+    {
+      "name": "Colour temperature",
+      "value": "Approx. 6500 K"
+    },
+    {
+      "name": "Dimming",
+      "value": "10 levels"
+    },
+    {
+      "name": "Timer",
+      "value": "6, 8 or 10 hours"
+    },
+    {
+      "name": "Clamp fits glass",
+      "value": "Up to 10 mm"
+    }
+  ],
+  "tankSize": {
+    "minGallons": 2,
+    "maxGallons": 10,
+    "note": "Best for tanks up to about 40 cm long."
+  },
+  "suitableFor": [
+    "Planted nano tanks",
+    "Shrimp tanks",
+    "Rimless tanks without a hood"
+  ],
+  "pros": [
+    "Built-in timer",
+    "Dimming helps control algae",
+    "Adjustable angle"
+  ],
+  "limitations": [
+    "Single light covers a limited footprint",
+    "Clamp is visible on the tank edge",
+    "Not intended for high-light carpeting setups"
+  ],
+  "image": {
+    "src": "assets/images/products/clip-on-full-spectrum-nano-led.svg",
+    "alt": "Illustration of a clip-on LED light with a gooseneck arm and a soft cone of light"
+  },
+  "gallery": [
+    {
+      "photo": "nano-aquascape-led",
+      "alt": "A small aquascape lit by an LED bar",
+      "caption": "Example lit nano aquascape. Context photo — not the listed product."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "demo",
+      "url": null,
+      "affiliate": false,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [
+    "5-gallon-shrimp-tank-equipment"
+  ],
+  "tags": [
+    "light",
+    "led",
+    "clip on",
+    "timer"
+  ],
+  "demo": true
+}

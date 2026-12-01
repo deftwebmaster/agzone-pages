@@ -1,0 +1,74 @@
+{
+  "position": 7,
+  "id": "agz-0008",
+  "slug": "rimless-tank-leveling-mat",
+  "name": "Rimless Tank Leveling Mat, Cut-to-Fit",
+  "brand": "Fernbank Aquatics",
+  "category": "nano-aquariums",
+  "setups": [
+    "nano"
+  ],
+  "featured": false,
+  "summary": "Closed-cell foam that cushions small surface imperfections under rimless glass.",
+  "description": "Rimless aquariums rest directly on their bottom glass, so small bumps or debris on the stand can concentrate stress on the glass. A leveling mat spreads the load. This sheet is cut to size for tanks up to 60 × 40 cm.",
+  "features": [
+    "Closed-cell foam does not absorb water",
+    "Cut to size with scissors or a craft knife",
+    "Sheet covers tanks up to 60 × 40 cm"
+  ],
+  "specs": [
+    {
+      "name": "Material",
+      "value": "Closed-cell EVA foam"
+    },
+    {
+      "name": "Thickness",
+      "value": "5 mm"
+    },
+    {
+      "name": "Sheet size",
+      "value": "60 × 40 cm (23.6 × 15.7 in)"
+    }
+  ],
+  "tankSize": {
+    "minGallons": 1,
+    "maxGallons": 20,
+    "note": "Trim to match the tank footprint."
+  },
+  "suitableFor": [
+    "Rimless nano tanks",
+    "Replacing a worn or missing mat"
+  ],
+  "pros": [
+    "Inexpensive protection for rimless glass",
+    "Easy to cut",
+    "Water-resistant"
+  ],
+  "limitations": [
+    "Does not correct a stand that is out of level — check with a spirit level first",
+    "Visible as a thin line under the tank"
+  ],
+  "image": {
+    "src": "assets/images/products/rimless-tank-leveling-mat.svg",
+    "alt": "Illustration of a dark foam mat with dashed cut lines and one corner lifted"
+  },
+  "gallery": [],
+  "offers": [
+    {
+      "retailer": "demo",
+      "url": null,
+      "affiliate": false,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [
+    "5-gallon-shrimp-tank-equipment"
+  ],
+  "tags": [
+    "mat",
+    "rimless",
+    "leveling",
+    "setup"
+  ],
+  "demo": true
+}

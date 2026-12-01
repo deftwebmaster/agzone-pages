@@ -1,0 +1,80 @@
+{
+  "position": 19,
+  "id": "agz-0020",
+  "slug": "preset-nano-aquarium-heater-25w",
+  "name": "Preset Nano Aquarium Heater, 25 W",
+  "brand": "Steadytemp",
+  "category": "lighting-equipment",
+  "setups": [
+    "nano",
+    "shrimp"
+  ],
+  "featured": false,
+  "summary": "A compact, fixed-temperature heater for 2–7 gallon tanks in cool rooms.",
+  "description": "A small, fully submersible heater preset to approximately 25.5 °C (78 °F). Preset heaters are simple to use but are not adjustable, so pair this one with a separate thermometer and confirm the preset suits your livestock. Many shrimp tanks in temperature-controlled rooms do not need a heater at all; it's most useful where room temperature drops or swings.",
+  "features": [
+    "Preset to approx. 25.5 °C / 78 °F",
+    "Fully submersible",
+    "Indicator light shows when heating",
+    "Suction cup mount"
+  ],
+  "specs": [
+    {
+      "name": "Power",
+      "value": "25 W"
+    },
+    {
+      "name": "Preset temperature",
+      "value": "Approx. 25.5 °C (78 °F)"
+    },
+    {
+      "name": "Recommended tank size",
+      "value": "2–7 US gal"
+    },
+    {
+      "name": "Length",
+      "value": "15 cm (5.9 in)"
+    }
+  ],
+  "tankSize": {
+    "minGallons": 2,
+    "maxGallons": 7,
+    "note": ""
+  },
+  "suitableFor": [
+    "Nano tanks in cool rooms",
+    "Tropical nano setups"
+  ],
+  "pros": [
+    "No setting to get wrong",
+    "Small footprint",
+    "Indicator light"
+  ],
+  "limitations": [
+    "Cannot be adjusted",
+    "Preset may be warmer than some shrimp keepers prefer",
+    "Always verify with a separate thermometer"
+  ],
+  "image": {
+    "src": "assets/images/products/preset-nano-aquarium-heater-25w.svg",
+    "alt": "Illustration of a slim glass aquarium heater with a dark cap, cable and suction cups"
+  },
+  "gallery": [],
+  "offers": [
+    {
+      "retailer": "demo",
+      "url": null,
+      "affiliate": false,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [
+    "5-gallon-shrimp-tank-equipment"
+  ],
+  "tags": [
+    "heater",
+    "temperature",
+    "preset"
+  ],
+  "demo": true
+}

@@ -1,0 +1,85 @@
+{
+  "position": 13,
+  "id": "agz-0014",
+  "slug": "digital-tds-meter",
+  "name": "Digital TDS Meter with Temperature Readout",
+  "brand": "Tidemark Instruments",
+  "category": "shrimp-tank-essentials",
+  "setups": [
+    "shrimp"
+  ],
+  "featured": true,
+  "summary": "Quick pocket readings of total dissolved solids — handy for remineralising RO water.",
+  "description": "A pen-style meter that estimates total dissolved solids (TDS) from electrical conductivity. Shrimp keepers commonly use TDS readings to check remineralised RO water and to see whether tank water is drifting between water changes. TDS does not identify what is dissolved, so it complements rather than replaces GH, KH and nitrogen tests.",
+  "features": [
+    "0–9990 ppm range",
+    "Automatic temperature compensation",
+    "Displays water temperature",
+    "Hold button and protective cap"
+  ],
+  "specs": [
+    {
+      "name": "Range",
+      "value": "0–9990 ppm"
+    },
+    {
+      "name": "Resolution",
+      "value": "1 ppm (0–999), 10 ppm (1000–9990)"
+    },
+    {
+      "name": "Accuracy",
+      "value": "±2% (manufacturer stated)"
+    },
+    {
+      "name": "Temperature compensation",
+      "value": "Automatic"
+    },
+    {
+      "name": "Power",
+      "value": "Button cells (included)"
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": "Works with any freshwater sample."
+  },
+  "suitableFor": [
+    "Remineralising RO/DI water for shrimp",
+    "Tracking drift between water changes",
+    "Checking tap water consistency"
+  ],
+  "pros": [
+    "Instant readings",
+    "Inexpensive way to spot changes",
+    "Compact and portable"
+  ],
+  "limitations": [
+    "Does not tell you which substances are dissolved",
+    "Should be checked against calibration solution periodically",
+    "Not a substitute for ammonia, nitrite and nitrate tests"
+  ],
+  "image": {
+    "src": "assets/images/products/digital-tds-meter.svg",
+    "alt": "Illustration of a pen-style digital TDS meter showing a reading of 152 ppm"
+  },
+  "gallery": [],
+  "offers": [
+    {
+      "retailer": "demo",
+      "url": null,
+      "affiliate": false,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [
+    "5-gallon-shrimp-tank-equipment"
+  ],
+  "tags": [
+    "tds",
+    "meter",
+    "water testing",
+    "ro water"
+  ],
+  "demo": true
+}

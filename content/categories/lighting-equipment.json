@@ -1,0 +1,11 @@
+{
+  "position": 4,
+  "id": "lighting-equipment",
+  "name": "Lighting & Equipment",
+  "shortName": "Lighting",
+  "tagline": "LED lights, heaters, pumps and thermometers",
+  "description": "Lighting, heating and air equipment for small freshwater aquariums, with an emphasis on controllable, appropriately sized hardware.",
+  "intro": "Lighting drives plant growth and how a tank looks, while heaters, thermometers and air pumps keep conditions steady. For nano tanks the key is proportion: lights with adjustable intensity and timers, heaters sized for small volumes, and quiet air pumps for sponge filters.",
+  "photo": "planted-tank-led-pendants",
+  "photoAlt": "A rimless planted aquarium lit by three pendant LED lights, with tetras swimming above a green carpet"
+}

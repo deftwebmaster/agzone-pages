@@ -1,0 +1,75 @@
+{
+  "position": 16,
+  "id": "agz-0017",
+  "slug": "nano-magnetic-algae-cleaner",
+  "name": "Nano Magnetic Algae Cleaner",
+  "brand": "Fernbank Aquatics",
+  "category": "filtration-maintenance",
+  "setups": [
+    "nano"
+  ],
+  "featured": false,
+  "summary": "Clean the inside glass from outside the tank — no wet hands.",
+  "description": "A two-part magnetic cleaner: the outer handle guides a scrubbing pad on the inside of the glass. The inner piece floats if it separates, so it's easy to retrieve. Sized for nano tanks with glass up to 6 mm thick.",
+  "features": [
+    "Floating inner scrubber",
+    "Felt-lined outer handle to protect glass",
+    "Compact size for nano tanks"
+  ],
+  "specs": [
+    {
+      "name": "Glass thickness",
+      "value": "Up to 6 mm"
+    },
+    {
+      "name": "Size",
+      "value": "Approx. 5 × 3 cm (2 × 1.2 in)"
+    },
+    {
+      "name": "Inner pad",
+      "value": "Non-abrasive scrub pad"
+    }
+  ],
+  "tankSize": {
+    "minGallons": 1,
+    "maxGallons": 15,
+    "note": ""
+  },
+  "suitableFor": [
+    "Weekly glass cleaning",
+    "Removing light film algae"
+  ],
+  "pros": [
+    "Keeps hands out of the tank",
+    "Floats if dropped",
+    "Quick daily touch-ups"
+  ],
+  "limitations": [
+    "Sand or grit trapped in the pad can scratch glass — rinse before use and stay clear of the substrate",
+    "Struggles with hard spot algae",
+    "Does not work on glass thicker than 6 mm"
+  ],
+  "image": {
+    "src": "assets/images/products/nano-magnetic-algae-cleaner.svg",
+    "alt": "Illustration of a two-part magnetic algae cleaner on either side of a glass pane"
+  },
+  "gallery": [],
+  "offers": [
+    {
+      "retailer": "demo",
+      "url": null,
+      "affiliate": false,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [
+    "5-gallon-shrimp-tank-equipment"
+  ],
+  "tags": [
+    "algae",
+    "cleaner",
+    "magnet",
+    "glass"
+  ],
+  "demo": true
+}

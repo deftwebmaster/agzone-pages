@@ -1,0 +1,87 @@
+{
+  "position": 2,
+  "id": "agz-0003",
+  "slug": "curved-spring-scissors-for-carpets",
+  "name": "Curved Spring Scissors for Carpet Trimming",
+  "brand": "Mossline",
+  "category": "aquascaping-tools",
+  "setups": [
+    "planted",
+    "nano"
+  ],
+  "featured": false,
+  "summary": "Short, spring-loaded scissors for precise trims in small, crowded spaces.",
+  "description": "Spring scissors open automatically after each cut, which makes repetitive trimming of carpets, mosses and small foreground plants less tiring. The short, curved blades let you work close to the substrate in nano tanks where long-handled scissors are hard to angle.",
+  "features": [
+    "Spring-loaded action reopens the blades after each cut",
+    "Curved blades for trimming close to the substrate",
+    "Compact length for nano and shallow tanks",
+    "Stainless steel blades"
+  ],
+  "specs": [
+    {
+      "name": "Length",
+      "value": "16 cm (6.3 in)"
+    },
+    {
+      "name": "Blade",
+      "value": "Curved"
+    },
+    {
+      "name": "Action",
+      "value": "Spring-loaded"
+    },
+    {
+      "name": "Material",
+      "value": "Stainless steel"
+    }
+  ],
+  "tankSize": {
+    "minGallons": 1,
+    "maxGallons": 15,
+    "note": "Short length suits shallow nano tanks."
+  },
+  "suitableFor": [
+    "Trimming carpeting plants",
+    "Shaping moss on wood and stone",
+    "Detailed work in small tanks"
+  ],
+  "pros": [
+    "Less hand fatigue during long trimming sessions",
+    "Precise control in tight spaces",
+    "Curved blades sit flat against carpets"
+  ],
+  "limitations": [
+    "Too short for most tanks deeper than about 20 cm",
+    "Spring mechanism should be rinsed and dried after use"
+  ],
+  "image": {
+    "src": "assets/images/products/curved-spring-scissors-for-carpets.svg",
+    "alt": "Illustration of small spring scissors with curved blades and a looped spring handle"
+  },
+  "gallery": [
+    {
+      "photo": "nano-aquascape-led",
+      "alt": "A small aquascape with a lush green carpet under an LED light",
+      "caption": "Example carpeted nano aquascape. Context photo — not the listed product."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "demo",
+      "url": null,
+      "affiliate": false,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [
+    "choosing-aquascaping-tools"
+  ],
+  "tags": [
+    "scissors",
+    "carpet",
+    "trimming",
+    "moss"
+  ],
+  "demo": true
+}
