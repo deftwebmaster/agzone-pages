@@ -43,18 +43,23 @@ async function renderGuide(root) {
   const topic = guides.topicById.get(g.topic)?.name || '';
   const img = guideImage(g, 1200);
   const related = (g.relatedProducts || []).map((s) => catalog.productBySlug.get(s)).filter(Boolean);
+  const relatedGuides = [...new Set(g.relatedGuides || [])]
+    .filter((s) => s !== slug)
+    .map((s) => guides.guideBySlug.get(s))
+    .filter(Boolean);
   const prepared = prepareHtml(g.body || '', catalog);
   if (related.length) prepared.headings.push({ id: 'related-gear', text: 'Gear in this guide', level: 'h2' });
+  if (relatedGuides.length) prepared.headings.push({ id: 'related-guides', text: 'Related guides', level: 'h2' });
   const toc = prepared.headings.length
     ? `<nav class="toc" aria-label="On this page" data-toc><h2>On this page</h2><ol>${prepared.headings.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join('')}</ol></nav>`
     : '';
-  const published = formatDate(g.published);
+  const updated = formatDate(g.updated || g.published);
 
   root.innerHTML = `
   <header class="article-header">
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="${url('')}">Home</a></li><li><a href="${url('guides/')}">Guides</a></li><li><span aria-current="page">${esc(g.shortTitle || g.title)}</span></li></ol></nav>
-      <div class="article-meta"><span class="pill">${esc(topic)}</span><span>${esc(g.type)}</span><span>${icons.clock} ${g.readingMinutes} min read</span>${published ? `<span>Updated ${esc(published)}</span>` : ''}</div>
+      <div class="article-meta"><span class="pill">${esc(topic)}</span><span>${esc(g.type)}</span><span>${icons.clock} ${g.readingMinutes} min read</span>${updated ? `<span>Updated ${esc(updated)}</span>` : ''}</div>
       <h1>${esc(g.title)}</h1>
       <p class="lead">${esc(g.description)}</p>
     </div>
@@ -67,6 +72,7 @@ async function renderGuide(root) {
     <article class="prose">
       ${prepared.html}
       ${related.length ? `<h2 id="related-gear">Gear in this guide</h2><ul class="product-grid">${related.map((p) => productCard(p, catalog)).join('')}</ul>` : ''}
+      ${relatedGuides.length ? `<h2 id="related-guides">Related guides</h2><ul class="guide-grid">${relatedGuides.map((guide) => guideCard(guide, guides)).join('')}</ul>` : ''}
     </article>
   </div>`;
 
@@ -115,7 +121,7 @@ function prepareHtml(html, catalog) {
       if ((name === 'href' || name === 'src') && /^\s*javascript:/i.test(attr.value)) el.removeAttribute(attr.name);
     });
   });
-  const used = new Set();
+  const used = new Set(['related-gear', 'related-guides']);
   const headings = [...root.querySelectorAll('h2, h3')].map((heading) => {
     const base = slugify(heading.textContent) || 'section';
     let id = base;
@@ -138,7 +144,7 @@ function formatDate(iso) {
   if (!iso) return '';
   const date = new Date(`${iso}T00:00:00`);
   if (Number.isNaN(date.getTime())) return iso;
-  return date.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+  return date.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 }
 
 function injectGuideData(g, topic) {

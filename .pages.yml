@@ -120,6 +120,10 @@ content:
         label: Related products
         type: reference
         options: { collection: products, multiple: true, value: '{fields.slug}', label: '{fields.name}' }
+      - name: relatedGuides
+        label: Related guides
+        type: reference
+        options: { collection: guides, multiple: true, value: '{fields.slug}', label: '{fields.title}' }
       - name: body
         label: Article HTML
         type: code

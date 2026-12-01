@@ -674,20 +674,21 @@ table { border-collapse: collapse; width: 100%; }
 .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; margin-top: 1.25rem; font-size: var(--fs-sm); color: var(--ink-2); }
 .article-meta span { display: inline-flex; align-items: center; gap: .4rem; }
 .article-meta svg { width: 1rem; height: 1rem; color: var(--teal-600); }
-.article-hero { margin: 2rem 0 0; }
+.article-hero { margin-block: 2rem 0; }
 .article-hero img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border-radius: var(--r-xl); }
 .article-hero figcaption, .figure figcaption { margin-top: .6rem; font-size: var(--fs-xs); color: var(--ink-3); }
 .article-hero figcaption a, .figure figcaption a { color: inherit; }
 .article-layout { display: grid; grid-template-columns: 250px minmax(0, 720px); justify-content: center; gap: clamp(2rem, 1rem + 4vw, 5rem); padding-block: clamp(2rem, 1.5rem + 2vw, 3.5rem) var(--section); }
-.toc { position: sticky; top: calc(var(--header-h) + 1.5rem); font-size: var(--fs-sm); }
+.toc { position: sticky; top: calc(var(--header-h) + 1.5rem); align-self: start; max-height: calc(100vh - var(--header-h) - 3rem); overflow-y: auto; font-size: var(--fs-sm); }
 .toc h2 { font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: .75rem; }
 .toc ol { margin: 0; padding: 0; list-style: none; border-left: 2px solid var(--line); }
 .toc a { display: block; padding: .35rem 0 .35rem 1rem; margin-left: -2px; border-left: 2px solid transparent; color: var(--ink-2); text-decoration: none; line-height: 1.4; }
 .toc a:hover { color: var(--navy-900); }
 .toc a.is-active { color: var(--teal-700); border-left-color: var(--teal-600); font-weight: 700; }
+.article-layout :is(h2, h3)[id] { scroll-margin-top: calc(var(--header-h) + 1rem); }
 @media (max-width: 1023px) {
   .article-layout { grid-template-columns: minmax(0, 1fr); }
-  .toc { position: static; padding: 1.25rem 1.4rem; border-radius: var(--r-lg); background: var(--white); border: 1px solid var(--line); }
+  .toc { position: static; max-height: none; overflow: visible; padding: 1.25rem 1.4rem; border-radius: var(--r-lg); background: var(--white); border: 1px solid var(--line); }
 }
 
 .prose { font-size: 1.09rem; line-height: 1.75; }

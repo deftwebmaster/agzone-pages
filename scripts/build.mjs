@@ -155,7 +155,8 @@ function loadContent() {
       published: item.published,
       updated: item.updated,
       featured: Boolean(item.featured),
-      relatedProducts: item.relatedProducts || []
+      relatedProducts: item.relatedProducts || [],
+      relatedGuides: item.relatedGuides || []
     };
     if (item.cover) guide.cover = mediaPath(item.cover);
     if (item.body && String(item.body).trim()) guide.body = item.body;
@@ -190,7 +191,7 @@ function loadContent() {
   };
 }
 
-function chrome() {
+function chrome(canonicalPath) {
   const html = fs.readFileSync(path.join(root, 'products/index.html'), 'utf8');
   const start = html.indexOf('<a class="skip-link"');
   const main = html.indexOf('<main');
@@ -198,11 +199,17 @@ function chrome() {
   const end = html.lastIndexOf('</body>');
   if (start < 0 || main < 0 || end < 0) throw new Error('Could not read the shared page chrome from the catalog.');
   const forDetailPage = (fragment) => fragment.replace(/\b(href|src|action)="\.\.\//g, '$1="../../');
-  return { before: forDetailPage(html.slice(start, main)), after: forDetailPage(html.slice(afterMain, end)) };
+  let before = forDetailPage(html.slice(start, main));
+  if (canonicalPath.startsWith('/guides/')) {
+    before = before
+      .replace('href="../../products/" aria-current="page"', 'href="../../products/"')
+      .replace('<a class="nav-link" href="../../guides/">', '<a class="nav-link" href="../../guides/" aria-current="page">');
+  }
+  return { before, after: forDetailPage(html.slice(afterMain, end)) };
 }
 
 function page({ title, description, canonicalPath, ogType, image, imageAlt, preload, bodyAttrs, main, jsonLd }) {
-  const shell = chrome();
+  const shell = chrome(canonicalPath);
   const url = `${SITE}${canonicalPath}`;
   return `<!doctype html>
 <html lang="en">
@@ -285,9 +292,14 @@ function productPage(product, category) {
   });
 }
 
-function guidePage(guide) {
+function guidePage(guide, data) {
   const og = ogFor(guide.photo, guide.photoAlt);
   const title = `${guide.title} | AquaGearZone`;
+  const relatedProducts = guide.relatedProducts
+    .map((slug) => data.catalog.products.find((product) => product.slug === slug)).filter(Boolean);
+  const relatedGuides = guide.relatedGuides
+    .filter((slug) => slug !== guide.slug)
+    .map((slug) => data.guides.guides.find((item) => item.slug === slug)).filter(Boolean);
   return page({
     title,
     description: guide.description,
@@ -305,6 +317,8 @@ function guidePage(guide) {
   <h1>${esc(guide.title)}</h1>
   <p class="lead">${esc(guide.description)}</p>
   <p class="notice">Enable JavaScript to read the full guide.</p>
+  ${relatedProducts.length ? `<h2>Gear in this guide</h2><ul>${productLinks(relatedProducts, '../../')}</ul>` : ''}
+  ${relatedGuides.length ? `<h2>Related guides</h2><ul>${relatedGuides.map((item) => `<li><a href="../../guides/${item.slug}/">${esc(item.title)}</a></li>`).join('')}</ul>` : ''}
 </div></noscript>`
     }
   });
@@ -394,7 +408,7 @@ function publishPages(data) {
   }
   for (const guide of data.guides.guides) {
     const file = path.join(root, 'guides', guide.slug, 'index.html');
-    if (writeGenerated(file, guidePage(guide))) written += 1;
+    if (writeGenerated(file, guidePage(guide, data))) written += 1;
   }
   for (const category of data.catalog.categories) {
     const file = path.join(root, 'categories', category.id, 'index.html');
@@ -440,14 +454,20 @@ function updateSitemap(data) {
     })
     .join('\n');
   const lastmod = data.catalog.updated || new Date().toISOString().slice(0, 10);
-  const add = (loc, changefreq, priority) => {
-    if (xml.includes(`<loc>${loc}</loc>`)) return;
-    const line = `  <url><loc>${loc}</loc><lastmod>${lastmod}</lastmod><changefreq>${changefreq}</changefreq><priority>${priority}</priority></url>\n`;
+  const add = (loc, changefreq, priority, modified) => {
+    const location = `<loc>${loc}</loc>`;
+    const date = /^\d{4}-\d{2}-\d{2}$/.test(modified || '') ? modified : '';
+    if (xml.includes(location)) {
+      if (date) xml = xml.replaceAll(/<url>[^\n]*?<\/url>/g, (entry) =>
+        entry.includes(location) ? entry.replace(/<lastmod>[^<]*<\/lastmod>/, `<lastmod>${date}</lastmod>`) : entry);
+      return;
+    }
+    const line = `  <url>${location}<lastmod>${date || lastmod}</lastmod><changefreq>${changefreq}</changefreq><priority>${priority}</priority></url>\n`;
     xml = xml.replace('</urlset>', `${line}</urlset>`);
   };
   for (const product of data.catalog.products) add(`${SITE}/products/${product.slug}/`, 'monthly', product.featured ? '0.8' : '0.7');
   for (const category of data.catalog.categories) add(`${SITE}/categories/${category.id}/`, 'weekly', '0.8');
-  for (const guide of data.guides.guides) add(`${SITE}/guides/${guide.slug}/`, 'monthly', '0.7');
+  for (const guide of data.guides.guides) add(`${SITE}/guides/${guide.slug}/`, 'monthly', '0.7', guide.updated || guide.published);
   writeIfChanged(file, xml);
 }
 
