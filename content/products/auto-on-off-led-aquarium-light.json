@@ -1,0 +1,71 @@
+{
+  "position": -66,
+  "id": "hygger-hg999",
+  "slug": "auto-on-off-led-aquarium-light",
+  "name": "Auto On Off LED Aquarium Light",
+  "brand": "Hygger",
+  "category": "lighting-equipment",
+  "setups": [
+    "planted"
+  ],
+  "featured": false,
+  "summary": "Programmable WRGB aquarium light with automatic on and off scheduling.",
+  "description": "Programmable WRGB aquarium light with automatic on and off scheduling.",
+  "features": [
+    "14–42 W",
+    "12–54 in tanks",
+    "programmable WRGB lighting"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HG999"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "14–42 W; 12–54 in tanks; programmable WRGB lighting."
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": ""
+  },
+  "suitableFor": [],
+  "pros": [],
+  "limitations": [
+    "Check variant length and schedule."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/auto-on-off-led-aquarium-light/01-primary.webp",
+    "alt": "Hygger Auto On Off LED Aquarium Light (HG999)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/auto-on-off-led-aquarium-light/02-gallery.webp",
+      "alt": "Hygger Auto On Off LED Aquarium Light (HG999), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    },
+    {
+      "src": "assets/images/products/hygger/auto-on-off-led-aquarium-light/03-gallery.webp",
+      "alt": "Hygger Auto On Off LED Aquarium Light (HG999), manufacturer gallery image 3",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/auto-on-off-led-aquarium-light/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HG999"
+  ],
+  "demo": false
+}

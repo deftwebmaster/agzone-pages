@@ -1,0 +1,77 @@
+{
+  "position": -88,
+  "id": "hygger-hg811",
+  "slug": "mini-air-pump",
+  "name": "Mini Air Pump",
+  "brand": "Hygger",
+  "category": "shrimp-tank-essentials",
+  "setups": [
+    "nano",
+    "shrimp"
+  ],
+  "featured": false,
+  "summary": "Low-power air supply for compact tanks.",
+  "description": "Low-power air supply for compact tanks. Check the manufacturer’s fit details for the specific variant before buying.",
+  "features": [
+    "1.5 W",
+    "6.66 GPH air output"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HG811"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "1.5 W; 6.66 GPH air output"
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": "1–15 gal"
+  },
+  "suitableFor": [
+    "Aerating a shrimp aquarium"
+  ],
+  "pros": [
+    "Compact alternative for small air-driven equipment."
+  ],
+  "limitations": [
+    "Air delivery falls with depth and resistance; not a filter by itself."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/mini-air-pump/01-primary.webp",
+    "alt": "Hygger Mini Air Pump (HG811)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/mini-air-pump/02-gallery.webp",
+      "alt": "Hygger Mini Air Pump (HG811), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    },
+    {
+      "src": "assets/images/products/hygger/mini-air-pump/03-gallery.webp",
+      "alt": "Hygger Mini Air Pump (HG811), manufacturer gallery image 3",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/mini-air-pump/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [
+    "5-gallon-shrimp-tank-equipment"
+  ],
+  "tags": [
+    "HG811"
+  ],
+  "demo": false
+}

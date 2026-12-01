@@ -1,0 +1,73 @@
+{
+  "position": -72,
+  "id": "hygger-hg248",
+  "slug": "naturelite-aquarium-light",
+  "name": "NatureLite Aquarium Light",
+  "brand": "Hygger",
+  "category": "lighting-equipment",
+  "setups": [
+    "planted"
+  ],
+  "featured": false,
+  "summary": "Lighting fixture family for freshwater displays.",
+  "description": "Lighting fixture family for freshwater displays. Check the manufacturer’s fit details for the specific variant before buying.",
+  "features": [
+    "20/26/35/40/50/60 W"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HG248"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "20/26/35/40/50/60 W"
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": "12–18/18–24/24–30/30–36/36–48/48–52 in respectively"
+  },
+  "suitableFor": [
+    "Medium or larger planted aquarium"
+  ],
+  "pros": [
+    "Multiple lengths for matching tank dimensions."
+  ],
+  "limitations": [
+    "Do not infer plant-level PAR from wattage alone."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/naturelite-aquarium-light/01-primary.jpg",
+    "alt": "Hygger NatureLite Aquarium Light (HG248)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/naturelite-aquarium-light/02-gallery.webp",
+      "alt": "Hygger NatureLite Aquarium Light (HG248), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    },
+    {
+      "src": "assets/images/products/hygger/naturelite-aquarium-light/03-gallery.webp",
+      "alt": "Hygger NatureLite Aquarium Light (HG248), manufacturer gallery image 3",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/hygger-naturelite-aquarium-light/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HG248"
+  ],
+  "demo": false
+}

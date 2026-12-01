@@ -1,0 +1,68 @@
+{
+  "position": -64,
+  "id": "hygger-hg095",
+  "slug": "ac-ultra-quiet-air-pump",
+  "name": "AC Ultra Quiet Air Pump",
+  "brand": "Hygger",
+  "category": "lighting-equipment",
+  "setups": [],
+  "featured": false,
+  "summary": "AC-powered aquarium air pump available in three wattages.",
+  "description": "AC-powered aquarium air pump available in three wattages.",
+  "features": [
+    "4, 7 or 11 W",
+    "manufacturer ratings up to 300–600 gal"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HG095"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "4, 7 or 11 W; manufacturer ratings up to 300–600 gal."
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": ""
+  },
+  "suitableFor": [],
+  "pros": [],
+  "limitations": [
+    "Match airflow to depth and equipment."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/ac-ultra-quiet-air-pump/01-primary.webp",
+    "alt": "Hygger AC Ultra Quiet Air Pump (HG095)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/ac-ultra-quiet-air-pump/02-gallery.webp",
+      "alt": "Hygger AC Ultra Quiet Air Pump (HG095), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    },
+    {
+      "src": "assets/images/products/hygger/ac-ultra-quiet-air-pump/03-gallery.webp",
+      "alt": "Hygger AC Ultra Quiet Air Pump (HG095), manufacturer gallery image 3",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/hygger-ac-ultra-quiet-air-pump/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HG095"
+  ],
+  "demo": false
+}

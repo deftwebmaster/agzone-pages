@@ -1,0 +1,77 @@
+{
+  "position": -98,
+  "id": "hygger-hg146",
+  "slug": "smart-aquarium-starter-kit",
+  "name": "Smart Aquarium Starter Kit",
+  "brand": "Hygger",
+  "category": "nano-aquariums",
+  "setups": [
+    "nano"
+  ],
+  "featured": false,
+  "summary": "Integrated small aquarium with lighting and circulation equipment.",
+  "description": "Integrated small aquarium with lighting and circulation equipment. Check the manufacturer’s fit details for the specific variant before buying.",
+  "features": [
+    "6 or 10 gal",
+    "three-function filtration",
+    "LED",
+    "pump",
+    "heater and feeder listed"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HG146"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "6 or 10 gal; three-function filtration; LED; pump; heater and feeder listed"
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": "6 or 10 gal"
+  },
+  "suitableFor": [
+    "First freshwater setup"
+  ],
+  "pros": [
+    "Convenient bundled hardware."
+  ],
+  "limitations": [
+    "Confirm availability and which accessories are included with the selected kit."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/smart-aquarium-starter-kit/01-primary.webp",
+    "alt": "Hygger Smart Aquarium Starter Kit (HG146)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/smart-aquarium-starter-kit/02-gallery.webp",
+      "alt": "Hygger Smart Aquarium Starter Kit (HG146), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    },
+    {
+      "src": "assets/images/products/hygger/smart-aquarium-starter-kit/03-gallery.webp",
+      "alt": "Hygger Smart Aquarium Starter Kit (HG146), manufacturer gallery image 3",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/hygger-smart-aquarium-starter-kit/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HG146"
+  ],
+  "demo": false
+}

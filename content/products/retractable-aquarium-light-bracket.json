@@ -1,0 +1,68 @@
+{
+  "position": -68,
+  "id": "hygger-hgy0014",
+  "slug": "retractable-aquarium-light-bracket",
+  "name": "Retractable Aquarium Light Bracket",
+  "brand": "Hygger",
+  "category": "lighting-equipment",
+  "setups": [],
+  "featured": false,
+  "summary": "Height-adjustable bracket for raising a compatible aquarium light.",
+  "description": "Height-adjustable bracket for raising a compatible aquarium light.",
+  "features": [
+    "1 or 1.7 in base",
+    "raises compatible fixtures up to 6 or 8.3 in"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HGY0014"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "1 or 1.7 in base; raises compatible fixtures up to 6 or 8.3 in."
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": ""
+  },
+  "suitableFor": [],
+  "pros": [],
+  "limitations": [
+    "Check fixture and rim compatibility."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/retractable-aquarium-light-bracket/01-primary.webp",
+    "alt": "Hygger Retractable Aquarium Light Bracket (HGY0014)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/retractable-aquarium-light-bracket/02-gallery.jpg",
+      "alt": "Hygger Retractable Aquarium Light Bracket (HGY0014), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    },
+    {
+      "src": "assets/images/products/hygger/retractable-aquarium-light-bracket/03-gallery.jpg",
+      "alt": "Hygger Retractable Aquarium Light Bracket (HGY0014), manufacturer gallery image 3",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/hygger-retractable-aquarium-light-bracket/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HGY0014"
+  ],
+  "demo": false
+}

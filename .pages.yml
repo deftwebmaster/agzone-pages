@@ -61,6 +61,7 @@ content:
         fields:
           - { name: src, label: Image, type: image, required: true }
           - { name: alt, label: Alt text, type: string, required: true }
+          - { name: manufacturer, label: Manufacturer image, type: boolean }
       - name: gallery
         type: object
         list: true
@@ -69,6 +70,7 @@ content:
           - { name: src, label: Uploaded image, type: image }
           - { name: alt, label: Alt text, type: string }
           - { name: caption, type: string }
+          - { name: manufacturer, label: Manufacturer image, type: boolean }
       - name: offers
         type: object
         list: true

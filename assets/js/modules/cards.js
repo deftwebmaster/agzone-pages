@@ -19,7 +19,7 @@ export function productCard(p, catalog, { headingLevel = 3, eager = false } = {}
       <img src="${url(p.image.src)}" alt="${esc(p.image.alt)}" width="800" height="600" ${eager ? '' : 'loading="lazy"'} decoding="async">
     </div>
     <div class="product-card__body">
-      <p class="product-card__brand">${esc(p.brand)}</p>
+      <p class="product-card__brand">${esc(p.brand)}${p.demo ? ' · Demo listing' : ''}</p>
       <${h} class="product-card__title"><a href="${productUrl(p)}">${esc(p.name)}</a></${h}>
       <p class="product-card__desc">${esc(p.summary)}</p>
       <div class="product-card__foot">
@@ -66,7 +66,7 @@ export function productInline(p) {
   return `<div class="product-inline">
   <div class="product-inline__media"><img src="${url(p.image.src)}" alt="" width="800" height="600" loading="lazy" decoding="async"></div>
   <div>
-    <span class="product-inline__brand">${esc(p.brand)} · ${esc(p.categoryData?.shortName || '')}</span>
+    <span class="product-inline__brand">${esc(p.brand)} · ${esc(p.categoryData?.shortName || '')}${p.demo ? ' · Demo listing' : ''}</span>
     <span class="product-inline__title"><a href="${productUrl(p)}">${esc(p.name)}</a></span>
     <span class="product-inline__desc">${esc(p.summary)}</span>
   </div>

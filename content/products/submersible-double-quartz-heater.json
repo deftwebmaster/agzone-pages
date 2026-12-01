@@ -1,0 +1,68 @@
+{
+  "position": -65,
+  "id": "hygger-hg043",
+  "slug": "submersible-double-quartz-heater",
+  "name": "Submersible Double Quartz Heater",
+  "brand": "Hygger",
+  "category": "lighting-equipment",
+  "setups": [],
+  "featured": false,
+  "summary": "Submersible double-quartz heater for larger aquariums.",
+  "description": "Submersible double-quartz heater for larger aquariums.",
+  "features": [
+    "300–1000 W",
+    "40–260 gal depending on variant"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HG043"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "300–1000 W; 40–260 gal depending on variant."
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": ""
+  },
+  "suitableFor": [],
+  "pros": [],
+  "limitations": [
+    "Use a separate thermometer. This heater is intended for larger aquariums."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/submersible-double-quartz-heater/01-primary.webp",
+    "alt": "Hygger Submersible Double Quartz Heater (HG043)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/submersible-double-quartz-heater/02-gallery.webp",
+      "alt": "Hygger Submersible Double Quartz Heater (HG043), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    },
+    {
+      "src": "assets/images/products/hygger/submersible-double-quartz-heater/03-gallery.webp",
+      "alt": "Hygger Submersible Double Quartz Heater (HG043), manufacturer gallery image 3",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/submersible-double-quartz-heater/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HG043"
+  ],
+  "demo": false
+}

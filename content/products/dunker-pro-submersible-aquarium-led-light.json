@@ -1,0 +1,69 @@
+{
+  "position": -57,
+  "id": "hygger-hg135",
+  "slug": "dunker-pro-submersible-aquarium-led-light",
+  "name": "Dunker Pro Submersible Aquarium LED Light",
+  "brand": "Hygger",
+  "category": "lighting-equipment",
+  "setups": [],
+  "featured": false,
+  "summary": "Submersible freshwater LED fixture with multiple length and power options.",
+  "description": "Submersible freshwater LED fixture with multiple length and power options.",
+  "features": [
+    "8–24 W",
+    "8–54 in tank lengths",
+    "IP68 fixture"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HG135"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "8–24 W; 8–54 in tank lengths; IP68 fixture."
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": ""
+  },
+  "suitableFor": [],
+  "pros": [],
+  "limitations": [
+    "Freshwater use; check mounting and keep controller dry."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/dunker-pro-submersible-aquarium-led-light/01-primary.webp",
+    "alt": "Hygger Dunker Pro Submersible Aquarium LED Light (HG135)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/dunker-pro-submersible-aquarium-led-light/02-gallery.webp",
+      "alt": "Hygger Dunker Pro Submersible Aquarium LED Light (HG135), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    },
+    {
+      "src": "assets/images/products/hygger/dunker-pro-submersible-aquarium-led-light/03-gallery.webp",
+      "alt": "Hygger Dunker Pro Submersible Aquarium LED Light (HG135), manufacturer gallery image 3",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/hygger-dunker-pro-submersible-aquarium-led-light/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HG135"
+  ],
+  "demo": false
+}

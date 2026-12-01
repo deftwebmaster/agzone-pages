@@ -31,7 +31,7 @@ export default async function initCategory() {
       ? (a, b) => a.name.localeCompare(b.name)
       : sort.value === 'name-desc'
         ? (a, b) => b.name.localeCompare(a.name)
-        : (a, b) => (b.featured - a.featured) || a.name.localeCompare(b.name));
+        : (a, b) => (Number(Boolean(a.demo)) - Number(Boolean(b.demo))) || (b.featured - a.featured) || a.name.localeCompare(b.name));
     grid.innerHTML = sorted.map((p) => productCard(p, catalog, { headingLevel: 3 })).join('');
     grid.setAttribute('aria-busy', 'false');
   };

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-15",
-  "notice": "DEMONSTRATION DATA. Brands and products in this file are fictional placeholders created for the AquaGearZone prototype. Replace each record with approved, verified product information before public launch. Do not add prices, ratings, or availability unless they are sourced and maintained.",
+  "updated": "2026-12-01",
+  "notice": "The catalog includes manufacturer-sourced Hygger listings and clearly labeled demonstration listings. See retailers for current pricing and availability.",
   "categories": [
     {
       "id": "nano-aquariums",
@@ -79,11 +79,11 @@
     },
     {
       "id": "hygger",
-      "name": "hygger",
-      "website": null,
-      "affiliateProgram": null,
-      "status": "prospect",
-      "note": "Potential partner. Confirm official store URL and affiliate program terms before use."
+      "name": "Hygger",
+      "website": "https://www.hygger-online.com/",
+      "affiliateProgram": "Hygger",
+      "status": "affiliate-links",
+      "note": "Shopping links use the supplied Hygger referral URLs."
     },
     {
       "id": "glass-aqua",
@@ -119,6 +119,2786 @@
     }
   ],
   "products": [
+    {
+      "id": "hygger-hg906",
+      "slug": "8-gallon-fish-tank-kit",
+      "name": "8 Gallon Fish Tank Kit",
+      "brand": "Hygger",
+      "category": "nano-aquariums",
+      "setups": [
+        "nano"
+      ],
+      "featured": true,
+      "summary": "A compact aquarium with built-in scenery and bundled equipment.",
+      "description": "A compact aquarium with built-in scenery and bundled equipment. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "8 gal glass",
+        "7 W filter, 110 GPH",
+        "LED",
+        "molded background"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG906",
+        "Manufacturer specifications": "8 gal glass; 7 W filter, 110 GPH; LED; molded background"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "8 gal nominal"
+      },
+      "suitableFor": [
+        "Desktop freshwater display"
+      ],
+      "pros": [
+        "Reduces separate equipment purchases."
+      ],
+      "limitations": [
+        "Background displaces water; assess intake safety and current; cycle before stocking."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/8-gallon-fish-tank-kit/01-primary.webp",
+        "alt": "Hygger 8 Gallon Fish Tank Kit (HG906)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/8-gallon-fish-tank-kit/02-gallery.webp",
+          "alt": "Hygger 8 Gallon Fish Tank Kit (HG906), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/8-gallon-fish-tank-kit/03-gallery.webp",
+          "alt": "Hygger 8 Gallon Fish Tank Kit (HG906), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/betta-fish-tank/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG906"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg146",
+      "slug": "smart-aquarium-starter-kit",
+      "name": "Smart Aquarium Starter Kit",
+      "brand": "Hygger",
+      "category": "nano-aquariums",
+      "setups": [
+        "nano"
+      ],
+      "featured": false,
+      "summary": "Integrated small aquarium with lighting and circulation equipment.",
+      "description": "Integrated small aquarium with lighting and circulation equipment. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "6 or 10 gal",
+        "three-function filtration",
+        "LED",
+        "pump",
+        "heater and feeder listed"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG146",
+        "Manufacturer specifications": "6 or 10 gal; three-function filtration; LED; pump; heater and feeder listed"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "6 or 10 gal"
+      },
+      "suitableFor": [
+        "First freshwater setup"
+      ],
+      "pros": [
+        "Convenient bundled hardware."
+      ],
+      "limitations": [
+        "Confirm availability and which accessories are included with the selected kit."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/smart-aquarium-starter-kit/01-primary.webp",
+        "alt": "Hygger Smart Aquarium Starter Kit (HG146)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/smart-aquarium-starter-kit/02-gallery.webp",
+          "alt": "Hygger Smart Aquarium Starter Kit (HG146), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/smart-aquarium-starter-kit/03-gallery.webp",
+          "alt": "Hygger Smart Aquarium Starter Kit (HG146), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-smart-aquarium-starter-kit/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG146"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg083",
+      "slug": "aquarium-digital-mini-heater",
+      "name": "Aquarium Digital Mini Heater",
+      "brand": "Hygger",
+      "category": "nano-aquariums",
+      "setups": [
+        "nano"
+      ],
+      "featured": true,
+      "summary": "Small heater with external digital adjustment.",
+      "description": "Small heater with external digital adjustment. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "15/25/50/75 W",
+        "68–90 °F",
+        "stated accuracy ±2 °F"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG083",
+        "Manufacturer specifications": "15/25/50/75 W; 68–90 °F; stated accuracy ±2 °F"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "Variant maxima 2.64/5.3/11.9/15.9 gal respectively"
+      },
+      "suitableFor": [
+        "Temperature control in nano freshwater tanks"
+      ],
+      "pros": [
+        "Compact footprint and visible temperature."
+      ],
+      "limitations": [
+        "Use independent thermometer; manufacturer minimum volume is not a livestock housing recommendation."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/aquarium-digital-mini-heater/01-primary.webp",
+        "alt": "Hygger Aquarium Digital Mini Heater (HG083)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/aquarium-digital-mini-heater/02-gallery.webp",
+          "alt": "Hygger Aquarium Digital Mini Heater (HG083), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/aquarium-digital-mini-heater/03-gallery.webp",
+          "alt": "Hygger Aquarium Digital Mini Heater (HG083), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-aquarium-digital-mini-heater/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [
+        "5-gallon-shrimp-tank-equipment"
+      ],
+      "tags": [
+        "HG083"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg033",
+      "slug": "aquarium-mini-clip-on-light",
+      "name": "Aquarium Mini Clip On Light",
+      "brand": "Hygger",
+      "category": "nano-aquariums",
+      "setups": [
+        "nano",
+        "planted"
+      ],
+      "featured": false,
+      "summary": "Compact directional lamp for small freshwater displays.",
+      "description": "Compact directional lamp for small freshwater displays. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "6/9/14 W",
+        "three color modes",
+        "five brightness levels",
+        "adjustable neck"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG033",
+        "Manufacturer specifications": "6/9/14 W; three color modes; five brightness levels; adjustable neck"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "8–12/12–16/16–21 inch tanks respectively; family 0.5–19 gal"
+      },
+      "suitableFor": [
+        "Low-profile planted nano tank"
+      ],
+      "pros": [
+        "Flexible positioning and brightness control."
+      ],
+      "limitations": [
+        "Check clamp clearance; tiny advertised volumes are not stocking guidance."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/aquarium-mini-clip-on-light/01-primary.webp",
+        "alt": "Hygger Aquarium Mini Clip On Light (HG033)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/aquarium-mini-clip-on-light/02-gallery.webp",
+          "alt": "Hygger Aquarium Mini Clip On Light (HG033), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/aquarium-mini-clip-on-light/03-gallery.webp",
+          "alt": "Hygger Aquarium Mini Clip On Light (HG033), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/aquarium-mini-clip-on-light/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [
+        "5-gallon-shrimp-tank-equipment"
+      ],
+      "tags": [
+        "HG033"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg325",
+      "slug": "mini-pro-aquarium-plant-light",
+      "name": "Mini Pro Aquarium Plant Light",
+      "brand": "Hygger",
+      "category": "nano-aquariums",
+      "setups": [
+        "nano",
+        "planted"
+      ],
+      "featured": false,
+      "summary": "High-output lamp for compact planted displays.",
+      "description": "High-output lamp for compact planted displays. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "30 W",
+        "CRI at least 92"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG325",
+        "Manufacturer specifications": "30 W; CRI at least 92"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "2–10 gal"
+      },
+      "suitableFor": [
+        "Dedicated nano aquascape"
+      ],
+      "pros": [
+        "Designed specifically for small planted tanks."
+      ],
+      "limitations": [
+        "May be excessive for low-light plants; manage intensity and duration."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/mini-pro-aquarium-plant-light/01-primary.webp",
+        "alt": "Hygger Mini Pro Aquarium Plant Light (HG325)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/mini-pro-aquarium-plant-light/02-gallery.webp",
+          "alt": "Hygger Mini Pro Aquarium Plant Light (HG325), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/mini-pro-aquarium-plant-light/03-gallery.webp",
+          "alt": "Hygger Mini Pro Aquarium Plant Light (HG325), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-mini-pro-aquarium-plant-light/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG325"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg097",
+      "slug": "small-aquarium-heater",
+      "name": "Small Aquarium Heater",
+      "brand": "Hygger",
+      "category": "nano-aquariums",
+      "setups": [
+        "nano"
+      ],
+      "featured": false,
+      "summary": "Adjustable aquarium heater offered in several wattages for smaller tanks.",
+      "description": "Adjustable aquarium heater offered in several wattages for smaller tanks.",
+      "features": [
+        "15–150 W",
+        "1–25 gal variants",
+        "59–93 °F setting range"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG097",
+        "Manufacturer specifications": "15–150 W; 1–25 gal variants; 59–93 °F setting range."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Use independent thermometer; tank fit is not stocking advice."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/small-aquarium-heater/01-primary.webp",
+        "alt": "Hygger Small Aquarium Heater (HG097)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/small-aquarium-heater/02-gallery.webp",
+          "alt": "Hygger Small Aquarium Heater (HG097), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/small-aquarium-heater/03-gallery.webp",
+          "alt": "Hygger Small Aquarium Heater (HG097), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-small-aquarium-heater/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG097"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg031",
+      "slug": "aquarium-mini-portable-heater",
+      "name": "Aquarium Mini Portable Heater",
+      "brand": "Hygger",
+      "category": "nano-aquariums",
+      "setups": [
+        "nano"
+      ],
+      "featured": false,
+      "summary": "Compact aquarium heater available in several wattages.",
+      "description": "Compact aquarium heater available in several wattages.",
+      "features": [
+        "10–100 W",
+        "1–26 gal variants"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG031",
+        "Manufacturer specifications": "10–100 W; 1–26 gal variants."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Select wattage for ambient temperature and tank volume."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/aquarium-mini-portable-heater/01-primary.webp",
+        "alt": "Hygger Aquarium Mini Portable Heater (HG031)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/aquarium-mini-portable-heater/02-gallery.webp",
+          "alt": "Hygger Aquarium Mini Portable Heater (HG031), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/aquarium-mini-portable-heater/03-gallery.webp",
+          "alt": "Hygger Aquarium Mini Portable Heater (HG031), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/aquarium-mini-portable-heater/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG031"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg120",
+      "slug": "aquarium-biochemical-sponge-filter",
+      "name": "Aquarium Biochemical Sponge Filter",
+      "brand": "Hygger",
+      "category": "shrimp-tank-essentials",
+      "setups": [
+        "nano",
+        "shrimp"
+      ],
+      "featured": true,
+      "summary": "Sponge-based filtration with surfaces for microbial colonization.",
+      "description": "Sponge-based filtration with surfaces for microbial colonization. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "Dual sponge design",
+        "three sizes"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG120",
+        "Manufacturer specifications": "Dual sponge design; three sizes"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "S 5–20; M 20–55; L 55–125 gal"
+      },
+      "suitableFor": [
+        "Shrimp nursery or breeding tank"
+      ],
+      "pros": [
+        "Gentle filtration option with appropriate airflow."
+      ],
+      "limitations": [
+        "Requires suitable air supply; rinse media in removed tank water."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/aquarium-biochemical-sponge-filter/01-primary.webp",
+        "alt": "Hygger Aquarium Biochemical Sponge Filter (HG120)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/aquarium-biochemical-sponge-filter/02-gallery.webp",
+          "alt": "Hygger Aquarium Biochemical Sponge Filter (HG120), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/aquarium-biochemical-sponge-filter/03-gallery.webp",
+          "alt": "Hygger Aquarium Biochemical Sponge Filter (HG120), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/aquarium-biochemical-sponge-filter/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [
+        "shrimp-safe-filter-intake",
+        "5-gallon-shrimp-tank-equipment"
+      ],
+      "tags": [
+        "HG120"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg256",
+      "slug": "double-biochemical-sponge-filter",
+      "name": "Double Biochemical Sponge Filter",
+      "brand": "Hygger",
+      "category": "shrimp-tank-essentials",
+      "setups": [
+        "shrimp"
+      ],
+      "featured": false,
+      "summary": "Expanded sponge filtration for established tanks.",
+      "description": "Expanded sponge filtration for established tanks. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "Two sponge elements",
+        "replacement sponges separately listed"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG256",
+        "Manufacturer specifications": "Two sponge elements; replacement sponges separately listed"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "S 10–40; M 15–55 gal"
+      },
+      "suitableFor": [
+        "Larger shrimp colony"
+      ],
+      "pros": [
+        "Large filtration surface and replaceable sponges."
+      ],
+      "limitations": [
+        "Takes up interior space; check airflow and pump compatibility."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/double-biochemical-sponge-filter/01-primary.webp",
+        "alt": "Hygger Double Biochemical Sponge Filter (HG256)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/double-biochemical-sponge-filter/02-gallery.webp",
+          "alt": "Hygger Double Biochemical Sponge Filter (HG256), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/double-biochemical-sponge-filter/03-gallery.webp",
+          "alt": "Hygger Double Biochemical Sponge Filter (HG256), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-aquarium-biochemical-sponge-filter/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG256"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg176",
+      "slug": "usb-electric-aquarium-sponge-filter",
+      "name": "USB Electric Aquarium Sponge Filter",
+      "brand": "Hygger",
+      "category": "shrimp-tank-essentials",
+      "setups": [
+        "nano",
+        "shrimp"
+      ],
+      "featured": false,
+      "summary": "Powered sponge filter that collects suspended debris.",
+      "description": "Powered sponge filter that collects suspended debris. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "USB electric drive",
+        "S and M versions"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG176",
+        "Manufacturer specifications": "USB electric drive; S and M versions"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "S under 10; M under 30 gal"
+      },
+      "suitableFor": [
+        "Small shrimp display"
+      ],
+      "pros": [
+        "Alternative to conventional air-driven filtration."
+      ],
+      "limitations": [
+        "Check all intake gaps for shrimplets; confirm USB supply requirements."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/usb-electric-aquarium-sponge-filter/01-primary.webp",
+        "alt": "Hygger USB Electric Aquarium Sponge Filter (HG176)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/usb-electric-aquarium-sponge-filter/02-gallery.webp",
+          "alt": "Hygger USB Electric Aquarium Sponge Filter (HG176), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/usb-electric-aquarium-sponge-filter/03-gallery.webp",
+          "alt": "Hygger USB Electric Aquarium Sponge Filter (HG176), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-usb-electric-aquarium-sponge-filter/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [
+        "shrimp-safe-filter-intake",
+        "5-gallon-shrimp-tank-equipment"
+      ],
+      "tags": [
+        "HG176"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg258",
+      "slug": "minipro-clip-aquarium-air-pump",
+      "name": "MiniPro Clip Aquarium Air Pump",
+      "brand": "Hygger",
+      "category": "shrimp-tank-essentials",
+      "setups": [
+        "nano",
+        "shrimp"
+      ],
+      "featured": true,
+      "summary": "Small clip-mounted aeration device.",
+      "description": "Small clip-mounted aeration device. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "1.5 W",
+        "clip mount"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG258",
+        "Manufacturer specifications": "1.5 W; clip mount"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "Up to 15 gal"
+      },
+      "suitableFor": [
+        "Powering compatible shrimp sponge filter"
+      ],
+      "pros": [
+        "Space-saving mounting."
+      ],
+      "limitations": [
+        "Check pressure and airflow compatibility; use a check valve where needed."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/minipro-clip-aquarium-air-pump/01-primary.webp",
+        "alt": "Hygger MiniPro Clip Aquarium Air Pump (HG258)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/minipro-clip-aquarium-air-pump/02-gallery.webp",
+          "alt": "Hygger MiniPro Clip Aquarium Air Pump (HG258), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/minipro-clip-aquarium-air-pump/03-gallery.webp",
+          "alt": "Hygger MiniPro Clip Aquarium Air Pump (HG258), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-minipro-clip-aquarium-air-pump/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [
+        "5-gallon-shrimp-tank-equipment"
+      ],
+      "tags": [
+        "HG258"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg811",
+      "slug": "mini-air-pump",
+      "name": "Mini Air Pump",
+      "brand": "Hygger",
+      "category": "shrimp-tank-essentials",
+      "setups": [
+        "nano",
+        "shrimp"
+      ],
+      "featured": false,
+      "summary": "Low-power air supply for compact tanks.",
+      "description": "Low-power air supply for compact tanks. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "1.5 W",
+        "6.66 GPH air output"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG811",
+        "Manufacturer specifications": "1.5 W; 6.66 GPH air output"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "1–15 gal"
+      },
+      "suitableFor": [
+        "Aerating a shrimp aquarium"
+      ],
+      "pros": [
+        "Compact alternative for small air-driven equipment."
+      ],
+      "limitations": [
+        "Air delivery falls with depth and resistance; not a filter by itself."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/mini-air-pump/01-primary.webp",
+        "alt": "Hygger Mini Air Pump (HG811)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/mini-air-pump/02-gallery.webp",
+          "alt": "Hygger Mini Air Pump (HG811), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/mini-air-pump/03-gallery.webp",
+          "alt": "Hygger Mini Air Pump (HG811), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/mini-air-pump/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [
+        "5-gallon-shrimp-tank-equipment"
+      ],
+      "tags": [
+        "HG811"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hc016",
+      "slug": "mixed-neocaridina-shrimp-assortment",
+      "name": "Mixed Neocaridina Shrimp Assortment",
+      "brand": "Hygger",
+      "category": "shrimp-tank-essentials",
+      "setups": [
+        "shrimp"
+      ],
+      "featured": false,
+      "summary": "A live assortment of mixed Neocaridina shrimp, offered in several group sizes.",
+      "description": "A live assortment of mixed Neocaridina shrimp, offered in several group sizes.",
+      "features": [
+        "10, 20 or 30 shrimp options",
+        "approximately 1.5–2 cm"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HC016",
+        "Manufacturer specifications": "10, 20 or 30 shrimp options; approximately 1.5–2 cm."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Live animals require a mature tank and acclimation; check shipping terms."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/mixed-neocaridina-shrimp-assortment/01-primary.webp",
+        "alt": "Hygger Mixed Neocaridina Shrimp Assortment (HC016)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/mixed-neocaridina-shrimp-assortment/02-gallery.jpg",
+          "alt": "Hygger Mixed Neocaridina Shrimp Assortment (HC016), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-mixed-neocaridina-shrimp-assortment/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HC016"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg908",
+      "slug": "fish-tank-water-filter",
+      "name": "Fish Tank Water Filter",
+      "brand": "Hygger",
+      "category": "shrimp-tank-essentials",
+      "setups": [
+        "nano",
+        "shrimp"
+      ],
+      "featured": false,
+      "summary": "Air-driven aquarium filter with single- and dual-sponge options.",
+      "description": "Air-driven aquarium filter with single- and dual-sponge options.",
+      "features": [
+        "Single and dual sponge variants for 0.5–55 gal"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG908",
+        "Manufacturer specifications": "Single and dual sponge variants for 0.5–55 gal."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Requires air pump; match flow to livestock."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/fish-tank-water-filter/01-primary.webp",
+        "alt": "Hygger Fish Tank Water Filter (HG908)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/fish-tank-water-filter/02-gallery.webp",
+          "alt": "Hygger Fish Tank Water Filter (HG908), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/fish-tank-water-filter/03-gallery.webp",
+          "alt": "Hygger Fish Tank Water Filter (HG908), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/fish-tank-water-filter/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [
+        "shrimp-safe-filter-intake",
+        "5-gallon-shrimp-tank-equipment"
+      ],
+      "tags": [
+        "HG908"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg030",
+      "slug": "aquarium-aquascaping-tools-kit",
+      "name": "Aquarium Aquascaping Tools Kit",
+      "brand": "Hygger",
+      "category": "aquascaping-tools",
+      "setups": [
+        "planted"
+      ],
+      "featured": true,
+      "summary": "Planting and trimming tools with storage accessories.",
+      "description": "Planting and trimming tools with storage accessories.",
+      "features": [
+        "Stainless steel",
+        "scissors 9.8 in",
+        "tweezers 10.6 and 10.5 in",
+        "spatula 12.5 in"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG030",
+        "Manufacturer specifications": "Stainless steel; scissors 9.8 in; tweezers 10.6 and 10.5 in; spatula 12.5 in"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [
+        "Building and grooming planted layouts"
+      ],
+      "pros": [
+        "Covers several routine planting tasks."
+      ],
+      "limitations": [
+        "Dry tools after use; sharp tips require care."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/aquarium-aquascaping-tools-kit/01-primary.webp",
+        "alt": "Hygger Aquarium Aquascaping Tools Kit (HG030)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/aquarium-aquascaping-tools-kit/02-gallery.webp",
+          "alt": "Hygger Aquarium Aquascaping Tools Kit (HG030), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/aquarium-aquascaping-tools-kit/03-gallery.jpg",
+          "alt": "Hygger Aquarium Aquascaping Tools Kit (HG030), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/aquarium-aquascaping-tools-kit/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [
+        "choosing-aquascaping-tools"
+      ],
+      "tags": [
+        "HG030"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg965",
+      "slug": "fish-tank-cleaner-tool-kit",
+      "name": "Fish Tank Cleaner Tool Kit",
+      "brand": "Hygger",
+      "category": "aquascaping-tools",
+      "setups": [
+        "planted"
+      ],
+      "featured": false,
+      "summary": "Multi-purpose hand tools for aquarium layout upkeep.",
+      "description": "Multi-purpose hand tools for aquarium layout upkeep.",
+      "features": [
+        "Six-function kit",
+        "plant trimming, rock placement and gravel adjustment"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG965",
+        "Manufacturer specifications": "Six-function kit; plant trimming, rock placement and gravel adjustment"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [
+        "Minor rescapes and plant care"
+      ],
+      "pros": [
+        "Combines several maintenance duties."
+      ],
+      "limitations": [
+        "Overlaps HG030; select one kit according to needs."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/fish-tank-cleaner-tool-kit/01-primary.webp",
+        "alt": "Hygger Fish Tank Cleaner Tool Kit (HG965)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/fish-tank-cleaner-tool-kit/02-gallery.webp",
+          "alt": "Hygger Fish Tank Cleaner Tool Kit (HG965), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/fish-tank-cleaner-tool-kit/03-gallery.webp",
+          "alt": "Hygger Fish Tank Cleaner Tool Kit (HG965), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/fish-tank-cleaner-tool-kit/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [
+        "choosing-aquascaping-tools"
+      ],
+      "tags": [
+        "HG965"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hc015",
+      "slug": "hc015-co2-spiral-diffuser",
+      "name": "CO2 Spiral Diffuser",
+      "brand": "Hygger",
+      "category": "aquascaping-tools",
+      "setups": [
+        "planted"
+      ],
+      "featured": false,
+      "summary": "Component for introducing supplemental carbon dioxide into planted water.",
+      "description": "Component for introducing supplemental carbon dioxide into planted water.",
+      "features": [
+        "Spiral CO2 diffusion design",
+        "dimensions not verified"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HC015",
+        "Manufacturer specifications": "Spiral CO2 diffusion design; dimensions not verified"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [
+        "Pressurized CO2 aquascape"
+      ],
+      "pros": [
+        "Designed to aid gas dissolution."
+      ],
+      "limitations": [
+        "Requires compatible CO2 equipment; excessive CO2 can harm livestock."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/hc015-co2-spiral-diffuser/01-primary.webp",
+        "alt": "Hygger HC015 CO2 Spiral Diffuser (HC015)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/hc015-co2-spiral-diffuser/02-gallery.webp",
+          "alt": "Hygger HC015 CO2 Spiral Diffuser (HC015), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/hc015-co2-spiral-diffuser/03-gallery.webp",
+          "alt": "Hygger HC015 CO2 Spiral Diffuser (HC015), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-hc015-co2-spiral-diffuser/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HC015"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hc009",
+      "slug": "hc009-spiral-bubble-counter",
+      "name": "Spiral Bubble Counter",
+      "brand": "Hygger",
+      "category": "aquascaping-tools",
+      "setups": [
+        "planted"
+      ],
+      "featured": false,
+      "summary": "Visual indicator of CO2 bubble delivery.",
+      "description": "Visual indicator of CO2 bubble delivery.",
+      "features": [
+        "Spiral bubble-counting design",
+        "pressure rating not verified"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HC009",
+        "Manufacturer specifications": "Spiral bubble-counting design; pressure rating not verified"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [
+        "Monitoring injected CO2"
+      ],
+      "pros": [
+        "Makes changes in gas delivery easier to observe."
+      ],
+      "limitations": [
+        "Bubble rate does not measure dissolved CO2 concentration."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/hc009-spiral-bubble-counter/01-primary.webp",
+        "alt": "Hygger HC009 Spiral Bubble Counter (HC009)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/hc009-spiral-bubble-counter/02-gallery.webp",
+          "alt": "Hygger HC009 Spiral Bubble Counter (HC009), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/hc009-spiral-bubble-counter/03-gallery.webp",
+          "alt": "Hygger HC009 Spiral Bubble Counter (HC009), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-hc009-spiral-bubble-counter/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HC009"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hc021",
+      "slug": "co2-mini-regulator",
+      "name": "CO2 Mini Regulator",
+      "brand": "Hygger",
+      "category": "aquascaping-tools",
+      "setups": [
+        "planted"
+      ],
+      "featured": false,
+      "summary": "Regulator for controlling gas supply to planted tanks.",
+      "description": "Regulator for controlling gas supply to planted tanks.",
+      "features": [
+        "Versions with and without solenoid",
+        "detachable compact regulator"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HC021",
+        "Manufacturer specifications": "Versions with and without solenoid; detachable compact regulator"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [
+        "Compact pressurized CO2 setup"
+      ],
+      "pros": [
+        "Choice of manual or solenoid-equipped version."
+      ],
+      "limitations": [
+        "Verify cylinder thread and pressure compatibility; use proper CO2 monitoring."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/co2-mini-regulator/01-primary.webp",
+        "alt": "Hygger CO2 Mini Regulator (HC021)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/co2-mini-regulator/02-gallery.webp",
+          "alt": "Hygger CO2 Mini Regulator (HC021), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/co2-mini-regulator/03-gallery.webp",
+          "alt": "Hygger CO2 Mini Regulator (HC021), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-co2-mini-regulator/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HC021"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg108",
+      "slug": "hang-on-back-canister-filter",
+      "name": "Hang-on-back Canister Filter",
+      "brand": "Hygger",
+      "category": "filtration-maintenance",
+      "setups": [
+        "nano"
+      ],
+      "featured": true,
+      "summary": "External hang-on filtration with surface-cleaning capability.",
+      "description": "External hang-on filtration with surface-cleaning capability. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "5/6/7/8 W",
+        "surface-film removal"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG108",
+        "Manufacturer specifications": "5/6/7/8 W; surface-film removal"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "Under 10/10–20/20–40/40–60 gal respectively"
+      },
+      "suitableFor": [
+        "Freshwater community aquarium"
+      ],
+      "pros": [
+        "Several power sizes and reduced internal clutter."
+      ],
+      "limitations": [
+        "Check rim clearance; protect shrimp from intake and skimmer."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/hang-on-back-canister-filter/01-primary.webp",
+        "alt": "Hygger Hang-on-back Canister Filter (HG108)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/hang-on-back-canister-filter/02-gallery.webp",
+          "alt": "Hygger Hang-on-back Canister Filter (HG108), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/hang-on-back-canister-filter/03-gallery.webp",
+          "alt": "Hygger Hang-on-back Canister Filter (HG108), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-hang-on-back-canister-filter/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [
+        "shrimp-safe-filter-intake"
+      ],
+      "tags": [
+        "HG108"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg150",
+      "slug": "backpack-aquarium-filter",
+      "name": "Backpack Aquarium Filter",
+      "brand": "Hygger",
+      "category": "filtration-maintenance",
+      "setups": [
+        "nano"
+      ],
+      "featured": false,
+      "summary": "Rear-mounted multi-function filtration unit.",
+      "description": "Rear-mounted multi-function filtration unit. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "6 or 8 W",
+        "mechanical and biological filtration and surface-film removal"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG150",
+        "Manufacturer specifications": "6 or 8 W; mechanical and biological filtration and surface-film removal"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "6 W 5–20; 8 W 15–30 gal"
+      },
+      "suitableFor": [
+        "Small to medium display aquarium"
+      ],
+      "pros": [
+        "Combines multiple filtration tasks."
+      ],
+      "limitations": [
+        "Verify rim fit and safe intake openings; maintain media regularly."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/backpack-aquarium-filter/01-primary.webp",
+        "alt": "Hygger Backpack Aquarium Filter (HG150)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/backpack-aquarium-filter/02-gallery.webp",
+          "alt": "Hygger Backpack Aquarium Filter (HG150), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-backpack-aquarium-filter/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [
+        "shrimp-safe-filter-intake"
+      ],
+      "tags": [
+        "HG150"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg955",
+      "slug": "aquarium-gravel-cleaner",
+      "name": "Aquarium Gravel Cleaner",
+      "brand": "Hygger",
+      "category": "filtration-maintenance",
+      "setups": [],
+      "featured": false,
+      "summary": "Powered tool for substrate cleaning and water maintenance.",
+      "description": "Powered tool for substrate cleaning and water maintenance.",
+      "features": [
+        "15 or 20 W",
+        "five-function electric cleaner"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG955",
+        "Manufacturer specifications": "15 or 20 W; five-function electric cleaner"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [
+        "Regular gravel cleaning"
+      ],
+      "pros": [
+        "Reduces manual effort during maintenance."
+      ],
+      "limitations": [
+        "May disturb fine substrate or capture small shrimp; supervise closely."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/aquarium-gravel-cleaner/01-primary.webp",
+        "alt": "Hygger Aquarium Gravel Cleaner (HG955)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/aquarium-gravel-cleaner/02-gallery.webp",
+          "alt": "Hygger Aquarium Gravel Cleaner (HG955), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/aquarium-gravel-cleaner/03-gallery.webp",
+          "alt": "Hygger Aquarium Gravel Cleaner (HG955), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/aquarium-gravel-cleaner/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG955"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hgy0002",
+      "slug": "ceramic-blade-magnetic-cleaning-brush",
+      "name": "Ceramic Blade Magnetic Cleaning Brush",
+      "brand": "Hygger",
+      "category": "filtration-maintenance",
+      "setups": [],
+      "featured": false,
+      "summary": "Magnetic scraper for removing buildup on aquarium walls.",
+      "description": "Magnetic scraper for removing buildup on aquarium walls. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "Ceramic blade",
+        "S 6–12 mm glass",
+        "M 8–15 mm glass"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HGY0002",
+        "Manufacturer specifications": "Ceramic blade; S 6–12 mm glass; M 8–15 mm glass"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "Select by glass thickness"
+      },
+      "suitableFor": [
+        "Routine glass cleaning"
+      ],
+      "pros": [
+        "Allows cleaning without reaching deep into the tank."
+      ],
+      "limitations": [
+        "Avoid trapped grit and silicone seams; acrylic compatibility not verified."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/ceramic-blade-magnetic-cleaning-brush/01-primary.webp",
+        "alt": "Hygger Ceramic Blade Magnetic Cleaning Brush (HGY0002)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/ceramic-blade-magnetic-cleaning-brush/02-gallery.webp",
+          "alt": "Hygger Ceramic Blade Magnetic Cleaning Brush (HGY0002), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/ceramic-blade-magnetic-cleaning-brush/03-gallery.webp",
+          "alt": "Hygger Ceramic Blade Magnetic Cleaning Brush (HGY0002), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-ceramic-blade-magnetic-cleaning-brush/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HGY0002"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg328",
+      "slug": "pinch-siphon-aquarium-water-changer",
+      "name": "Pinch Siphon Aquarium Water Changer",
+      "brand": "Hygger",
+      "category": "filtration-maintenance",
+      "setups": [],
+      "featured": true,
+      "summary": "Extendable siphon for removing water during maintenance.",
+      "description": "Extendable siphon for removing water during maintenance. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "S 19.8–31.5 in",
+        "L 24.2–36 in"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG328",
+        "Manufacturer specifications": "S 19.8–31.5 in; L 24.2–36 in"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "S up to 30; L up to 115 gal"
+      },
+      "suitableFor": [
+        "Partial water changes"
+      ],
+      "pros": [
+        "Two reach options for different tank depths."
+      ],
+      "limitations": [
+        "Needs appropriate drainage setup; avoid siphoning livestock."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/pinch-siphon-aquarium-water-changer/01-primary.webp",
+        "alt": "Hygger Pinch Siphon Aquarium Water Changer (HG328)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/pinch-siphon-aquarium-water-changer/02-gallery.webp",
+          "alt": "Hygger Pinch Siphon Aquarium Water Changer (HG328), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-pinch-siphon-aquarium-water-changer/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG328"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg191",
+      "slug": "sweeper-aquarium-clean-light",
+      "name": "Sweeper Aquarium Clean Light",
+      "brand": "Hygger",
+      "category": "filtration-maintenance",
+      "setups": [],
+      "featured": false,
+      "summary": "UV-C aquarium unit offered in several wattages for different tank sizes.",
+      "description": "UV-C aquarium unit offered in several wattages for different tank sizes.",
+      "features": [
+        "3–11 W UV-C",
+        "listed variants cover 5–180 gal"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG191",
+        "Manufacturer specifications": "3–11 W UV-C; listed variants cover 5–180 gal."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Shield UV-C from people and livestock; follow installation instructions."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/sweeper-aquarium-clean-light/01-primary.webp",
+        "alt": "Hygger Sweeper Aquarium Clean Light (HG191)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/sweeper-aquarium-clean-light/02-gallery.webp",
+          "alt": "Hygger Sweeper Aquarium Clean Light (HG191), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/sweeper-aquarium-clean-light/03-gallery.webp",
+          "alt": "Hygger Sweeper Aquarium Clean Light (HG191), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-sweeper-aquarium-clean-light/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG191"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg080",
+      "slug": "aquarium-cleaning-water-changer-kit",
+      "name": "Aquarium Cleaning Water Changer Kit",
+      "brand": "Hygger",
+      "category": "filtration-maintenance",
+      "setups": [],
+      "featured": false,
+      "summary": "Squeeze-bulb water changer with interchangeable aquarium maintenance attachments.",
+      "description": "Squeeze-bulb water changer with interchangeable aquarium maintenance attachments.",
+      "features": [
+        "10-in-1 kit with squeeze bulb and interchangeable attachments"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG080",
+        "Manufacturer specifications": "10-in-1 kit with squeeze bulb and interchangeable attachments."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Best for targeted cleaning; avoid suction of small livestock."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/aquarium-cleaning-water-changer-kit/01-primary.webp",
+        "alt": "Hygger Aquarium Cleaning Water Changer Kit (HG080)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/aquarium-cleaning-water-changer-kit/02-gallery.webp",
+          "alt": "Hygger Aquarium Cleaning Water Changer Kit (HG080), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/aquarium-cleaning-water-changer-kit/03-gallery.webp",
+          "alt": "Hygger Aquarium Cleaning Water Changer Kit (HG080), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/aquarium-siphon-coral-feeder-kit/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG080"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg957",
+      "slug": "planted-aquarium-lighting",
+      "name": "Planted Aquarium Lighting",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [
+        "planted"
+      ],
+      "featured": false,
+      "summary": "Overhead lighting family for freshwater planted aquariums.",
+      "description": "Overhead lighting family for freshwater planted aquariums. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "20/26/36/48/60/72 W"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG957",
+        "Manufacturer specifications": "20/26/36/48/60/72 W"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "12–18/18–24/24–30/30–36/36–42/48–55 in respectively"
+      },
+      "suitableFor": [
+        "General planted tank lighting"
+      ],
+      "pros": [
+        "Broad selection of fixture sizes."
+      ],
+      "limitations": [
+        "Choose actual light rather than spare accessories; plant needs vary with depth."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/planted-aquarium-lighting/01-primary.webp",
+        "alt": "Hygger Planted Aquarium Lighting (HG957)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/planted-aquarium-lighting/02-gallery.webp",
+          "alt": "Hygger Planted Aquarium Lighting (HG957), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/planted-aquarium-lighting/03-gallery.webp",
+          "alt": "Hygger Planted Aquarium Lighting (HG957), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/planted-aquarium-lighting/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG957"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg248",
+      "slug": "naturelite-aquarium-light",
+      "name": "NatureLite Aquarium Light",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [
+        "planted"
+      ],
+      "featured": false,
+      "summary": "Lighting fixture family for freshwater displays.",
+      "description": "Lighting fixture family for freshwater displays. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "20/26/35/40/50/60 W"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG248",
+        "Manufacturer specifications": "20/26/35/40/50/60 W"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "12–18/18–24/24–30/30–36/36–48/48–52 in respectively"
+      },
+      "suitableFor": [
+        "Medium or larger planted aquarium"
+      ],
+      "pros": [
+        "Multiple lengths for matching tank dimensions."
+      ],
+      "limitations": [
+        "Do not infer plant-level PAR from wattage alone."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/naturelite-aquarium-light/01-primary.jpg",
+        "alt": "Hygger NatureLite Aquarium Light (HG248)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/naturelite-aquarium-light/02-gallery.webp",
+          "alt": "Hygger NatureLite Aquarium Light (HG248), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/naturelite-aquarium-light/03-gallery.webp",
+          "alt": "Hygger NatureLite Aquarium Light (HG248), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-naturelite-aquarium-light/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG248"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg297",
+      "slug": "flex-clip-on-aquarium-light",
+      "name": "Flex Clip-On Aquarium Light",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [
+        "nano",
+        "planted"
+      ],
+      "featured": true,
+      "summary": "Clip-mounted light available in several power levels.",
+      "description": "Clip-mounted light available in several power levels. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "9/12/18/22/32 W",
+        "rim up to 0.9 in thick"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG297",
+        "Manufacturer specifications": "9/12/18/22/32 W; rim up to 0.9 in thick"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "6–10/10–14/14–18/18–21.5/21.5–27.5 in respectively"
+      },
+      "suitableFor": [
+        "Open-top freshwater setup"
+      ],
+      "pros": [
+        "Avoids full-width resting fixture mounts."
+      ],
+      "limitations": [
+        "Check mounting surface and lid clearance."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/flex-clip-on-aquarium-light/01-primary.webp",
+        "alt": "Hygger Flex Clip-On Aquarium Light (HG297)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/flex-clip-on-aquarium-light/02-gallery.webp",
+          "alt": "Hygger Flex Clip-On Aquarium Light (HG297), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/flex-clip-on-aquarium-light/03-gallery.webp",
+          "alt": "Hygger Flex Clip-On Aquarium Light (HG297), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-flex-clip-on-aquarium-light/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG297"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg326",
+      "slug": "mono-tube-aquarium-heater",
+      "name": "Mono Tube Aquarium Heater",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [],
+      "featured": false,
+      "summary": "Tube-style heater offered in a wide range of outputs.",
+      "description": "Tube-style heater offered in a wide range of outputs. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "25/50/100/200/300/500 W"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG326",
+        "Manufacturer specifications": "25/50/100/200/300/500 W"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "5–10/8–16/10–26/25–50/40–90/66–135 gal respectively"
+      },
+      "suitableFor": [
+        "Freshwater temperature management"
+      ],
+      "pros": [
+        "Useful size selection across common tanks."
+      ],
+      "limitations": [
+        "Actual heating needs depend on room temperature; follow immersion instructions."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/mono-tube-aquarium-heater/01-primary.webp",
+        "alt": "Hygger Mono Tube Aquarium Heater (HG326)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/mono-tube-aquarium-heater/02-gallery.webp",
+          "alt": "Hygger Mono Tube Aquarium Heater (HG326), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/mono-tube-aquarium-heater/03-gallery.webp",
+          "alt": "Hygger Mono Tube Aquarium Heater (HG326), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-mono-tube-aquarium-heater/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG326"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg309",
+      "slug": "powerview-portable-air-pump",
+      "name": "PowerView Portable Air Pump",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [],
+      "featured": false,
+      "summary": "Rechargeable portable aeration unit.",
+      "description": "Rechargeable portable aeration unit. Check the manufacturer’s fit details for the specific variant before buying.",
+      "features": [
+        "3/5/6 W",
+        "30/64/80 GPH",
+        "2200/3500/4800 mAh battery respectively"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG309",
+        "Manufacturer specifications": "3/5/6 W; 30/64/80 GPH; 2200/3500/4800 mAh battery respectively"
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": "Up to 60/100/150 gal respectively"
+      },
+      "suitableFor": [
+        "Backup aeration and transport"
+      ],
+      "pros": [
+        "Battery power provides flexibility during outages."
+      ],
+      "limitations": [
+        "Runtime depends on operating conditions; verify before relying on it as emergency backup."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/powerview-portable-air-pump/01-primary.webp",
+        "alt": "Hygger PowerView Portable Air Pump (HG309)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/powerview-portable-air-pump/02-gallery.webp",
+          "alt": "Hygger PowerView Portable Air Pump (HG309), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/powerview-portable-air-pump/03-gallery.webp",
+          "alt": "Hygger PowerView Portable Air Pump (HG309), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-powerview-portable-air-pump/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG309"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hgy0014",
+      "slug": "retractable-aquarium-light-bracket",
+      "name": "Retractable Aquarium Light Bracket",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [],
+      "featured": false,
+      "summary": "Height-adjustable bracket for raising a compatible aquarium light.",
+      "description": "Height-adjustable bracket for raising a compatible aquarium light.",
+      "features": [
+        "1 or 1.7 in base",
+        "raises compatible fixtures up to 6 or 8.3 in"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HGY0014",
+        "Manufacturer specifications": "1 or 1.7 in base; raises compatible fixtures up to 6 or 8.3 in."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Check fixture and rim compatibility."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/retractable-aquarium-light-bracket/01-primary.webp",
+        "alt": "Hygger Retractable Aquarium Light Bracket (HGY0014)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/retractable-aquarium-light-bracket/02-gallery.jpg",
+          "alt": "Hygger Retractable Aquarium Light Bracket (HGY0014), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/retractable-aquarium-light-bracket/03-gallery.jpg",
+          "alt": "Hygger Retractable Aquarium Light Bracket (HGY0014), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-retractable-aquarium-light-bracket/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HGY0014"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg978",
+      "slug": "led-fish-tank-lights",
+      "name": "LED Fish Tank Lights",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [
+        "planted"
+      ],
+      "featured": false,
+      "summary": "Aquarium LED fixture with adjustable brightness and timing.",
+      "description": "Aquarium LED fixture with adjustable brightness and timing.",
+      "features": [
+        "14–42 W",
+        "tank lengths 12–54 in",
+        "adjustable timer and brightness"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG978",
+        "Manufacturer specifications": "14–42 W; tank lengths 12–54 in; adjustable timer and brightness."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Choose length and light intensity for plants."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/led-fish-tank-lights/01-primary.webp",
+        "alt": "Hygger LED Fish Tank Lights (HG978)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/led-fish-tank-lights/02-gallery.webp",
+          "alt": "Hygger LED Fish Tank Lights (HG978), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/led-fish-tank-lights/03-gallery.webp",
+          "alt": "Hygger LED Fish Tank Lights (HG978), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/led-fish-tank-lights/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG978"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg999",
+      "slug": "auto-on-off-led-aquarium-light",
+      "name": "Auto On Off LED Aquarium Light",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [
+        "planted"
+      ],
+      "featured": false,
+      "summary": "Programmable WRGB aquarium light with automatic on and off scheduling.",
+      "description": "Programmable WRGB aquarium light with automatic on and off scheduling.",
+      "features": [
+        "14–42 W",
+        "12–54 in tanks",
+        "programmable WRGB lighting"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG999",
+        "Manufacturer specifications": "14–42 W; 12–54 in tanks; programmable WRGB lighting."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Check variant length and schedule."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/auto-on-off-led-aquarium-light/01-primary.webp",
+        "alt": "Hygger Auto On Off LED Aquarium Light (HG999)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/auto-on-off-led-aquarium-light/02-gallery.webp",
+          "alt": "Hygger Auto On Off LED Aquarium Light (HG999), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/auto-on-off-led-aquarium-light/03-gallery.webp",
+          "alt": "Hygger Auto On Off LED Aquarium Light (HG999), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/auto-on-off-led-aquarium-light/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG999"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg043",
+      "slug": "submersible-double-quartz-heater",
+      "name": "Submersible Double Quartz Heater",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [],
+      "featured": false,
+      "summary": "Submersible double-quartz heater for larger aquariums.",
+      "description": "Submersible double-quartz heater for larger aquariums.",
+      "features": [
+        "300–1000 W",
+        "40–260 gal depending on variant"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG043",
+        "Manufacturer specifications": "300–1000 W; 40–260 gal depending on variant."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Use a separate thermometer. This heater is intended for larger aquariums."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/submersible-double-quartz-heater/01-primary.webp",
+        "alt": "Hygger Submersible Double Quartz Heater (HG043)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/submersible-double-quartz-heater/02-gallery.webp",
+          "alt": "Hygger Submersible Double Quartz Heater (HG043), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/submersible-double-quartz-heater/03-gallery.webp",
+          "alt": "Hygger Submersible Double Quartz Heater (HG043), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/submersible-double-quartz-heater/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG043"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg095",
+      "slug": "ac-ultra-quiet-air-pump",
+      "name": "AC Ultra Quiet Air Pump",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [],
+      "featured": false,
+      "summary": "AC-powered aquarium air pump available in three wattages.",
+      "description": "AC-powered aquarium air pump available in three wattages.",
+      "features": [
+        "4, 7 or 11 W",
+        "manufacturer ratings up to 300–600 gal"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG095",
+        "Manufacturer specifications": "4, 7 or 11 W; manufacturer ratings up to 300–600 gal."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Match airflow to depth and equipment."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/ac-ultra-quiet-air-pump/01-primary.webp",
+        "alt": "Hygger AC Ultra Quiet Air Pump (HG095)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/ac-ultra-quiet-air-pump/02-gallery.webp",
+          "alt": "Hygger AC Ultra Quiet Air Pump (HG095), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/ac-ultra-quiet-air-pump/03-gallery.webp",
+          "alt": "Hygger AC Ultra Quiet Air Pump (HG095), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-ac-ultra-quiet-air-pump/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG095"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg005",
+      "slug": "submersible-aquarium-led-light",
+      "name": "Submersible Aquarium LED Light",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [],
+      "featured": false,
+      "summary": "Submersible LED fixture with natural and custom lighting modes.",
+      "description": "Submersible LED fixture with natural and custom lighting modes.",
+      "features": [
+        "6–16 W",
+        "8–51 in tank lengths",
+        "natural and custom modes"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG005",
+        "Manufacturer specifications": "6–16 W; 8–51 in tank lengths; natural and custom modes."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Check freshwater compatibility and mounting."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/submersible-aquarium-led-light/01-primary.webp",
+        "alt": "Hygger Submersible Aquarium LED Light (HG005)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/submersible-aquarium-led-light/02-gallery.webp",
+          "alt": "Hygger Submersible Aquarium LED Light (HG005), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/submersible-aquarium-led-light/03-gallery.webp",
+          "alt": "Hygger Submersible Aquarium LED Light (HG005), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-submersible-aquarium-led-light/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG005"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg018",
+      "slug": "full-spectrum-clip-on-light",
+      "name": "Full Spectrum Clip On Light",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [
+        "planted"
+      ],
+      "featured": false,
+      "summary": "Full-spectrum clip-on aquarium light available in multiple lengths.",
+      "description": "Full-spectrum clip-on aquarium light available in multiple lengths.",
+      "features": [
+        "14–42 W",
+        "11–55 in tank lengths"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG018",
+        "Manufacturer specifications": "14–42 W; 11–55 in tank lengths."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Check rim thickness and fixture fit."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/full-spectrum-clip-on-light/01-primary.webp",
+        "alt": "Hygger Full Spectrum Clip On Light (HG018)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/full-spectrum-clip-on-light/02-gallery.webp",
+          "alt": "Hygger Full Spectrum Clip On Light (HG018), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/full-spectrum-clip-on-light/03-gallery.webp",
+          "alt": "Hygger Full Spectrum Clip On Light (HG018), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/full-spectrum-clip-on-light/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG018"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg998",
+      "slug": "etl-certification-aquarium-heater",
+      "name": "ETL Certification Aquarium Heater",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [],
+      "featured": false,
+      "summary": "Adjustable aquarium heater available in several wattages.",
+      "description": "Adjustable aquarium heater available in several wattages.",
+      "features": [
+        "50–300 W",
+        "manufacturer maximums 15–80 gal"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG998",
+        "Manufacturer specifications": "50–300 W; manufacturer maximums 15–80 gal."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Confirm wattage and use thermometer."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/etl-certification-aquarium-heater/01-primary.webp",
+        "alt": "Hygger ETL Certification Aquarium Heater (HG998)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/etl-certification-aquarium-heater/02-gallery.webp",
+          "alt": "Hygger ETL Certification Aquarium Heater (HG998), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-etl-certification-aquarium-heater/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG998"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg128",
+      "slug": "slim-led-light",
+      "name": "Slim LED Light",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [
+        "planted"
+      ],
+      "featured": false,
+      "summary": "Slim full-spectrum aquarium light with adjustable output.",
+      "description": "Slim full-spectrum aquarium light with adjustable output.",
+      "features": [
+        "14–48 W",
+        "12–54 in tanks",
+        "adjustable full-spectrum lighting"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG128",
+        "Manufacturer specifications": "14–48 W; 12–54 in tanks; adjustable full-spectrum lighting."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Select suitable length and intensity."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/slim-led-light/01-primary.webp",
+        "alt": "Hygger Slim LED Light (HG128)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/slim-led-light/02-gallery.jpg",
+          "alt": "Hygger Slim LED Light (HG128), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/slim-led-light/03-gallery.webp",
+          "alt": "Hygger Slim LED Light (HG128), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-slim-led-light/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG128"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg070",
+      "slug": "cross-flow-wave-pump",
+      "name": "Cross-flow Wave Pump",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [],
+      "featured": false,
+      "summary": "Cross-flow pump for aquariums that need strong circulation.",
+      "description": "Cross-flow pump for aquariums that need strong circulation.",
+      "features": [
+        "12–25 W",
+        "1321–2380 GPH",
+        "manufacturer maximums 60–265 gal"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG070",
+        "Manufacturer specifications": "12–25 W; 1321–2380 GPH; manufacturer maximums 60–265 gal."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Strong current may be unsuitable for shrimp or slow swimmers."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/cross-flow-wave-pump/01-primary.webp",
+        "alt": "Hygger Cross-flow Wave Pump (HG070)",
+        "manufacturer": true
+      },
+      "gallery": [],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/cross-flow-wave-pump/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG070"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg075",
+      "slug": "aquarium-led-plant-light",
+      "name": "Aquarium LED Plant Light",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [
+        "nano",
+        "planted"
+      ],
+      "featured": false,
+      "summary": "Timed LED lighting for planted aquariums, available in several sizes.",
+      "description": "Timed LED lighting for planted aquariums, available in several sizes.",
+      "features": [
+        "12–48 W",
+        "7–54 in tank lengths",
+        "timed lighting"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG075",
+        "Manufacturer specifications": "12–48 W; 7–54 in tank lengths; timed lighting."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Adjust schedule to plant needs and algae growth."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/aquarium-led-plant-light/01-primary.webp",
+        "alt": "Hygger Aquarium LED Plant Light (HG075)",
+        "manufacturer": true
+      },
+      "gallery": [],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/aquarium-led-plant-light/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG075"
+      ],
+      "demo": false
+    },
+    {
+      "id": "hygger-hg135",
+      "slug": "dunker-pro-submersible-aquarium-led-light",
+      "name": "Dunker Pro Submersible Aquarium LED Light",
+      "brand": "Hygger",
+      "category": "lighting-equipment",
+      "setups": [],
+      "featured": false,
+      "summary": "Submersible freshwater LED fixture with multiple length and power options.",
+      "description": "Submersible freshwater LED fixture with multiple length and power options.",
+      "features": [
+        "8–24 W",
+        "8–54 in tank lengths",
+        "IP68 fixture"
+      ],
+      "specs": {
+        "Manufacturer SKU": "HG135",
+        "Manufacturer specifications": "8–24 W; 8–54 in tank lengths; IP68 fixture."
+      },
+      "tankSize": {
+        "minGallons": null,
+        "maxGallons": null,
+        "note": ""
+      },
+      "suitableFor": [],
+      "pros": [],
+      "limitations": [
+        "Freshwater use; check mounting and keep controller dry."
+      ],
+      "image": {
+        "src": "assets/images/products/hygger/dunker-pro-submersible-aquarium-led-light/01-primary.webp",
+        "alt": "Hygger Dunker Pro Submersible Aquarium LED Light (HG135)",
+        "manufacturer": true
+      },
+      "gallery": [
+        {
+          "src": "assets/images/products/hygger/dunker-pro-submersible-aquarium-led-light/02-gallery.webp",
+          "alt": "Hygger Dunker Pro Submersible Aquarium LED Light (HG135), manufacturer gallery image 2",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        },
+        {
+          "src": "assets/images/products/hygger/dunker-pro-submersible-aquarium-led-light/03-gallery.webp",
+          "alt": "Hygger Dunker Pro Submersible Aquarium LED Light (HG135), manufacturer gallery image 3",
+          "caption": "Image supplied by Hygger.",
+          "manufacturer": true
+        }
+      ],
+      "offers": [
+        {
+          "retailer": "hygger",
+          "url": "https://www.hygger-online.com/product/hygger-dunker-pro-submersible-aquarium-led-light/?ref=lvqhhaes",
+          "affiliate": true,
+          "lastChecked": null
+        }
+      ],
+      "relatedGuides": [],
+      "tags": [
+        "HG135"
+      ],
+      "demo": false
+    },
     {
       "id": "agz-0001",
       "slug": "stainless-steel-aquascaping-tool-set",

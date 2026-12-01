@@ -1,0 +1,66 @@
+{
+  "position": -76,
+  "id": "hygger-hg328",
+  "slug": "pinch-siphon-aquarium-water-changer",
+  "name": "Pinch Siphon Aquarium Water Changer",
+  "brand": "Hygger",
+  "category": "filtration-maintenance",
+  "setups": [],
+  "featured": true,
+  "summary": "Extendable siphon for removing water during maintenance.",
+  "description": "Extendable siphon for removing water during maintenance. Check the manufacturer’s fit details for the specific variant before buying.",
+  "features": [
+    "S 19.8–31.5 in",
+    "L 24.2–36 in"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HG328"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "S 19.8–31.5 in; L 24.2–36 in"
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": "S up to 30; L up to 115 gal"
+  },
+  "suitableFor": [
+    "Partial water changes"
+  ],
+  "pros": [
+    "Two reach options for different tank depths."
+  ],
+  "limitations": [
+    "Needs appropriate drainage setup; avoid siphoning livestock."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/pinch-siphon-aquarium-water-changer/01-primary.webp",
+    "alt": "Hygger Pinch Siphon Aquarium Water Changer (HG328)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/pinch-siphon-aquarium-water-changer/02-gallery.webp",
+      "alt": "Hygger Pinch Siphon Aquarium Water Changer (HG328), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/hygger-pinch-siphon-aquarium-water-changer/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HG328"
+  ],
+  "demo": false
+}

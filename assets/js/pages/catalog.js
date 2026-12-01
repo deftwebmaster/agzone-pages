@@ -9,7 +9,7 @@ import { productCard } from '../modules/cards.js';
 import { esc, debounce } from '../modules/site.js';
 
 const SORTS = {
-  featured: (a, b) => (b.p.featured - a.p.featured) || (b.score - a.score) || a.p.name.localeCompare(b.p.name),
+  featured: (a, b) => (Number(Boolean(a.p.demo)) - Number(Boolean(b.p.demo))) || (b.p.featured - a.p.featured) || (b.score - a.score) || a.p.name.localeCompare(b.p.name),
   relevance: (a, b) => (b.score - a.score) || (b.p.featured - a.p.featured) || a.p.name.localeCompare(b.p.name),
   'name-asc': (a, b) => a.p.name.localeCompare(b.p.name),
   'name-desc': (a, b) => b.p.name.localeCompare(a.p.name),

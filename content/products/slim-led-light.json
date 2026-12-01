@@ -1,0 +1,71 @@
+{
+  "position": -60,
+  "id": "hygger-hg128",
+  "slug": "slim-led-light",
+  "name": "Slim LED Light",
+  "brand": "Hygger",
+  "category": "lighting-equipment",
+  "setups": [
+    "planted"
+  ],
+  "featured": false,
+  "summary": "Slim full-spectrum aquarium light with adjustable output.",
+  "description": "Slim full-spectrum aquarium light with adjustable output.",
+  "features": [
+    "14–48 W",
+    "12–54 in tanks",
+    "adjustable full-spectrum lighting"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HG128"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "14–48 W; 12–54 in tanks; adjustable full-spectrum lighting."
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": ""
+  },
+  "suitableFor": [],
+  "pros": [],
+  "limitations": [
+    "Select suitable length and intensity."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/slim-led-light/01-primary.webp",
+    "alt": "Hygger Slim LED Light (HG128)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/slim-led-light/02-gallery.jpg",
+      "alt": "Hygger Slim LED Light (HG128), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    },
+    {
+      "src": "assets/images/products/hygger/slim-led-light/03-gallery.webp",
+      "alt": "Hygger Slim LED Light (HG128), manufacturer gallery image 3",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/hygger-slim-led-light/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HG128"
+  ],
+  "demo": false
+}

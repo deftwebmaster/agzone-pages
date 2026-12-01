@@ -1,0 +1,59 @@
+{
+  "position": -58,
+  "id": "hygger-hg075",
+  "slug": "aquarium-led-plant-light",
+  "name": "Aquarium LED Plant Light",
+  "brand": "Hygger",
+  "category": "lighting-equipment",
+  "setups": [
+    "nano",
+    "planted"
+  ],
+  "featured": false,
+  "summary": "Timed LED lighting for planted aquariums, available in several sizes.",
+  "description": "Timed LED lighting for planted aquariums, available in several sizes.",
+  "features": [
+    "12–48 W",
+    "7–54 in tank lengths",
+    "timed lighting"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HG075"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "12–48 W; 7–54 in tank lengths; timed lighting."
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": ""
+  },
+  "suitableFor": [],
+  "pros": [],
+  "limitations": [
+    "Adjust schedule to plant needs and algae growth."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/aquarium-led-plant-light/01-primary.webp",
+    "alt": "Hygger Aquarium LED Plant Light (HG075)",
+    "manufacturer": true
+  },
+  "gallery": [],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/aquarium-led-plant-light/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HG075"
+  ],
+  "demo": false
+}

@@ -1,0 +1,56 @@
+{
+  "position": -59,
+  "id": "hygger-hg070",
+  "slug": "cross-flow-wave-pump",
+  "name": "Cross-flow Wave Pump",
+  "brand": "Hygger",
+  "category": "lighting-equipment",
+  "setups": [],
+  "featured": false,
+  "summary": "Cross-flow pump for aquariums that need strong circulation.",
+  "description": "Cross-flow pump for aquariums that need strong circulation.",
+  "features": [
+    "12–25 W",
+    "1321–2380 GPH",
+    "manufacturer maximums 60–265 gal"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HG070"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "12–25 W; 1321–2380 GPH; manufacturer maximums 60–265 gal."
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": ""
+  },
+  "suitableFor": [],
+  "pros": [],
+  "limitations": [
+    "Strong current may be unsuitable for shrimp or slow swimmers."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/cross-flow-wave-pump/01-primary.webp",
+    "alt": "Hygger Cross-flow Wave Pump (HG070)",
+    "manufacturer": true
+  },
+  "gallery": [],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/cross-flow-wave-pump/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HG070"
+  ],
+  "demo": false
+}

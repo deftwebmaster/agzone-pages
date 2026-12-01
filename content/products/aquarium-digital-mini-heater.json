@@ -1,0 +1,77 @@
+{
+  "position": -97,
+  "id": "hygger-hg083",
+  "slug": "aquarium-digital-mini-heater",
+  "name": "Aquarium Digital Mini Heater",
+  "brand": "Hygger",
+  "category": "nano-aquariums",
+  "setups": [
+    "nano"
+  ],
+  "featured": true,
+  "summary": "Small heater with external digital adjustment.",
+  "description": "Small heater with external digital adjustment. Check the manufacturer’s fit details for the specific variant before buying.",
+  "features": [
+    "15/25/50/75 W",
+    "68–90 °F",
+    "stated accuracy ±2 °F"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HG083"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "15/25/50/75 W; 68–90 °F; stated accuracy ±2 °F"
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": "Variant maxima 2.64/5.3/11.9/15.9 gal respectively"
+  },
+  "suitableFor": [
+    "Temperature control in nano freshwater tanks"
+  ],
+  "pros": [
+    "Compact footprint and visible temperature."
+  ],
+  "limitations": [
+    "Use independent thermometer; manufacturer minimum volume is not a livestock housing recommendation."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/aquarium-digital-mini-heater/01-primary.webp",
+    "alt": "Hygger Aquarium Digital Mini Heater (HG083)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/aquarium-digital-mini-heater/02-gallery.webp",
+      "alt": "Hygger Aquarium Digital Mini Heater (HG083), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    },
+    {
+      "src": "assets/images/products/hygger/aquarium-digital-mini-heater/03-gallery.webp",
+      "alt": "Hygger Aquarium Digital Mini Heater (HG083), manufacturer gallery image 3",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/hygger-aquarium-digital-mini-heater/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [
+    "5-gallon-shrimp-tank-equipment"
+  ],
+  "tags": [
+    "HG083"
+  ],
+  "demo": false
+}

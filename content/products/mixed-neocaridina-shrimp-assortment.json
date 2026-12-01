@@ -1,0 +1,64 @@
+{
+  "position": -87,
+  "id": "hygger-hc016",
+  "slug": "mixed-neocaridina-shrimp-assortment",
+  "name": "Mixed Neocaridina Shrimp Assortment",
+  "brand": "Hygger",
+  "category": "shrimp-tank-essentials",
+  "setups": [
+    "shrimp"
+  ],
+  "featured": false,
+  "summary": "A live assortment of mixed Neocaridina shrimp, offered in several group sizes.",
+  "description": "A live assortment of mixed Neocaridina shrimp, offered in several group sizes.",
+  "features": [
+    "10, 20 or 30 shrimp options",
+    "approximately 1.5–2 cm"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HC016"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "10, 20 or 30 shrimp options; approximately 1.5–2 cm."
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": ""
+  },
+  "suitableFor": [],
+  "pros": [],
+  "limitations": [
+    "Live animals require a mature tank and acclimation; check shipping terms."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/mixed-neocaridina-shrimp-assortment/01-primary.webp",
+    "alt": "Hygger Mixed Neocaridina Shrimp Assortment (HC016)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/mixed-neocaridina-shrimp-assortment/02-gallery.jpg",
+      "alt": "Hygger Mixed Neocaridina Shrimp Assortment (HC016), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/hygger-mixed-neocaridina-shrimp-assortment/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HC016"
+  ],
+  "demo": false
+}

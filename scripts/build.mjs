@@ -62,7 +62,10 @@ function specsObject(specs) {
 function publicGallery(items) {
   return (items || []).map((item) => item.photo
     ? { photo: item.photo, alt: item.alt || '', caption: item.caption || '' }
-    : { src: mediaPath(item.src), alt: item.alt || '', caption: item.caption || '' });
+    : {
+        src: mediaPath(item.src), alt: item.alt || '', caption: item.caption || '',
+        ...(item.manufacturer && { manufacturer: true })
+      });
 }
 
 function loadContent() {
@@ -117,7 +120,10 @@ function loadContent() {
       suitableFor: item.suitableFor || [],
       pros: item.pros || [],
       limitations: item.limitations || [],
-      image: { src: mediaPath(item.image?.src), alt: item.image?.alt || '' },
+      image: {
+        src: mediaPath(item.image?.src), alt: item.image?.alt || '',
+        ...(item.image?.manufacturer && { manufacturer: true })
+      },
       gallery: publicGallery(item.gallery),
       offers: (item.offers || []).map((offer) => ({
         retailer: offer.retailer,

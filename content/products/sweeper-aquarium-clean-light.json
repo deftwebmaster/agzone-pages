@@ -1,0 +1,68 @@
+{
+  "position": -75,
+  "id": "hygger-hg191",
+  "slug": "sweeper-aquarium-clean-light",
+  "name": "Sweeper Aquarium Clean Light",
+  "brand": "Hygger",
+  "category": "filtration-maintenance",
+  "setups": [],
+  "featured": false,
+  "summary": "UV-C aquarium unit offered in several wattages for different tank sizes.",
+  "description": "UV-C aquarium unit offered in several wattages for different tank sizes.",
+  "features": [
+    "3–11 W UV-C",
+    "listed variants cover 5–180 gal"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HG191"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "3–11 W UV-C; listed variants cover 5–180 gal."
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": ""
+  },
+  "suitableFor": [],
+  "pros": [],
+  "limitations": [
+    "Shield UV-C from people and livestock; follow installation instructions."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/sweeper-aquarium-clean-light/01-primary.webp",
+    "alt": "Hygger Sweeper Aquarium Clean Light (HG191)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/sweeper-aquarium-clean-light/02-gallery.webp",
+      "alt": "Hygger Sweeper Aquarium Clean Light (HG191), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    },
+    {
+      "src": "assets/images/products/hygger/sweeper-aquarium-clean-light/03-gallery.webp",
+      "alt": "Hygger Sweeper Aquarium Clean Light (HG191), manufacturer gallery image 3",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/hygger-sweeper-aquarium-clean-light/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HG191"
+  ],
+  "demo": false
+}

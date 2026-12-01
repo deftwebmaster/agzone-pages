@@ -7,7 +7,7 @@ After changing content in Pages CMS, run `node scripts/build.mjs` first so the p
 ## Structure
 - `index.html`, `products/`, `products/<slug>/`, `categories/<id>/`, `guides/`, `about/`, policy pages, `404.html`
 - `content/` — source files edited in Pages CMS (products, categories, guides, and the rest)
-- `data/products.json` — published catalog (products, categories, setups, retailers). DEMO data: fictional brands/products
+- `data/products.json` — published catalog (products, categories, setups, retailers). Includes manufacturer-sourced Hygger listings and clearly marked demonstrations
 - `data/guides.json` — published guide metadata and article HTML; `data/image-credits.json` — photo licences (Wikimedia Commons)
 - `assets/css/main.css` — design system; `assets/js/main.js` + `modules/` + `pages/` — ES modules
 - `assets/js/config.js` — GA4 ID placeholder (empty = analytics disabled) and consent settings

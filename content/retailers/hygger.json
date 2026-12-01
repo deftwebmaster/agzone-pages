@@ -1,9 +1,9 @@
 {
   "position": 1,
   "id": "hygger",
-  "name": "hygger",
-  "website": null,
-  "affiliateProgram": null,
-  "status": "prospect",
-  "note": "Potential partner. Confirm official store URL and affiliate program terms before use."
+  "name": "Hygger",
+  "website": "https://www.hygger-online.com/",
+  "affiliateProgram": "Hygger",
+  "status": "affiliate-links",
+  "note": "Shopping links use the supplied Hygger referral URLs."
 }

@@ -36,7 +36,12 @@ export default async function initProduct() {
   const images = buildImages(p);
   const relatedGuides = (p.relatedGuides || []).map((s) => guides.guideBySlug.get(s)).filter(Boolean);
   const related = relatedProducts(p, catalog);
-  const quick = Object.entries(p.specs || {}).slice(0, 3);
+  const specs = Object.entries(p.specs || {});
+  const sku = p.specs?.['Manufacturer SKU'];
+  const quick = specs.filter(([name]) => !['Manufacturer SKU', 'Manufacturer specifications'].includes(name)).slice(0, 3);
+  const fit = tankNote(p);
+  const hasSetups = Boolean(fit || p.suitableFor?.length);
+  const hasPros = Boolean(p.pros?.length);
 
   main.innerHTML = `
   <div class="container">
@@ -52,7 +57,7 @@ export default async function initProduct() {
     <div class="product-hero">
       ${galleryHTML(images)}
       <div class="product-info">
-        <p class="product-info__brand">${esc(p.brand)}</p>
+        <p class="product-info__brand">${esc(p.brand)}${sku ? ` · ${esc(sku)}` : ''}</p>
         <h1>${esc(p.name)}</h1>
         <p class="product-info__summary">${esc(p.summary)}</p>
         <div class="product-info__pills">
@@ -70,8 +75,8 @@ export default async function initProduct() {
     <div class="container"><ul>
       <li><a href="#overview">Overview</a></li>
       <li><a href="#specifications">Specifications</a></li>
-      <li><a href="#setups">Suitable setups</a></li>
-      <li><a href="#pros-limitations">Pros &amp; limitations</a></li>
+      ${hasSetups ? '<li><a href="#setups">Suitable setups</a></li>' : ''}
+      <li><a href="#pros-limitations">${hasPros ? 'Pros &amp; limitations' : 'Limitations'}</a></li>
       ${relatedGuides.length ? '<li><a href="#guides">Buying guides</a></li>' : ''}
       ${related.length ? '<li><a href="#related">Related products</a></li>' : ''}
     </ul></div>
@@ -99,26 +104,26 @@ export default async function initProduct() {
         <caption class="sr-only">Specifications for ${esc(p.name)}</caption>
         <tbody>
           <tr><th scope="row">Brand</th><td>${esc(p.brand)}</td></tr>
-          ${Object.entries(p.specs || {}).map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}
+          ${specs.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}
           <tr><th scope="row">Category</th><td><a href="${categoryUrl(cat.id)}">${esc(cat.name)}</a></td></tr>
         </tbody>
       </table></div>
     </section>
 
-    <section class="detail-section detail-grid" id="setups" aria-labelledby="setups-title">
+    ${hasSetups ? `<section class="detail-section detail-grid" id="setups" aria-labelledby="setups-title">
       <div>
         <h2 id="setups-title">Suitable setups</h2>
         <p style="color:var(--ink-2)">Where this equipment fits best, based on its size and documented features.</p>
-        ${tankNote(p)}
+        ${fit}
       </div>
-      <ul class="use-list">${(p.suitableFor || []).map((s) => `<li>${icons.check}<span>${esc(s)}</span></li>`).join('')}</ul>
-    </section>
+      ${p.suitableFor?.length ? `<ul class="use-list">${p.suitableFor.map((s) => `<li>${icons.check}<span>${esc(s)}</span></li>`).join('')}</ul>` : ''}
+    </section>` : ''}
 
     <section class="detail-section" id="pros-limitations" aria-labelledby="pl-title">
-      <h2 id="pl-title">Pros &amp; limitations</h2>
+      <h2 id="pl-title">${hasPros ? 'Pros &amp; limitations' : 'Limitations'}</h2>
       <div class="proscons">
-        <div class="pros"><h3>${icons.plus} Pros</h3><ul>${(p.pros || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>
-        <div class="cons"><h3>${icons.minus} Limitations</h3><ul>${(p.limitations || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>
+        ${hasPros ? `<div class="pros"><h3>${icons.plus} Pros</h3><ul>${p.pros.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+        <div class="cons">${hasPros ? `<h3>${icons.minus} Limitations</h3>` : ''}<ul>${(p.limitations || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>
       </div>
       <p class="basis-note">Pros and limitations are drawn from the product's documented features and specifications, not from independent testing.</p>
     </section>
@@ -145,10 +150,15 @@ export default async function initProduct() {
 
 /* ---------- builders ---------- */
 function buildImages(p) {
-  const main = { src: url(p.image.src), alt: p.image.alt, caption: 'Product illustration — representative artwork, not a photograph of the product.', kind: 'illustration' };
+  const main = {
+    src: url(p.image.src),
+    alt: p.image.alt,
+    caption: p.image.manufacturer ? `Manufacturer image supplied by ${p.brand}.` : 'Product illustration — representative artwork, not a photograph of the product.',
+    label: p.image.manufacturer ? 'Manufacturer image' : 'Illustration'
+  };
   const extra = (p.gallery || []).map((g) => g.photo
-    ? { src: photoSrc(g.photo, 1200), srcset: photoSrcset(g.photo), thumb: url(`assets/images/photos/${g.photo}-thumb.webp`), alt: g.alt, caption: g.caption, kind: 'photo' }
-    : { src: url(g.src), alt: g.alt, caption: g.caption, kind: 'illustration' });
+    ? { src: photoSrc(g.photo, 1200), srcset: photoSrcset(g.photo), thumb: url(`assets/images/photos/${g.photo}-thumb.webp`), alt: g.alt, caption: g.caption, label: 'Context photo' }
+    : { src: url(g.src), alt: g.alt, caption: g.caption, label: g.manufacturer ? 'Manufacturer image' : 'Illustration' });
   return [main, ...extra];
 }
 
@@ -157,14 +167,14 @@ function galleryHTML(images) {
   const multi = images.length > 1;
   return `<div class="gallery" data-gallery>
     <figure class="gallery__stage" aria-roledescription="image gallery">
-      <span class="gallery__label pill pill--light" data-gallery-label>${first.kind === 'photo' ? 'Context photo' : 'Illustration'}</span>
+      <span class="gallery__label pill pill--light" data-gallery-label>${first.label}</span>
       <img data-gallery-main src="${first.src}" alt="${esc(first.alt)}" width="800" height="600" fetchpriority="high" decoding="async">
       ${multi ? `<button class="gallery__nav gallery__nav--prev" type="button" data-gallery-prev aria-label="Previous image">${icons.arrowLeft}</button>
       <button class="gallery__nav gallery__nav--next" type="button" data-gallery-next aria-label="Next image">${icons.arrow}</button>` : ''}
     </figure>
     <p class="gallery__caption" data-gallery-caption aria-live="polite">${esc(first.caption)}</p>
     ${multi ? `<ul class="gallery__thumbs" aria-label="Choose an image">
-      ${images.map((im, i) => `<li><button class="gallery__thumb" type="button" data-index="${i}" aria-label="Image ${i + 1} of ${images.length}: ${esc(im.caption || im.alt)}" ${i === 0 ? 'aria-current="true"' : ''}><img class="${im.kind === 'photo' ? 'is-photo' : ''}" src="${im.thumb || im.src}" alt="" width="86" height="64" loading="lazy" decoding="async"></button></li>`).join('')}
+      ${images.map((im, i) => `<li><button class="gallery__thumb" type="button" data-index="${i}" aria-label="Image ${i + 1} of ${images.length}: ${esc(im.alt || im.caption)}" ${i === 0 ? 'aria-current="true"' : ''}><img class="${im.srcset ? 'is-photo' : ''}" src="${im.thumb || im.src}" alt="" width="86" height="64" loading="lazy" decoding="async"></button></li>`).join('')}
     </ul>` : ''}
   </div>`;
 }
@@ -187,9 +197,9 @@ function buyBox(p, catalog) {
 
   return `<section class="buy-box" id="where-to-buy" aria-labelledby="buy-title">
     <div class="buy-box__head"><h2 id="buy-title">Where to buy</h2>${anyDemo ? '<span class="pill pill--demo">Demo link</span>' : ''}</div>
+    ${anyAffiliate ? `<p class="buy-box__note">Affiliate disclosure: we may earn a commission if you buy through this link, at no extra cost to you. <a href="${url('affiliate-disclosure/')}">How this works</a>.</p>` : ''}
     ${rows}
     <p class="buy-box__note"><strong>AquaGearZone doesn't sell products or take orders.</strong> Purchases, current pricing, shipping and returns are handled entirely on the retailer's website.</p>
-    ${anyAffiliate ? `<p class="buy-box__note">Affiliate disclosure: we may earn a commission if you buy through this link, at no extra cost to you. <a href="${url('affiliate-disclosure/')}">How this works</a>.</p>` : ''}
     ${anyDemo ? '<p class="buy-box__note">Prototype: no retailer has been connected to this listing. The button opens a preview page instead of a store.</p>' : ''}
   </section>`;
 }
@@ -227,12 +237,12 @@ function initGallery(root, images) {
     const im = images[index];
     main.classList.add('is-fading');
     const swap = () => {
-      main.classList.toggle('is-photo', im.kind === 'photo');
+      main.classList.toggle('is-photo', Boolean(im.srcset));
       if (im.srcset) { main.srcset = im.srcset; main.sizes = '(min-width: 900px) 55vw, 100vw'; } else { main.removeAttribute('srcset'); main.removeAttribute('sizes'); }
       main.src = im.src;
       main.alt = im.alt;
       caption.textContent = im.caption || '';
-      label.textContent = im.kind === 'photo' ? 'Context photo' : 'Illustration';
+      label.textContent = im.label;
       main.classList.remove('is-fading');
     };
     window.matchMedia('(prefers-reduced-motion: reduce)').matches ? swap() : setTimeout(swap, 150);
@@ -287,7 +297,7 @@ function injectStructuredData(p, cat, images) {
         '@id': `${pageUrl}#product`,
         name: p.name,
         description: p.description,
-        sku: p.id,
+        sku: p.specs?.['Manufacturer SKU'] || p.id,
         category: cat.name,
         url: pageUrl,
         image: imageUrls,

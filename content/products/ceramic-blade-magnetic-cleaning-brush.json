@@ -1,0 +1,73 @@
+{
+  "position": -77,
+  "id": "hygger-hgy0002",
+  "slug": "ceramic-blade-magnetic-cleaning-brush",
+  "name": "Ceramic Blade Magnetic Cleaning Brush",
+  "brand": "Hygger",
+  "category": "filtration-maintenance",
+  "setups": [],
+  "featured": false,
+  "summary": "Magnetic scraper for removing buildup on aquarium walls.",
+  "description": "Magnetic scraper for removing buildup on aquarium walls. Check the manufacturer’s fit details for the specific variant before buying.",
+  "features": [
+    "Ceramic blade",
+    "S 6–12 mm glass",
+    "M 8–15 mm glass"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HGY0002"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "Ceramic blade; S 6–12 mm glass; M 8–15 mm glass"
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": "Select by glass thickness"
+  },
+  "suitableFor": [
+    "Routine glass cleaning"
+  ],
+  "pros": [
+    "Allows cleaning without reaching deep into the tank."
+  ],
+  "limitations": [
+    "Avoid trapped grit and silicone seams; acrylic compatibility not verified."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/ceramic-blade-magnetic-cleaning-brush/01-primary.webp",
+    "alt": "Hygger Ceramic Blade Magnetic Cleaning Brush (HGY0002)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/ceramic-blade-magnetic-cleaning-brush/02-gallery.webp",
+      "alt": "Hygger Ceramic Blade Magnetic Cleaning Brush (HGY0002), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    },
+    {
+      "src": "assets/images/products/hygger/ceramic-blade-magnetic-cleaning-brush/03-gallery.webp",
+      "alt": "Hygger Ceramic Blade Magnetic Cleaning Brush (HGY0002), manufacturer gallery image 3",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/hygger-ceramic-blade-magnetic-cleaning-brush/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HGY0002"
+  ],
+  "demo": false
+}

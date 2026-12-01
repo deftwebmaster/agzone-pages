@@ -1,0 +1,74 @@
+{
+  "position": -82,
+  "id": "hygger-hc009",
+  "slug": "hc009-spiral-bubble-counter",
+  "name": "Spiral Bubble Counter",
+  "brand": "Hygger",
+  "category": "aquascaping-tools",
+  "setups": [
+    "planted"
+  ],
+  "featured": false,
+  "summary": "Visual indicator of CO2 bubble delivery.",
+  "description": "Visual indicator of CO2 bubble delivery.",
+  "features": [
+    "Spiral bubble-counting design",
+    "pressure rating not verified"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HC009"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "Spiral bubble-counting design; pressure rating not verified"
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": ""
+  },
+  "suitableFor": [
+    "Monitoring injected CO2"
+  ],
+  "pros": [
+    "Makes changes in gas delivery easier to observe."
+  ],
+  "limitations": [
+    "Bubble rate does not measure dissolved CO2 concentration."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/hc009-spiral-bubble-counter/01-primary.webp",
+    "alt": "Hygger HC009 Spiral Bubble Counter (HC009)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/hc009-spiral-bubble-counter/02-gallery.webp",
+      "alt": "Hygger HC009 Spiral Bubble Counter (HC009), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    },
+    {
+      "src": "assets/images/products/hygger/hc009-spiral-bubble-counter/03-gallery.webp",
+      "alt": "Hygger HC009 Spiral Bubble Counter (HC009), manufacturer gallery image 3",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/hygger-hc009-spiral-bubble-counter/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HC009"
+  ],
+  "demo": false
+}

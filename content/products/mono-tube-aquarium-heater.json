@@ -1,0 +1,71 @@
+{
+  "position": -70,
+  "id": "hygger-hg326",
+  "slug": "mono-tube-aquarium-heater",
+  "name": "Mono Tube Aquarium Heater",
+  "brand": "Hygger",
+  "category": "lighting-equipment",
+  "setups": [],
+  "featured": false,
+  "summary": "Tube-style heater offered in a wide range of outputs.",
+  "description": "Tube-style heater offered in a wide range of outputs. Check the manufacturer’s fit details for the specific variant before buying.",
+  "features": [
+    "25/50/100/200/300/500 W"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HG326"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "25/50/100/200/300/500 W"
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": "5–10/8–16/10–26/25–50/40–90/66–135 gal respectively"
+  },
+  "suitableFor": [
+    "Freshwater temperature management"
+  ],
+  "pros": [
+    "Useful size selection across common tanks."
+  ],
+  "limitations": [
+    "Actual heating needs depend on room temperature; follow immersion instructions."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/mono-tube-aquarium-heater/01-primary.webp",
+    "alt": "Hygger Mono Tube Aquarium Heater (HG326)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/mono-tube-aquarium-heater/02-gallery.webp",
+      "alt": "Hygger Mono Tube Aquarium Heater (HG326), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    },
+    {
+      "src": "assets/images/products/hygger/mono-tube-aquarium-heater/03-gallery.webp",
+      "alt": "Hygger Mono Tube Aquarium Heater (HG326), manufacturer gallery image 3",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/hygger-mono-tube-aquarium-heater/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HG326"
+  ],
+  "demo": false
+}

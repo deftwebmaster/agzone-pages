@@ -1,0 +1,75 @@
+{
+  "position": -95,
+  "id": "hygger-hg325",
+  "slug": "mini-pro-aquarium-plant-light",
+  "name": "Mini Pro Aquarium Plant Light",
+  "brand": "Hygger",
+  "category": "nano-aquariums",
+  "setups": [
+    "nano",
+    "planted"
+  ],
+  "featured": false,
+  "summary": "High-output lamp for compact planted displays.",
+  "description": "High-output lamp for compact planted displays. Check the manufacturer’s fit details for the specific variant before buying.",
+  "features": [
+    "30 W",
+    "CRI at least 92"
+  ],
+  "specs": [
+    {
+      "name": "Manufacturer SKU",
+      "value": "HG325"
+    },
+    {
+      "name": "Manufacturer specifications",
+      "value": "30 W; CRI at least 92"
+    }
+  ],
+  "tankSize": {
+    "minGallons": null,
+    "maxGallons": null,
+    "note": "2–10 gal"
+  },
+  "suitableFor": [
+    "Dedicated nano aquascape"
+  ],
+  "pros": [
+    "Designed specifically for small planted tanks."
+  ],
+  "limitations": [
+    "May be excessive for low-light plants; manage intensity and duration."
+  ],
+  "image": {
+    "src": "assets/images/products/hygger/mini-pro-aquarium-plant-light/01-primary.webp",
+    "alt": "Hygger Mini Pro Aquarium Plant Light (HG325)",
+    "manufacturer": true
+  },
+  "gallery": [
+    {
+      "src": "assets/images/products/hygger/mini-pro-aquarium-plant-light/02-gallery.webp",
+      "alt": "Hygger Mini Pro Aquarium Plant Light (HG325), manufacturer gallery image 2",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    },
+    {
+      "src": "assets/images/products/hygger/mini-pro-aquarium-plant-light/03-gallery.webp",
+      "alt": "Hygger Mini Pro Aquarium Plant Light (HG325), manufacturer gallery image 3",
+      "manufacturer": true,
+      "caption": "Image supplied by Hygger."
+    }
+  ],
+  "offers": [
+    {
+      "retailer": "hygger",
+      "url": "https://www.hygger-online.com/product/hygger-mini-pro-aquarium-plant-light/?ref=lvqhhaes",
+      "affiliate": true,
+      "lastChecked": null
+    }
+  ],
+  "relatedGuides": [],
+  "tags": [
+    "HG325"
+  ],
+  "demo": false
+}
