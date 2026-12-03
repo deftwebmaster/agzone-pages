@@ -25,7 +25,7 @@
   "tankSize": {
     "minGallons": null,
     "maxGallons": null,
-    "note": ""
+    "note": "Suited to shallow or nano tanks. No verified gallon limit."
   },
   "suitableFor": [],
   "pros": [],
@@ -59,7 +59,9 @@
       "lastChecked": null
     }
   ],
-  "relatedGuides": [],
+  "relatedGuides": [
+    "aquarium-water-change-guide"
+  ],
   "tags": [
     "HG080"
   ],

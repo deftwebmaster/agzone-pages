@@ -10,8 +10,7 @@
   "summary": "AC-powered aquarium air pump available in three wattages.",
   "description": "AC-powered aquarium air pump available in three wattages.",
   "features": [
-    "4, 7 or 11 W",
-    "manufacturer ratings up to 300–600 gal"
+    "4/7/11 W"
   ],
   "specs": [
     {
@@ -20,18 +19,19 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "4, 7 or 11 W; manufacturer ratings up to 300–600 gal."
+      "value": "4/7/11 W"
     }
   ],
   "tankSize": {
     "minGallons": null,
     "maxGallons": null,
-    "note": ""
+    "note": "Manufacturer maximums for 4/7/11 W: 300/600/600 gal respectively. Match pressure and airflow to your equipment."
   },
   "suitableFor": [],
   "pros": [],
   "limitations": [
-    "Match airflow to depth and equipment."
+    "Match airflow to depth and equipment.",
+    "Operating noise depends on mounting and load. AquaGearZone has not measured it."
   ],
   "image": {
     "src": "assets/images/products/hygger/ac-ultra-quiet-air-pump/01-primary.webp",
@@ -60,7 +60,9 @@
       "lastChecked": null
     }
   ],
-  "relatedGuides": [],
+  "relatedGuides": [
+    "choose-aquarium-air-pump"
+  ],
   "tags": [
     "HG095"
   ],

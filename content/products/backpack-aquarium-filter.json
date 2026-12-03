@@ -12,7 +12,9 @@
   "summary": "Rear-mounted multi-function filtration unit.",
   "description": "Rear-mounted multi-function filtration unit. Check the manufacturer’s fit details for the specific variant before buying.",
   "features": [
-    "6 or 8 W",
+    "6/8 W",
+    "nominal flow 132/158 GPH respectively",
+    "glass up to 12 mm",
     "mechanical and biological filtration and surface-film removal"
   ],
   "specs": [
@@ -22,7 +24,7 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "6 or 8 W; mechanical and biological filtration and surface-film removal"
+      "value": "6/8 W; nominal flow 132/158 GPH respectively; glass up to 12 mm; mechanical and biological filtration and surface-film removal"
     }
   ],
   "tankSize": {
@@ -37,7 +39,8 @@
     "Combines multiple filtration tasks."
   ],
   "limitations": [
-    "Verify rim fit and safe intake openings; maintain media regularly."
+    "Verify rim fit and safe intake openings; maintain media regularly.",
+    "Prime the filter before starting it, including after a power interruption."
   ],
   "image": {
     "src": "assets/images/products/hygger/backpack-aquarium-filter/01-primary.webp",
@@ -61,7 +64,8 @@
     }
   ],
   "relatedGuides": [
-    "shrimp-safe-filter-intake"
+    "shrimp-safe-filter-intake",
+    "sponge-filters-vs-hang-on-back-filters"
   ],
   "tags": [
     "HG150"

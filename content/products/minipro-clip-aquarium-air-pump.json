@@ -14,7 +14,8 @@
   "description": "Small clip-mounted aeration device. Check the manufacturer’s fit details for the specific variant before buying.",
   "features": [
     "1.5 W",
-    "clip mount"
+    "clip mount",
+    "includes tubing and air stone"
   ],
   "specs": [
     {
@@ -23,7 +24,7 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "1.5 W; clip mount"
+      "value": "1.5 W; clip mount; includes tubing and air stone"
     }
   ],
   "tankSize": {
@@ -68,7 +69,10 @@
     }
   ],
   "relatedGuides": [
-    "5-gallon-shrimp-tank-equipment"
+    "5-gallon-shrimp-tank-equipment",
+    "choose-aquarium-air-pump",
+    "freshwater-shrimp-tank-setup",
+    "fishless-aquarium-cycling"
   ],
   "tags": [
     "HG258"

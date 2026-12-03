@@ -13,7 +13,8 @@
   "summary": "Sponge-based filtration with surfaces for microbial colonization.",
   "description": "Sponge-based filtration with surfaces for microbial colonization. Check the manufacturer’s fit details for the specific variant before buying.",
   "features": [
-    "Dual sponge design",
+    "One installed cylindrical sponge",
+    "spare sponge and ceramic biomedia",
     "three sizes"
   ],
   "specs": [
@@ -23,7 +24,7 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "Dual sponge design; three sizes"
+      "value": "One installed cylindrical sponge; spare sponge and ceramic biomedia; three sizes"
     }
   ],
   "tankSize": {
@@ -38,7 +39,8 @@
     "Gentle filtration option with appropriate airflow."
   ],
   "limitations": [
-    "Requires suitable air supply; rinse media in removed tank water."
+    "Requires suitable air supply; rinse media in removed tank water.",
+    "Check the depth and air pump requirements for the selected size."
   ],
   "image": {
     "src": "assets/images/products/hygger/aquarium-biochemical-sponge-filter/01-primary.webp",
@@ -69,7 +71,9 @@
   ],
   "relatedGuides": [
     "shrimp-safe-filter-intake",
-    "5-gallon-shrimp-tank-equipment"
+    "5-gallon-shrimp-tank-equipment",
+    "beginner-aquarium-mistakes",
+    "fishless-aquarium-cycling"
   ],
   "tags": [
     "HG120"

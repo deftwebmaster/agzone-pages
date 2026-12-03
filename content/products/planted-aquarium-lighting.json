@@ -12,7 +12,8 @@
   "summary": "Overhead lighting family for freshwater planted aquariums.",
   "description": "Overhead lighting family for freshwater planted aquariums. Check the manufacturer’s fit details for the specific variant before buying.",
   "features": [
-    "20/26/36/48/60/72 W"
+    "20/26/36/48/60/72 W",
+    "adjustable timer and brightness"
   ],
   "specs": [
     {
@@ -21,7 +22,7 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "20/26/36/48/60/72 W"
+      "value": "20/26/36/48/60/72 W; adjustable timer and brightness"
     }
   ],
   "tankSize": {
@@ -36,7 +37,8 @@
     "Broad selection of fixture sizes."
   ],
   "limitations": [
-    "Choose actual light rather than spare accessories; plant needs vary with depth."
+    "Choose actual light rather than spare accessories; plant needs vary with depth.",
+    "Wattage alone cannot establish light intensity at the substrate."
   ],
   "image": {
     "src": "assets/images/products/hygger/planted-aquarium-lighting/01-primary.webp",
@@ -65,7 +67,10 @@
       "lastChecked": null
     }
   ],
-  "relatedGuides": [],
+  "relatedGuides": [
+    "planted-aquarium-led-lighting",
+    "control-algae-planted-aquarium"
+  ],
   "tags": [
     "HG957"
   ],

@@ -58,7 +58,11 @@
       "lastChecked": null
     }
   ],
-  "relatedGuides": [],
+  "relatedGuides": [
+    "aquarium-maintenance-tools",
+    "beginner-aquarium-mistakes",
+    "aquarium-water-change-guide"
+  ],
   "tags": [
     "HG328"
   ],

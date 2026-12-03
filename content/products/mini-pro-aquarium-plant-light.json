@@ -14,7 +14,9 @@
   "description": "High-output lamp for compact planted displays. Check the manufacturer’s fit details for the specific variant before buying.",
   "features": [
     "30 W",
-    "CRI at least 92"
+    "CRI at least 92",
+    "6/8/10-hour timers",
+    "clamp fits 0.2–1 in"
   ],
   "specs": [
     {
@@ -23,7 +25,7 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "30 W; CRI at least 92"
+      "value": "30 W; CRI at least 92; 6/8/10-hour timers; clamp fits 0.2–1 in"
     }
   ],
   "tankSize": {

@@ -79,7 +79,7 @@ function syncShop(list, catalog) {
 }
 
 function syncGuides(list, guides) {
-  const items = guides.guides;
+  const items = guides.guides.slice(0, 3);
   const ids = items.map((g) => g.slug);
   const links = [...list.querySelectorAll('a')];
   const current = links.map((a) => segment(a.getAttribute('href'), 'guides')).filter(Boolean);

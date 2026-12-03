@@ -10,8 +10,7 @@
   "summary": "Adjustable aquarium heater available in several wattages.",
   "description": "Adjustable aquarium heater available in several wattages.",
   "features": [
-    "50–300 W",
-    "manufacturer maximums 15–80 gal"
+    "50/100/200/300 W"
   ],
   "specs": [
     {
@@ -20,18 +19,19 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "50–300 W; manufacturer maximums 15–80 gal."
+      "value": "50/100/200/300 W"
     }
   ],
   "tankSize": {
     "minGallons": null,
     "maxGallons": null,
-    "note": ""
+    "note": "Manufacturer maximums for 50/100/200/300 W: 15/30/65/80 gal respectively."
   },
   "suitableFor": [],
   "pros": [],
   "limitations": [
-    "Confirm wattage and use thermometer."
+    "Confirm wattage and use thermometer.",
+    "ETL appears in the manufacturer’s product name. Confirm certification for the specific variant if required."
   ],
   "image": {
     "src": "assets/images/products/hygger/etl-certification-aquarium-heater/01-primary.webp",

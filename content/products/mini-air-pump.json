@@ -14,7 +14,9 @@
   "description": "Low-power air supply for compact tanks. Check the manufacturer’s fit details for the specific variant before buying.",
   "features": [
     "1.5 W",
-    "6.66 GPH air output"
+    "piezoelectric drive",
+    "manufacturer-listed airflow of 420 mL/min",
+    "black or white"
   ],
   "specs": [
     {
@@ -23,13 +25,13 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "1.5 W; 6.66 GPH air output"
+      "value": "1.5 W; piezoelectric drive; manufacturer-listed airflow of 420 mL/min; black or white"
     }
   ],
   "tankSize": {
     "minGallons": null,
     "maxGallons": null,
-    "note": "1–15 gal"
+    "note": "Match the air pump to the device and operating depth."
   },
   "suitableFor": [
     "Aerating a shrimp aquarium"

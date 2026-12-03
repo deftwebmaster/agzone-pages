@@ -10,7 +10,8 @@
   "summary": "Powered tool for substrate cleaning and water maintenance.",
   "description": "Powered tool for substrate cleaning and water maintenance.",
   "features": [
-    "15 or 20 W",
+    "15 W AC or 20 W DC",
+    "nominal maximum flow 360/396 GPH respectively",
     "five-function electric cleaner"
   ],
   "specs": [
@@ -20,7 +21,7 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "15 or 20 W; five-function electric cleaner"
+      "value": "15 W AC or 20 W DC; nominal maximum flow 360/396 GPH respectively; five-function electric cleaner"
     }
   ],
   "tankSize": {
@@ -35,7 +36,8 @@
     "Reduces manual effort during maintenance."
   ],
   "limitations": [
-    "May disturb fine substrate or capture small shrimp; supervise closely."
+    "May disturb fine substrate or capture small shrimp; supervise closely.",
+    "Keep the pump submerged during operation and keep the connector dry."
   ],
   "image": {
     "src": "assets/images/products/hygger/aquarium-gravel-cleaner/01-primary.webp",
@@ -64,7 +66,9 @@
       "lastChecked": null
     }
   ],
-  "relatedGuides": [],
+  "relatedGuides": [
+    "aquarium-water-change-guide"
+  ],
   "tags": [
     "HG955"
   ],

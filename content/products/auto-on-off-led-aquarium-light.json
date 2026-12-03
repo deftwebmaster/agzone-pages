@@ -12,9 +12,8 @@
   "summary": "Programmable WRGB aquarium light with automatic on and off scheduling.",
   "description": "Programmable WRGB aquarium light with automatic on and off scheduling.",
   "features": [
-    "14–42 W",
-    "12–54 in tanks",
-    "programmable WRGB lighting"
+    "14/18/22/26/36/42 W",
+    "programmable WRGB lighting with LCD controller"
   ],
   "specs": [
     {
@@ -23,18 +22,19 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "14–42 W; 12–54 in tanks; programmable WRGB lighting."
+      "value": "14/18/22/26/36/42 W; programmable WRGB lighting with LCD controller"
     }
   ],
   "tankSize": {
     "minGallons": null,
     "maxGallons": null,
-    "note": ""
+    "note": "See the manual and confirm the selected variant’s tank-length range on the product listing."
   },
   "suitableFor": [],
   "pros": [],
   "limitations": [
-    "Check variant length and schedule."
+    "Check variant length and schedule.",
+    "Keep the fixture above water and choose intensity for your plants."
   ],
   "image": {
     "src": "assets/images/products/hygger/auto-on-off-led-aquarium-light/01-primary.webp",
@@ -63,7 +63,9 @@
       "lastChecked": null
     }
   ],
-  "relatedGuides": [],
+  "relatedGuides": [
+    "planted-aquarium-led-lighting"
+  ],
   "tags": [
     "HG999"
   ],

@@ -699,7 +699,7 @@ table { border-collapse: collapse; width: 100%; }
 .prose h2 + *, .prose h3 + * { margin-top: .75em; }
 .prose li + li { margin-top: .45em; }
 .prose li::marker { color: var(--teal-600); }
-.prose a { font-weight: 650; }
+.prose a { font-weight: 650; overflow-wrap: anywhere; }
 .prose .lead { font-size: 1.22rem; color: var(--ink); }
 .callout { padding: 1.25rem 1.4rem; border-radius: var(--r-md); background: var(--seafoam-100); border-left: 4px solid var(--teal-600); font-size: 1rem; line-height: 1.65; }
 .callout > *:last-child { margin-bottom: 0; }

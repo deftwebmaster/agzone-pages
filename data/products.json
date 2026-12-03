@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "notice": "AquaGearZone lists manufacturer-sourced aquarium products. See retailers for current pricing and availability.",
   "categories": [
     {
@@ -174,7 +174,9 @@
           "lastChecked": null
         }
       ],
-      "relatedGuides": [],
+      "relatedGuides": [
+        "first-nano-aquarium"
+      ],
       "tags": [
         "HG906"
       ],
@@ -313,7 +315,10 @@
         }
       ],
       "relatedGuides": [
-        "5-gallon-shrimp-tank-equipment"
+        "5-gallon-shrimp-tank-equipment",
+        "first-nano-aquarium",
+        "choose-aquarium-heater",
+        "beginner-aquarium-mistakes"
       ],
       "tags": [
         "HG083"
@@ -385,7 +390,10 @@
         }
       ],
       "relatedGuides": [
-        "5-gallon-shrimp-tank-equipment"
+        "5-gallon-shrimp-tank-equipment",
+        "planted-aquarium-led-lighting",
+        "first-nano-aquarium",
+        "freshwater-shrimp-tank-setup"
       ],
       "tags": [
         "HG033"
@@ -407,11 +415,13 @@
       "description": "High-output lamp for compact planted displays. Check the manufacturer’s fit details for the specific variant before buying.",
       "features": [
         "30 W",
-        "CRI at least 92"
+        "CRI at least 92",
+        "6/8/10-hour timers",
+        "clamp fits 0.2–1 in"
       ],
       "specs": {
         "Manufacturer SKU": "HG325",
-        "Manufacturer specifications": "30 W; CRI at least 92"
+        "Manufacturer specifications": "30 W; CRI at least 92; 6/8/10-hour timers; clamp fits 0.2–1 in"
       },
       "tankSize": {
         "minGallons": null,
@@ -473,18 +483,17 @@
       "summary": "Adjustable aquarium heater offered in several wattages for smaller tanks.",
       "description": "Adjustable aquarium heater offered in several wattages for smaller tanks.",
       "features": [
-        "15–150 W",
-        "1–25 gal variants",
+        "15/25/50/100/150 W",
         "59–93 °F setting range"
       ],
       "specs": {
         "Manufacturer SKU": "HG097",
-        "Manufacturer specifications": "15–150 W; 1–25 gal variants; 59–93 °F setting range."
+        "Manufacturer specifications": "15/25/50/100/150 W; 59–93 °F setting range"
       },
       "tankSize": {
         "minGallons": null,
         "maxGallons": null,
-        "note": ""
+        "note": "1–2.5/2–5/5–10/10–20/20–25 gal by increasing wattage."
       },
       "suitableFor": [],
       "pros": [],
@@ -518,7 +527,9 @@
           "lastChecked": null
         }
       ],
-      "relatedGuides": [],
+      "relatedGuides": [
+        "choose-aquarium-heater"
+      ],
       "tags": [
         "HG097"
       ],
@@ -601,12 +612,13 @@
       "summary": "Sponge-based filtration with surfaces for microbial colonization.",
       "description": "Sponge-based filtration with surfaces for microbial colonization. Check the manufacturer’s fit details for the specific variant before buying.",
       "features": [
-        "Dual sponge design",
+        "One installed cylindrical sponge",
+        "spare sponge and ceramic biomedia",
         "three sizes"
       ],
       "specs": {
         "Manufacturer SKU": "HG120",
-        "Manufacturer specifications": "Dual sponge design; three sizes"
+        "Manufacturer specifications": "One installed cylindrical sponge; spare sponge and ceramic biomedia; three sizes"
       },
       "tankSize": {
         "minGallons": null,
@@ -620,7 +632,8 @@
         "Gentle filtration option with appropriate airflow."
       ],
       "limitations": [
-        "Requires suitable air supply; rinse media in removed tank water."
+        "Requires suitable air supply; rinse media in removed tank water.",
+        "Check the depth and air pump requirements for the selected size."
       ],
       "image": {
         "src": "assets/images/products/hygger/aquarium-biochemical-sponge-filter/01-primary.webp",
@@ -651,7 +664,9 @@
       ],
       "relatedGuides": [
         "shrimp-safe-filter-intake",
-        "5-gallon-shrimp-tank-equipment"
+        "5-gallon-shrimp-tank-equipment",
+        "beginner-aquarium-mistakes",
+        "fishless-aquarium-cycling"
       ],
       "tags": [
         "HG120"
@@ -719,7 +734,10 @@
           "lastChecked": null
         }
       ],
-      "relatedGuides": [],
+      "relatedGuides": [
+        "sponge-filters-vs-hang-on-back-filters",
+        "freshwater-shrimp-tank-setup"
+      ],
       "tags": [
         "HG256"
       ],
@@ -740,11 +758,12 @@
       "description": "Powered sponge filter that collects suspended debris. Check the manufacturer’s fit details for the specific variant before buying.",
       "features": [
         "USB electric drive",
-        "S and M versions"
+        "replaceable sponge and ceramic media",
+        "small and medium variants"
       ],
       "specs": {
         "Manufacturer SKU": "HG176",
-        "Manufacturer specifications": "USB electric drive; S and M versions"
+        "Manufacturer specifications": "USB electric drive; replaceable sponge and ceramic media; small and medium variants"
       },
       "tankSize": {
         "minGallons": null,
@@ -758,7 +777,8 @@
         "Alternative to conventional air-driven filtration."
       ],
       "limitations": [
-        "Check all intake gaps for shrimplets; confirm USB supply requirements."
+        "Check all intake gaps for shrimplets; confirm USB supply requirements.",
+        "Use the selected model’s tank rating when sizing the filter."
       ],
       "image": {
         "src": "assets/images/products/hygger/usb-electric-aquarium-sponge-filter/01-primary.webp",
@@ -811,11 +831,12 @@
       "description": "Small clip-mounted aeration device. Check the manufacturer’s fit details for the specific variant before buying.",
       "features": [
         "1.5 W",
-        "clip mount"
+        "clip mount",
+        "includes tubing and air stone"
       ],
       "specs": {
         "Manufacturer SKU": "HG258",
-        "Manufacturer specifications": "1.5 W; clip mount"
+        "Manufacturer specifications": "1.5 W; clip mount; includes tubing and air stone"
       },
       "tankSize": {
         "minGallons": null,
@@ -859,7 +880,10 @@
         }
       ],
       "relatedGuides": [
-        "5-gallon-shrimp-tank-equipment"
+        "5-gallon-shrimp-tank-equipment",
+        "choose-aquarium-air-pump",
+        "freshwater-shrimp-tank-setup",
+        "fishless-aquarium-cycling"
       ],
       "tags": [
         "HG258"
@@ -881,16 +905,18 @@
       "description": "Low-power air supply for compact tanks. Check the manufacturer’s fit details for the specific variant before buying.",
       "features": [
         "1.5 W",
-        "6.66 GPH air output"
+        "piezoelectric drive",
+        "manufacturer-listed airflow of 420 mL/min",
+        "black or white"
       ],
       "specs": {
         "Manufacturer SKU": "HG811",
-        "Manufacturer specifications": "1.5 W; 6.66 GPH air output"
+        "Manufacturer specifications": "1.5 W; piezoelectric drive; manufacturer-listed airflow of 420 mL/min; black or white"
       },
       "tankSize": {
         "minGallons": null,
         "maxGallons": null,
-        "note": "1–15 gal"
+        "note": "Match the air pump to the device and operating depth."
       },
       "suitableFor": [
         "Aerating a shrimp aquarium"
@@ -1016,7 +1042,7 @@
       "tankSize": {
         "minGallons": null,
         "maxGallons": null,
-        "note": ""
+        "note": "Single sponge: 0.5–5 or 5–15 gal. Dual sponge: 10–40 or 15–55 gal."
       },
       "suitableFor": [],
       "pros": [],
@@ -1123,7 +1149,9 @@
         }
       ],
       "relatedGuides": [
-        "choosing-aquascaping-tools"
+        "choosing-aquascaping-tools",
+        "aquarium-maintenance-tools",
+        "control-algae-planted-aquarium"
       ],
       "tags": [
         "HG030"
@@ -1144,11 +1172,12 @@
       "description": "Multi-purpose hand tools for aquarium layout upkeep.",
       "features": [
         "Six-function kit",
-        "plant trimming, rock placement and gravel adjustment"
+        "10.6 in scissors and tweezers",
+        "12.5 in spatula"
       ],
       "specs": {
         "Manufacturer SKU": "HG965",
-        "Manufacturer specifications": "Six-function kit; plant trimming, rock placement and gravel adjustment"
+        "Manufacturer specifications": "Six-function kit; 10.6 in scissors and tweezers; 12.5 in spatula"
       },
       "tankSize": {
         "minGallons": null,
@@ -1212,12 +1241,11 @@
       "summary": "Component for introducing supplemental carbon dioxide into planted water.",
       "description": "Component for introducing supplemental carbon dioxide into planted water.",
       "features": [
-        "Spiral CO2 diffusion design",
-        "dimensions not verified"
+        "Three-spiral glass CO₂ diffuser"
       ],
       "specs": {
         "Manufacturer SKU": "HC015",
-        "Manufacturer specifications": "Spiral CO2 diffusion design; dimensions not verified"
+        "Manufacturer specifications": "Three-spiral glass CO₂ diffuser"
       },
       "tankSize": {
         "minGallons": null,
@@ -1231,7 +1259,8 @@
         "Designed to aid gas dissolution."
       ],
       "limitations": [
-        "Requires compatible CO2 equipment; excessive CO2 can harm livestock."
+        "Requires compatible CO2 equipment; excessive CO2 can harm livestock.",
+        "Handle the glass carefully when installing or cleaning it."
       ],
       "image": {
         "src": "assets/images/products/hygger/hc015-co2-spiral-diffuser/01-primary.webp",
@@ -1260,7 +1289,9 @@
           "lastChecked": null
         }
       ],
-      "relatedGuides": [],
+      "relatedGuides": [
+        "low-tech-vs-high-tech-planted-aquariums"
+      ],
       "tags": [
         "HC015"
       ],
@@ -1279,12 +1310,12 @@
       "summary": "Visual indicator of CO2 bubble delivery.",
       "description": "Visual indicator of CO2 bubble delivery.",
       "features": [
-        "Spiral bubble-counting design",
-        "pressure rating not verified"
+        "Spiral glass bubble counter",
+        "confirm pressure compatibility"
       ],
       "specs": {
         "Manufacturer SKU": "HC009",
-        "Manufacturer specifications": "Spiral bubble-counting design; pressure rating not verified"
+        "Manufacturer specifications": "Spiral glass bubble counter; confirm pressure compatibility"
       },
       "tankSize": {
         "minGallons": null,
@@ -1327,7 +1358,9 @@
           "lastChecked": null
         }
       ],
-      "relatedGuides": [],
+      "relatedGuides": [
+        "low-tech-vs-high-tech-planted-aquariums"
+      ],
       "tags": [
         "HC009"
       ],
@@ -1414,11 +1447,13 @@
       "description": "External hang-on filtration with surface-cleaning capability. Check the manufacturer’s fit details for the specific variant before buying.",
       "features": [
         "5/6/7/8 W",
+        "nominal flow 79/100/153/180 GPH respectively",
+        "rim up to 18 mm",
         "surface-film removal"
       ],
       "specs": {
         "Manufacturer SKU": "HG108",
-        "Manufacturer specifications": "5/6/7/8 W; surface-film removal"
+        "Manufacturer specifications": "5/6/7/8 W; nominal flow 79/100/153/180 GPH respectively; rim up to 18 mm; surface-film removal"
       },
       "tankSize": {
         "minGallons": null,
@@ -1462,7 +1497,9 @@
         }
       ],
       "relatedGuides": [
-        "shrimp-safe-filter-intake"
+        "shrimp-safe-filter-intake",
+        "sponge-filters-vs-hang-on-back-filters",
+        "fishless-aquarium-cycling"
       ],
       "tags": [
         "HG108"
@@ -1482,12 +1519,14 @@
       "summary": "Rear-mounted multi-function filtration unit.",
       "description": "Rear-mounted multi-function filtration unit. Check the manufacturer’s fit details for the specific variant before buying.",
       "features": [
-        "6 or 8 W",
+        "6/8 W",
+        "nominal flow 132/158 GPH respectively",
+        "glass up to 12 mm",
         "mechanical and biological filtration and surface-film removal"
       ],
       "specs": {
         "Manufacturer SKU": "HG150",
-        "Manufacturer specifications": "6 or 8 W; mechanical and biological filtration and surface-film removal"
+        "Manufacturer specifications": "6/8 W; nominal flow 132/158 GPH respectively; glass up to 12 mm; mechanical and biological filtration and surface-film removal"
       },
       "tankSize": {
         "minGallons": null,
@@ -1501,7 +1540,8 @@
         "Combines multiple filtration tasks."
       ],
       "limitations": [
-        "Verify rim fit and safe intake openings; maintain media regularly."
+        "Verify rim fit and safe intake openings; maintain media regularly.",
+        "Prime the filter before starting it, including after a power interruption."
       ],
       "image": {
         "src": "assets/images/products/hygger/backpack-aquarium-filter/01-primary.webp",
@@ -1525,7 +1565,8 @@
         }
       ],
       "relatedGuides": [
-        "shrimp-safe-filter-intake"
+        "shrimp-safe-filter-intake",
+        "sponge-filters-vs-hang-on-back-filters"
       ],
       "tags": [
         "HG150"
@@ -1543,12 +1584,13 @@
       "summary": "Powered tool for substrate cleaning and water maintenance.",
       "description": "Powered tool for substrate cleaning and water maintenance.",
       "features": [
-        "15 or 20 W",
+        "15 W AC or 20 W DC",
+        "nominal maximum flow 360/396 GPH respectively",
         "five-function electric cleaner"
       ],
       "specs": {
         "Manufacturer SKU": "HG955",
-        "Manufacturer specifications": "15 or 20 W; five-function electric cleaner"
+        "Manufacturer specifications": "15 W AC or 20 W DC; nominal maximum flow 360/396 GPH respectively; five-function electric cleaner"
       },
       "tankSize": {
         "minGallons": null,
@@ -1562,7 +1604,8 @@
         "Reduces manual effort during maintenance."
       ],
       "limitations": [
-        "May disturb fine substrate or capture small shrimp; supervise closely."
+        "May disturb fine substrate or capture small shrimp; supervise closely.",
+        "Keep the pump submerged during operation and keep the connector dry."
       ],
       "image": {
         "src": "assets/images/products/hygger/aquarium-gravel-cleaner/01-primary.webp",
@@ -1591,7 +1634,9 @@
           "lastChecked": null
         }
       ],
-      "relatedGuides": [],
+      "relatedGuides": [
+        "aquarium-water-change-guide"
+      ],
       "tags": [
         "HG955"
       ],
@@ -1657,7 +1702,10 @@
           "lastChecked": null
         }
       ],
-      "relatedGuides": [],
+      "relatedGuides": [
+        "aquarium-maintenance-tools",
+        "control-algae-planted-aquarium"
+      ],
       "tags": [
         "HGY0002"
       ],
@@ -1716,7 +1764,11 @@
           "lastChecked": null
         }
       ],
-      "relatedGuides": [],
+      "relatedGuides": [
+        "aquarium-maintenance-tools",
+        "beginner-aquarium-mistakes",
+        "aquarium-water-change-guide"
+      ],
       "tags": [
         "HG328"
       ],
@@ -1803,7 +1855,7 @@
       "tankSize": {
         "minGallons": null,
         "maxGallons": null,
-        "note": ""
+        "note": "Suited to shallow or nano tanks. No verified gallon limit."
       },
       "suitableFor": [],
       "pros": [],
@@ -1837,7 +1889,9 @@
           "lastChecked": null
         }
       ],
-      "relatedGuides": [],
+      "relatedGuides": [
+        "aquarium-water-change-guide"
+      ],
       "tags": [
         "HG080"
       ],
@@ -1856,11 +1910,12 @@
       "summary": "Overhead lighting family for freshwater planted aquariums.",
       "description": "Overhead lighting family for freshwater planted aquariums. Check the manufacturer’s fit details for the specific variant before buying.",
       "features": [
-        "20/26/36/48/60/72 W"
+        "20/26/36/48/60/72 W",
+        "adjustable timer and brightness"
       ],
       "specs": {
         "Manufacturer SKU": "HG957",
-        "Manufacturer specifications": "20/26/36/48/60/72 W"
+        "Manufacturer specifications": "20/26/36/48/60/72 W; adjustable timer and brightness"
       },
       "tankSize": {
         "minGallons": null,
@@ -1874,7 +1929,8 @@
         "Broad selection of fixture sizes."
       ],
       "limitations": [
-        "Choose actual light rather than spare accessories; plant needs vary with depth."
+        "Choose actual light rather than spare accessories; plant needs vary with depth.",
+        "Wattage alone cannot establish light intensity at the substrate."
       ],
       "image": {
         "src": "assets/images/products/hygger/planted-aquarium-lighting/01-primary.webp",
@@ -1903,7 +1959,10 @@
           "lastChecked": null
         }
       ],
-      "relatedGuides": [],
+      "relatedGuides": [
+        "planted-aquarium-led-lighting",
+        "control-algae-planted-aquarium"
+      ],
       "tags": [
         "HG957"
       ],
@@ -1922,11 +1981,12 @@
       "summary": "Lighting fixture family for freshwater displays.",
       "description": "Lighting fixture family for freshwater displays. Check the manufacturer’s fit details for the specific variant before buying.",
       "features": [
-        "20/26/35/40/50/60 W"
+        "20/26/35/40/50/60 W",
+        "day-night timer"
       ],
       "specs": {
         "Manufacturer SKU": "HG248",
-        "Manufacturer specifications": "20/26/35/40/50/60 W"
+        "Manufacturer specifications": "20/26/35/40/50/60 W; day-night timer"
       },
       "tankSize": {
         "minGallons": null,
@@ -1969,7 +2029,9 @@
           "lastChecked": null
         }
       ],
-      "relatedGuides": [],
+      "relatedGuides": [
+        "low-tech-vs-high-tech-planted-aquariums"
+      ],
       "tags": [
         "HG248"
       ],
@@ -2101,7 +2163,9 @@
           "lastChecked": null
         }
       ],
-      "relatedGuides": [],
+      "relatedGuides": [
+        "choose-aquarium-heater"
+      ],
       "tags": [
         "HG326"
       ],
@@ -2167,7 +2231,9 @@
           "lastChecked": null
         }
       ],
-      "relatedGuides": [],
+      "relatedGuides": [
+        "choose-aquarium-air-pump"
+      ],
       "tags": [
         "HG309"
       ],
@@ -2311,23 +2377,23 @@
       "summary": "Programmable WRGB aquarium light with automatic on and off scheduling.",
       "description": "Programmable WRGB aquarium light with automatic on and off scheduling.",
       "features": [
-        "14–42 W",
-        "12–54 in tanks",
-        "programmable WRGB lighting"
+        "14/18/22/26/36/42 W",
+        "programmable WRGB lighting with LCD controller"
       ],
       "specs": {
         "Manufacturer SKU": "HG999",
-        "Manufacturer specifications": "14–42 W; 12–54 in tanks; programmable WRGB lighting."
+        "Manufacturer specifications": "14/18/22/26/36/42 W; programmable WRGB lighting with LCD controller"
       },
       "tankSize": {
         "minGallons": null,
         "maxGallons": null,
-        "note": ""
+        "note": "See the manual and confirm the selected variant’s tank-length range on the product listing."
       },
       "suitableFor": [],
       "pros": [],
       "limitations": [
-        "Check variant length and schedule."
+        "Check variant length and schedule.",
+        "Keep the fixture above water and choose intensity for your plants."
       ],
       "image": {
         "src": "assets/images/products/hygger/auto-on-off-led-aquarium-light/01-primary.webp",
@@ -2356,7 +2422,9 @@
           "lastChecked": null
         }
       ],
-      "relatedGuides": [],
+      "relatedGuides": [
+        "planted-aquarium-led-lighting"
+      ],
       "tags": [
         "HG999"
       ],
@@ -2434,22 +2502,22 @@
       "summary": "AC-powered aquarium air pump available in three wattages.",
       "description": "AC-powered aquarium air pump available in three wattages.",
       "features": [
-        "4, 7 or 11 W",
-        "manufacturer ratings up to 300–600 gal"
+        "4/7/11 W"
       ],
       "specs": {
         "Manufacturer SKU": "HG095",
-        "Manufacturer specifications": "4, 7 or 11 W; manufacturer ratings up to 300–600 gal."
+        "Manufacturer specifications": "4/7/11 W"
       },
       "tankSize": {
         "minGallons": null,
         "maxGallons": null,
-        "note": ""
+        "note": "Manufacturer maximums for 4/7/11 W: 300/600/600 gal respectively. Match pressure and airflow to your equipment."
       },
       "suitableFor": [],
       "pros": [],
       "limitations": [
-        "Match airflow to depth and equipment."
+        "Match airflow to depth and equipment.",
+        "Operating noise depends on mounting and load. AquaGearZone has not measured it."
       ],
       "image": {
         "src": "assets/images/products/hygger/ac-ultra-quiet-air-pump/01-primary.webp",
@@ -2478,7 +2546,9 @@
           "lastChecked": null
         }
       ],
-      "relatedGuides": [],
+      "relatedGuides": [
+        "choose-aquarium-air-pump"
+      ],
       "tags": [
         "HG095"
       ],
@@ -2620,22 +2690,22 @@
       "summary": "Adjustable aquarium heater available in several wattages.",
       "description": "Adjustable aquarium heater available in several wattages.",
       "features": [
-        "50–300 W",
-        "manufacturer maximums 15–80 gal"
+        "50/100/200/300 W"
       ],
       "specs": {
         "Manufacturer SKU": "HG998",
-        "Manufacturer specifications": "50–300 W; manufacturer maximums 15–80 gal."
+        "Manufacturer specifications": "50/100/200/300 W"
       },
       "tankSize": {
         "minGallons": null,
         "maxGallons": null,
-        "note": ""
+        "note": "Manufacturer maximums for 50/100/200/300 W: 15/30/65/80 gal respectively."
       },
       "suitableFor": [],
       "pros": [],
       "limitations": [
-        "Confirm wattage and use thermometer."
+        "Confirm wattage and use thermometer.",
+        "ETL appears in the manufacturer’s product name. Confirm certification for the specific variant if required."
       ],
       "image": {
         "src": "assets/images/products/hygger/etl-certification-aquarium-heater/01-primary.webp",
@@ -2791,23 +2861,23 @@
       "summary": "Timed LED lighting for planted aquariums, available in several sizes.",
       "description": "Timed LED lighting for planted aquariums, available in several sizes.",
       "features": [
-        "12–48 W",
-        "7–54 in tank lengths",
+        "12/14/20/26/32/40/48 W",
         "timed lighting"
       ],
       "specs": {
         "Manufacturer SKU": "HG075",
-        "Manufacturer specifications": "12–48 W; 7–54 in tank lengths; timed lighting."
+        "Manufacturer specifications": "12/14/20/26/32/40/48 W; timed lighting"
       },
       "tankSize": {
         "minGallons": null,
         "maxGallons": null,
-        "note": ""
+        "note": "Tank lengths by increasing wattage: 7–11/12–18/18–24/24–30/30–36/36–42/48–54 in."
       },
       "suitableFor": [],
       "pros": [],
       "limitations": [
-        "Adjust schedule to plant needs and algae growth."
+        "Adjust schedule to plant needs and algae growth.",
+        "Choose the light fixture when ordering. The bracket can be sold separately."
       ],
       "image": {
         "src": "assets/images/products/hygger/aquarium-led-plant-light/01-primary.webp",

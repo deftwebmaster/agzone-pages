@@ -13,8 +13,7 @@
   "summary": "Timed LED lighting for planted aquariums, available in several sizes.",
   "description": "Timed LED lighting for planted aquariums, available in several sizes.",
   "features": [
-    "12–48 W",
-    "7–54 in tank lengths",
+    "12/14/20/26/32/40/48 W",
     "timed lighting"
   ],
   "specs": [
@@ -24,18 +23,19 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "12–48 W; 7–54 in tank lengths; timed lighting."
+      "value": "12/14/20/26/32/40/48 W; timed lighting"
     }
   ],
   "tankSize": {
     "minGallons": null,
     "maxGallons": null,
-    "note": ""
+    "note": "Tank lengths by increasing wattage: 7–11/12–18/18–24/24–30/30–36/36–42/48–54 in."
   },
   "suitableFor": [],
   "pros": [],
   "limitations": [
-    "Adjust schedule to plant needs and algae growth."
+    "Adjust schedule to plant needs and algae growth.",
+    "Choose the light fixture when ordering. The bracket can be sold separately."
   ],
   "image": {
     "src": "assets/images/products/hygger/aquarium-led-plant-light/01-primary.webp",

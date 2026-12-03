@@ -12,8 +12,8 @@
   "summary": "Visual indicator of CO2 bubble delivery.",
   "description": "Visual indicator of CO2 bubble delivery.",
   "features": [
-    "Spiral bubble-counting design",
-    "pressure rating not verified"
+    "Spiral glass bubble counter",
+    "confirm pressure compatibility"
   ],
   "specs": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "Spiral bubble-counting design; pressure rating not verified"
+      "value": "Spiral glass bubble counter; confirm pressure compatibility"
     }
   ],
   "tankSize": {
@@ -66,7 +66,9 @@
       "lastChecked": null
     }
   ],
-  "relatedGuides": [],
+  "relatedGuides": [
+    "low-tech-vs-high-tech-planted-aquariums"
+  ],
   "tags": [
     "HC009"
   ],

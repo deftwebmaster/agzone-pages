@@ -13,7 +13,8 @@
   "description": "Multi-purpose hand tools for aquarium layout upkeep.",
   "features": [
     "Six-function kit",
-    "plant trimming, rock placement and gravel adjustment"
+    "10.6 in scissors and tweezers",
+    "12.5 in spatula"
   ],
   "specs": [
     {
@@ -22,7 +23,7 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "Six-function kit; plant trimming, rock placement and gravel adjustment"
+      "value": "Six-function kit; 10.6 in scissors and tweezers; 12.5 in spatula"
     }
   ],
   "tankSize": {

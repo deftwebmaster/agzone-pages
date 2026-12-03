@@ -14,7 +14,8 @@
   "description": "Powered sponge filter that collects suspended debris. Check the manufacturer’s fit details for the specific variant before buying.",
   "features": [
     "USB electric drive",
-    "S and M versions"
+    "replaceable sponge and ceramic media",
+    "small and medium variants"
   ],
   "specs": [
     {
@@ -23,7 +24,7 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "USB electric drive; S and M versions"
+      "value": "USB electric drive; replaceable sponge and ceramic media; small and medium variants"
     }
   ],
   "tankSize": {
@@ -38,7 +39,8 @@
     "Alternative to conventional air-driven filtration."
   ],
   "limitations": [
-    "Check all intake gaps for shrimplets; confirm USB supply requirements."
+    "Check all intake gaps for shrimplets; confirm USB supply requirements.",
+    "Use the selected model’s tank rating when sizing the filter."
   ],
   "image": {
     "src": "assets/images/products/hygger/usb-electric-aquarium-sponge-filter/01-primary.webp",

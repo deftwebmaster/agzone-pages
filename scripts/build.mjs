@@ -432,6 +432,18 @@ function updateCatalogFallbacks(catalog) {
   }
 }
 
+function updateGuideArchive(guides) {
+  const file = path.join(root, 'guides/index.html');
+  const html = fs.readFileSync(file, 'utf8');
+  const links = guides.map((guide) =>
+    `<li><a href="../guides/${guide.slug}/">${esc(guide.title)}</a></li>`
+  ).join('\n');
+  writeIfChanged(file, html.replace(
+    /(<!-- guide-links -->)[\s\S]*?(<!-- \/guide-links -->)/,
+    () => `<!-- guide-links -->\n${links}\n<!-- /guide-links -->`
+  ));
+}
+
 function prune(dir, valid) {
   const folder = path.join(root, dir);
   if (!fs.existsSync(folder)) return;
@@ -478,6 +490,7 @@ const dataChanged = [
 ].filter(Boolean).length;
 const pages = publishPages(data);
 updateCatalogFallbacks(data.catalog);
+updateGuideArchive(data.guides.guides);
 prune('products', new Set(data.catalog.products.map((product) => product.slug)));
 prune('guides', new Set(data.guides.guides.map((guide) => guide.slug)));
 prune('categories', new Set(data.catalog.categories.map((category) => category.id)));

@@ -12,8 +12,7 @@
   "summary": "Component for introducing supplemental carbon dioxide into planted water.",
   "description": "Component for introducing supplemental carbon dioxide into planted water.",
   "features": [
-    "Spiral CO2 diffusion design",
-    "dimensions not verified"
+    "Three-spiral glass CO₂ diffuser"
   ],
   "specs": [
     {
@@ -22,7 +21,7 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "Spiral CO2 diffusion design; dimensions not verified"
+      "value": "Three-spiral glass CO₂ diffuser"
     }
   ],
   "tankSize": {
@@ -37,7 +36,8 @@
     "Designed to aid gas dissolution."
   ],
   "limitations": [
-    "Requires compatible CO2 equipment; excessive CO2 can harm livestock."
+    "Requires compatible CO2 equipment; excessive CO2 can harm livestock.",
+    "Handle the glass carefully when installing or cleaning it."
   ],
   "image": {
     "src": "assets/images/products/hygger/hc015-co2-spiral-diffuser/01-primary.webp",
@@ -66,7 +66,9 @@
       "lastChecked": null
     }
   ],
-  "relatedGuides": [],
+  "relatedGuides": [
+    "low-tech-vs-high-tech-planted-aquariums"
+  ],
   "tags": [
     "HC015"
   ],

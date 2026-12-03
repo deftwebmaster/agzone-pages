@@ -12,8 +12,7 @@
   "summary": "Adjustable aquarium heater offered in several wattages for smaller tanks.",
   "description": "Adjustable aquarium heater offered in several wattages for smaller tanks.",
   "features": [
-    "15–150 W",
-    "1–25 gal variants",
+    "15/25/50/100/150 W",
     "59–93 °F setting range"
   ],
   "specs": [
@@ -23,13 +22,13 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "15–150 W; 1–25 gal variants; 59–93 °F setting range."
+      "value": "15/25/50/100/150 W; 59–93 °F setting range"
     }
   ],
   "tankSize": {
     "minGallons": null,
     "maxGallons": null,
-    "note": ""
+    "note": "1–2.5/2–5/5–10/10–20/20–25 gal by increasing wattage."
   },
   "suitableFor": [],
   "pros": [],
@@ -63,7 +62,9 @@
       "lastChecked": null
     }
   ],
-  "relatedGuides": [],
+  "relatedGuides": [
+    "choose-aquarium-heater"
+  ],
   "tags": [
     "HG097"
   ],

@@ -28,7 +28,7 @@
   "tankSize": {
     "minGallons": null,
     "maxGallons": null,
-    "note": ""
+    "note": "Single sponge: 0.5–5 or 5–15 gal. Dual sponge: 10–40 or 15–55 gal."
   },
   "suitableFor": [],
   "pros": [],
