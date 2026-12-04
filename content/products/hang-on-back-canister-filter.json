@@ -30,7 +30,7 @@
   "tankSize": {
     "minGallons": null,
     "maxGallons": null,
-    "note": "Under 10/10–20/20–40/40–60 gal respectively"
+    "note": "The smallest model’s selector says under 10 gal, while the description says up to 10 gal. Confirm fit near that cutoff. Other variants list 10–20, 20–40 and 40–60 gal."
   },
   "suitableFor": [
     "Freshwater community aquarium"

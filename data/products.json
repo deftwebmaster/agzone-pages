@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "notice": "AquaGearZone lists manufacturer-sourced aquarium products. See retailers for current pricing and availability.",
   "categories": [
     {
@@ -124,19 +124,19 @@
       "summary": "A compact aquarium with built-in scenery and bundled equipment.",
       "description": "A compact aquarium with built-in scenery and bundled equipment. Check the manufacturer’s fit details for the specific variant before buying.",
       "features": [
-        "8 gal glass",
-        "7 W filter, 110 GPH",
-        "LED",
-        "molded background"
+        "8 US gal nominal glass tank",
+        "about 6 gal usable with the molded background",
+        "7 W, 110 GPH nominal filter",
+        "LED light"
       ],
       "specs": {
         "Manufacturer SKU": "HG906",
-        "Manufacturer specifications": "8 gal glass; 7 W filter, 110 GPH; LED; molded background"
+        "Manufacturer specifications": "8 US gal nominal glass tank; about 6 gal usable with the molded background; 7 W, 110 GPH nominal filter; LED light"
       },
       "tankSize": {
         "minGallons": null,
         "maxGallons": null,
-        "note": "8 gal nominal"
+        "note": "Hygger estimates about 6 gal usable with the background installed. Measure the actual fill for water changes and treatment dosing."
       },
       "suitableFor": [
         "Desktop freshwater display"
@@ -360,7 +360,7 @@
         "Flexible positioning and brightness control."
       ],
       "limitations": [
-        "Check clamp clearance; tiny advertised volumes are not stocking guidance."
+        "Measure rim thickness, lid clearance and tank length. Confirm which adapter comes with the selected variant."
       ],
       "image": {
         "src": "assets/images/products/hygger/aquarium-mini-clip-on-light/01-primary.webp",
@@ -416,12 +416,11 @@
       "features": [
         "30 W",
         "CRI at least 92",
-        "6/8/10-hour timers",
-        "clamp fits 0.2–1 in"
+        "6/8/10-hour timers"
       ],
       "specs": {
         "Manufacturer SKU": "HG325",
-        "Manufacturer specifications": "30 W; CRI at least 92; 6/8/10-hour timers; clamp fits 0.2–1 in"
+        "Manufacturer specifications": "30 W; CRI at least 92; 6/8/10-hour timers"
       },
       "tankSize": {
         "minGallons": null,
@@ -435,7 +434,8 @@
         "Designed specifically for small planted tanks."
       ],
       "limitations": [
-        "May be excessive for low-light plants; manage intensity and duration."
+        "May be excessive for low-light plants; manage intensity and duration.",
+        "Hygger lists conflicting clamp dimensions. Measure the rim and lid clearance and confirm the bracket fit with Hygger before buying."
       ],
       "image": {
         "src": "assets/images/products/hygger/mini-pro-aquarium-plant-light/01-primary.webp",
@@ -633,7 +633,7 @@
       ],
       "limitations": [
         "Requires suitable air supply; rinse media in removed tank water.",
-        "Check the depth and air pump requirements for the selected size."
+        "A separate air pump is required. Hygger gives different small-model depth limits across its materials. Confirm the depth and pump requirements for the selected size."
       ],
       "image": {
         "src": "assets/images/products/hygger/aquarium-biochemical-sponge-filter/01-primary.webp",
@@ -758,17 +758,19 @@
       "description": "Powered sponge filter that collects suspended debris. Check the manufacturer’s fit details for the specific variant before buying.",
       "features": [
         "USB electric drive",
+        "5 V/1 A power supply required",
+        "wall adapter not included",
         "replaceable sponge and ceramic media",
         "small and medium variants"
       ],
       "specs": {
         "Manufacturer SKU": "HG176",
-        "Manufacturer specifications": "USB electric drive; replaceable sponge and ceramic media; small and medium variants"
+        "Manufacturer specifications": "USB electric drive; 5 V/1 A power supply required; wall adapter not included; replaceable sponge and ceramic media; small and medium variants"
       },
       "tankSize": {
         "minGallons": null,
         "maxGallons": null,
-        "note": "S under 10; M under 30 gal"
+        "note": "Hygger’s selector lists small for under 10 gal and medium for under 30 gal. The product description gives higher limits. Confirm the selected model’s rating with Hygger."
       },
       "suitableFor": [
         "Small shrimp display"
@@ -831,12 +833,13 @@
       "description": "Small clip-mounted aeration device. Check the manufacturer’s fit details for the specific variant before buying.",
       "features": [
         "1.5 W",
+        "420 mL/min nominal airflow",
         "clip mount",
         "includes tubing and air stone"
       ],
       "specs": {
         "Manufacturer SKU": "HG258",
-        "Manufacturer specifications": "1.5 W; clip mount; includes tubing and air stone"
+        "Manufacturer specifications": "1.5 W; 420 mL/min nominal airflow; clip mount; includes tubing and air stone"
       },
       "tankSize": {
         "minGallons": null,
@@ -850,7 +853,7 @@
         "Space-saving mounting."
       ],
       "limitations": [
-        "Check pressure and airflow compatibility; use a check valve where needed."
+        "Confirm airflow at the required depth. Hygger does not recommend this pump for large sponge filters."
       ],
       "image": {
         "src": "assets/images/products/hygger/minipro-clip-aquarium-air-pump/01-primary.webp",
@@ -925,7 +928,8 @@
         "Compact alternative for small air-driven equipment."
       ],
       "limitations": [
-        "Air delivery falls with depth and resistance; not a filter by itself."
+        "Air delivery falls with depth and resistance; not a filter by itself.",
+        "Keep the pump dry and follow Hygger’s instructions for preventing backflow."
       ],
       "image": {
         "src": "assets/images/products/hygger/mini-air-pump/01-primary.webp",
@@ -1458,7 +1462,7 @@
       "tankSize": {
         "minGallons": null,
         "maxGallons": null,
-        "note": "Under 10/10–20/20–40/40–60 gal respectively"
+        "note": "The smallest model’s selector says under 10 gal, while the description says up to 10 gal. Confirm fit near that cutoff. Other variants list 10–20, 20–40 and 40–60 gal."
       },
       "suitableFor": [
         "Freshwater community aquarium"
@@ -1673,7 +1677,7 @@
         "Allows cleaning without reaching deep into the tank."
       ],
       "limitations": [
-        "Avoid trapped grit and silicone seams; acrylic compatibility not verified."
+        "For glass aquariums only. Keep grit away from the pads and avoid silicone seams."
       ],
       "image": {
         "src": "assets/images/products/hygger/ceramic-blade-magnetic-cleaning-brush/01-primary.webp",
@@ -1741,7 +1745,7 @@
         "Two reach options for different tank depths."
       ],
       "limitations": [
-        "Needs appropriate drainage setup; avoid siphoning livestock."
+        "Choose a size that reaches the substrate in your tank. Set up drainage and protect small livestock from suction."
       ],
       "image": {
         "src": "assets/images/products/hygger/pinch-siphon-aquarium-water-changer/01-primary.webp",
@@ -2000,7 +2004,7 @@
         "Multiple lengths for matching tank dimensions."
       ],
       "limitations": [
-        "Do not infer plant-level PAR from wattage alone."
+        "Check the bracket fit and choose light intensity for your plants."
       ],
       "image": {
         "src": "assets/images/products/hygger/naturelite-aquarium-light/01-primary.jpg",
@@ -2134,7 +2138,7 @@
         "Useful size selection across common tanks."
       ],
       "limitations": [
-        "Actual heating needs depend on room temperature; follow immersion instructions."
+        "Size the heater to the room temperature and measured fill, then check water temperature with a separate thermometer."
       ],
       "image": {
         "src": "assets/images/products/hygger/mono-tube-aquarium-heater/01-primary.webp",
@@ -2387,7 +2391,7 @@
       "tankSize": {
         "minGallons": null,
         "maxGallons": null,
-        "note": "See the manual and confirm the selected variant’s tank-length range on the product listing."
+        "note": "The merchant selector and manual disagree about tank lengths for the 26 W and 42 W variants. Confirm the exact fixture and mounting range before buying."
       },
       "suitableFor": [],
       "pros": [],

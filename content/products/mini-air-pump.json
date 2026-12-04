@@ -40,7 +40,8 @@
     "Compact alternative for small air-driven equipment."
   ],
   "limitations": [
-    "Air delivery falls with depth and resistance; not a filter by itself."
+    "Air delivery falls with depth and resistance; not a filter by itself.",
+    "Keep the pump dry and follow Hygger’s instructions for preventing backflow."
   ],
   "image": {
     "src": "assets/images/products/hygger/mini-air-pump/01-primary.webp",

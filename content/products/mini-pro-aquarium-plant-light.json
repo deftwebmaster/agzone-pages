@@ -15,8 +15,7 @@
   "features": [
     "30 W",
     "CRI at least 92",
-    "6/8/10-hour timers",
-    "clamp fits 0.2–1 in"
+    "6/8/10-hour timers"
   ],
   "specs": [
     {
@@ -25,7 +24,7 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "30 W; CRI at least 92; 6/8/10-hour timers; clamp fits 0.2–1 in"
+      "value": "30 W; CRI at least 92; 6/8/10-hour timers"
     }
   ],
   "tankSize": {
@@ -40,7 +39,8 @@
     "Designed specifically for small planted tanks."
   ],
   "limitations": [
-    "May be excessive for low-light plants; manage intensity and duration."
+    "May be excessive for low-light plants; manage intensity and duration.",
+    "Hygger lists conflicting clamp dimensions. Measure the rim and lid clearance and confirm the bracket fit with Hygger before buying."
   ],
   "image": {
     "src": "assets/images/products/hygger/mini-pro-aquarium-plant-light/01-primary.webp",

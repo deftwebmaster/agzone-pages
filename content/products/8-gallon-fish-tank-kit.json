@@ -12,10 +12,10 @@
   "summary": "A compact aquarium with built-in scenery and bundled equipment.",
   "description": "A compact aquarium with built-in scenery and bundled equipment. Check the manufacturer’s fit details for the specific variant before buying.",
   "features": [
-    "8 gal glass",
-    "7 W filter, 110 GPH",
-    "LED",
-    "molded background"
+    "8 US gal nominal glass tank",
+    "about 6 gal usable with the molded background",
+    "7 W, 110 GPH nominal filter",
+    "LED light"
   ],
   "specs": [
     {
@@ -24,13 +24,13 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "8 gal glass; 7 W filter, 110 GPH; LED; molded background"
+      "value": "8 US gal nominal glass tank; about 6 gal usable with the molded background; 7 W, 110 GPH nominal filter; LED light"
     }
   ],
   "tankSize": {
     "minGallons": null,
     "maxGallons": null,
-    "note": "8 gal nominal"
+    "note": "Hygger estimates about 6 gal usable with the background installed. Measure the actual fill for water changes and treatment dosing."
   },
   "suitableFor": [
     "Desktop freshwater display"

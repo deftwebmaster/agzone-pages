@@ -28,7 +28,7 @@
   "tankSize": {
     "minGallons": null,
     "maxGallons": null,
-    "note": "See the manual and confirm the selected variant’s tank-length range on the product listing."
+    "note": "The merchant selector and manual disagree about tank lengths for the 26 W and 42 W variants. Confirm the exact fixture and mounting range before buying."
   },
   "suitableFor": [],
   "pros": [],

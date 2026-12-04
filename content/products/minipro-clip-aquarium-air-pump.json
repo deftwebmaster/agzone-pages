@@ -14,6 +14,7 @@
   "description": "Small clip-mounted aeration device. Check the manufacturer’s fit details for the specific variant before buying.",
   "features": [
     "1.5 W",
+    "420 mL/min nominal airflow",
     "clip mount",
     "includes tubing and air stone"
   ],
@@ -24,7 +25,7 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "1.5 W; clip mount; includes tubing and air stone"
+      "value": "1.5 W; 420 mL/min nominal airflow; clip mount; includes tubing and air stone"
     }
   ],
   "tankSize": {
@@ -39,7 +40,7 @@
     "Space-saving mounting."
   ],
   "limitations": [
-    "Check pressure and airflow compatibility; use a check valve where needed."
+    "Confirm airflow at the required depth. Hygger does not recommend this pump for large sponge filters."
   ],
   "image": {
     "src": "assets/images/products/hygger/minipro-clip-aquarium-air-pump/01-primary.webp",

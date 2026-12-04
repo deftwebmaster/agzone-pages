@@ -14,6 +14,8 @@
   "description": "Powered sponge filter that collects suspended debris. Check the manufacturer’s fit details for the specific variant before buying.",
   "features": [
     "USB electric drive",
+    "5 V/1 A power supply required",
+    "wall adapter not included",
     "replaceable sponge and ceramic media",
     "small and medium variants"
   ],
@@ -24,13 +26,13 @@
     },
     {
       "name": "Manufacturer specifications",
-      "value": "USB electric drive; replaceable sponge and ceramic media; small and medium variants"
+      "value": "USB electric drive; 5 V/1 A power supply required; wall adapter not included; replaceable sponge and ceramic media; small and medium variants"
     }
   ],
   "tankSize": {
     "minGallons": null,
     "maxGallons": null,
-    "note": "S under 10; M under 30 gal"
+    "note": "Hygger’s selector lists small for under 10 gal and medium for under 30 gal. The product description gives higher limits. Confirm the selected model’s rating with Hygger."
   },
   "suitableFor": [
     "Small shrimp display"
