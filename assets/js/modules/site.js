@@ -13,7 +13,8 @@ export function mediaPath(src) {
 /** Root-relative path for an internal resource, e.g. url('products/') -> '/products/'. */
 export function url(path = '') {
   const u = new URL(mediaPath(path), ROOT);
-  return u.pathname + u.search + u.hash;
+  const pathname = ROOT.protocol === 'file:' ? '/' + u.pathname.slice(ROOT.pathname.length) : u.pathname;
+  return pathname + u.search + u.hash;
 }
 
 /** Absolute URL (used for structured data). */

@@ -2,7 +2,7 @@
 
 Static HTML/CSS/vanilla JS site. Upload the folder to any web host (domain root or a sub-folder).
 Local preview: `python3 -m http.server 8765` in this folder, then open http://127.0.0.1:8765/.
-After changing content in Pages CMS, run `node scripts/build.mjs` first so the preview includes the new pages.
+Install the build dependency with `npm ci`. After changing content in Pages CMS, run `node scripts/build.mjs` before previewing.
 
 ## Structure
 - `index.html`, `products/`, `products/<slug>/`, `categories/<id>/`, `guides/`, `about/`, policy pages, `404.html`
@@ -23,9 +23,6 @@ node scripts/build.mjs
 
 Then preview with `python3 -m http.server 8765`. Cloudflare Pages builds the `main` branch with `node scripts/build-pages.mjs` and serves `dist`. That command runs the content build, then copies the public site files into `dist`. GitHub commits from Pages CMS trigger a new Cloudflare deployment.
 
-Hand-built product and category pages are left alone. Pages the build creates are marked `agz:generated` and refreshed when you run it again. New products and categories get a real URL (`/products/<slug>/`, `/categories/<id>/`) only after the build. Edit guide articles as HTML in the `body` field. On its own line, `[[product:slug]]` inserts one product card and `[[products:slug-one,slug-two]]` inserts a row of them.
+The build renders product details, guide articles, and catalog listings into HTML. JavaScript adds search, filtering, and galleries. Hand-built detail pages are kept, and the build refreshes the listing grids on category pages. Pages the build creates are marked `agz:generated` and refreshed when you run it again. New products and categories get a real URL (`/products/<slug>/`, `/categories/<id>/`) only after the build. Edit guide articles as HTML in the `body` field. On its own line, `[[product:slug]]` inserts one product card and `[[products:slug-one,slug-two]]` inserts a row of them.
 
 `scripts/export-content.mjs` copies the current `data/` JSON back into `content/`. It stops if content files already exist. Pass `--force` only when you mean to replace them.
-
-## Status
-See the end-of-session summary: guide article pages, apple-touch-icon/logo PNGs, .htaccess and final QA are still to do.

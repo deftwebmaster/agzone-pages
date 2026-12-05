@@ -5,6 +5,7 @@
   "name": "Slim LED Light",
   "brand": "Hygger",
   "category": "lighting-equipment",
+  "equipmentType": "Lighting",
   "setups": [
     "planted"
   ],

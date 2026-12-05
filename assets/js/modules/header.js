@@ -64,13 +64,12 @@ function initMobileNav(header) {
   if (!toggle || !nav) return;
 
   const set = (open) => {
-    if (open) nav.style.setProperty('--nav-top', `${header.getBoundingClientRect().bottom}px`);
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     toggle.querySelector('[data-icon-open]').hidden = open;
     toggle.querySelector('[data-icon-close]').hidden = !open;
     nav.classList.toggle('is-open', open);
-    document.body.classList.toggle('nav-open', open);
+    document.documentElement.classList.toggle('nav-open', open);
     if (open) closeSearch(header);
   };
 

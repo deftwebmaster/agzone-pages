@@ -46,7 +46,7 @@
     {
       "id": "lighting-equipment",
       "name": "Lighting & Equipment",
-      "shortName": "Lighting",
+      "shortName": "Lighting & Equipment",
       "tagline": "LED lights, heaters, pumps and thermometers",
       "description": "Lighting, heating and air equipment for small freshwater aquariums, with an emphasis on controllable, appropriately sized hardware.",
       "intro": "Lighting drives plant growth and how a tank looks, while heaters, thermometers and air pumps keep conditions steady. For nano tanks the key is proportion: lights with adjustable intensity and timers, heaters sized for small volumes, and quiet air pumps for sponge filters.",
@@ -1907,6 +1907,7 @@
       "name": "Planted Aquarium Lighting",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Lighting",
       "setups": [
         "planted"
       ],
@@ -1978,6 +1979,7 @@
       "name": "NatureLite Aquarium Light",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Lighting",
       "setups": [
         "planted"
       ],
@@ -2047,6 +2049,7 @@
       "name": "Flex Clip-On Aquarium Light",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Lighting",
       "setups": [
         "nano",
         "planted"
@@ -2115,6 +2118,7 @@
       "name": "Mono Tube Aquarium Heater",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Heater",
       "setups": [],
       "featured": false,
       "summary": "Tube-style heater offered in a wide range of outputs.",
@@ -2181,6 +2185,7 @@
       "name": "PowerView Portable Air Pump",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Air pump",
       "setups": [],
       "featured": false,
       "summary": "Rechargeable portable aeration unit.",
@@ -2249,6 +2254,7 @@
       "name": "Retractable Aquarium Light Bracket",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Light bracket",
       "setups": [],
       "featured": false,
       "summary": "Height-adjustable bracket for raising a compatible aquarium light.",
@@ -2310,6 +2316,7 @@
       "name": "LED Fish Tank Lights",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Lighting",
       "setups": [
         "planted"
       ],
@@ -2374,6 +2381,7 @@
       "name": "Auto On Off LED Aquarium Light",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Lighting",
       "setups": [
         "planted"
       ],
@@ -2440,6 +2448,7 @@
       "name": "Submersible Double Quartz Heater",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Heater",
       "setups": [],
       "featured": false,
       "summary": "Submersible double-quartz heater for larger aquariums.",
@@ -2501,6 +2510,7 @@
       "name": "AC Ultra Quiet Air Pump",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Air pump",
       "setups": [],
       "featured": false,
       "summary": "AC-powered aquarium air pump available in three wattages.",
@@ -2564,6 +2574,7 @@
       "name": "Submersible Aquarium LED Light",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Lighting",
       "setups": [],
       "featured": false,
       "summary": "Submersible LED fixture with natural and custom lighting modes.",
@@ -2626,6 +2637,7 @@
       "name": "Full Spectrum Clip On Light",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Lighting",
       "setups": [
         "planted"
       ],
@@ -2689,6 +2701,7 @@
       "name": "ETL Certification Aquarium Heater",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Heater",
       "setups": [],
       "featured": false,
       "summary": "Adjustable aquarium heater available in several wattages.",
@@ -2744,6 +2757,7 @@
       "name": "Slim LED Light",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Lighting",
       "setups": [
         "planted"
       ],
@@ -2808,6 +2822,7 @@
       "name": "Cross-flow Wave Pump",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Wave pump",
       "setups": [],
       "featured": false,
       "summary": "Cross-flow pump for aquariums that need strong circulation.",
@@ -2857,6 +2872,7 @@
       "name": "Aquarium LED Plant Light",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Lighting",
       "setups": [
         "nano",
         "planted"
@@ -2909,6 +2925,7 @@
       "name": "Dunker Pro Submersible Aquarium LED Light",
       "brand": "Hygger",
       "category": "lighting-equipment",
+      "equipmentType": "Lighting",
       "setups": [],
       "featured": false,
       "summary": "Submersible freshwater LED fixture with multiple length and power options.",

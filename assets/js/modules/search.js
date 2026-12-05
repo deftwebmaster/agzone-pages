@@ -13,6 +13,7 @@ export function initSearch() {
   if (!form) return;
   const input = form.querySelector('[role="combobox"]');
   const list = document.getElementById(input.getAttribute('aria-controls'));
+  list.tabIndex = -1;
   const status = form.querySelector('[data-search-status]');
   let options = [];
   let active = -1;
@@ -48,7 +49,7 @@ export function initSearch() {
       close();
       return;
     }
-    if (input.value.trim() !== q) return; // a newer query is in flight
+    if (input.value.trim() !== q || document.activeElement !== input) return;
 
     const products = catalog.products
       .map((p) => [p, scoreProduct(p, q, catalog)])
@@ -62,7 +63,7 @@ export function initSearch() {
     let n = 0;
     if (products.length) {
       html += '<li class="search-suggest__group" role="presentation">Products</li>';
-      html += products.map((p) => `<li class="search-suggest__item" role="option" id="sg-${n++}" aria-selected="false"><a href="${productUrl(p)}" tabindex="-1"><img src="${url(p.image.src)}" alt="" width="44" height="44"><span><strong>${esc(p.name)}</strong><span>${esc(p.brand)} · ${esc(p.categoryData?.shortName)}</span></span></a></li>`).join('');
+      html += products.map((p) => `<li class="search-suggest__item" role="option" id="sg-${n++}" aria-selected="false"><a href="${productUrl(p)}" tabindex="-1"><img src="${url(p.image.src)}" alt="" width="44" height="44"><span><strong>${esc(p.name)}</strong><span>${esc(p.brand)} · ${esc(p.equipmentType || p.categoryData?.shortName)}</span></span></a></li>`).join('');
     }
     if (guideHits.length) {
       html += '<li class="search-suggest__group" role="presentation">Guides</li>';
@@ -106,6 +107,7 @@ export function initSearch() {
     }
   });
 
+  input.addEventListener('blur', close);
   list.addEventListener('mousedown', (e) => e.preventDefault()); // keep focus in input while clicking
   document.addEventListener('click', (e) => { if (!form.contains(e.target)) close(); });
 

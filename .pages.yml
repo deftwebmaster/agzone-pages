@@ -33,6 +33,7 @@ content:
         type: reference
         required: true
         options: { collection: categories, value: '{fields.id}', label: '{fields.name}' }
+      - { name: equipmentType, label: Equipment type badge, type: string }
       - name: setups
         type: reference
         options: { collection: setups, multiple: true, value: '{fields.id}', label: '{fields.name}' }

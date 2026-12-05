@@ -5,6 +5,7 @@
   "name": "LED Fish Tank Lights",
   "brand": "Hygger",
   "category": "lighting-equipment",
+  "equipmentType": "Lighting",
   "setups": [
     "planted"
   ],

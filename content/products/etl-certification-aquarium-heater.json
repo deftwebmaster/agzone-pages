@@ -5,6 +5,7 @@
   "name": "ETL Certification Aquarium Heater",
   "brand": "Hygger",
   "category": "lighting-equipment",
+  "equipmentType": "Heater",
   "setups": [],
   "featured": false,
   "summary": "Adjustable aquarium heater available in several wattages.",

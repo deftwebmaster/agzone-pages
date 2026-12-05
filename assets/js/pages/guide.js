@@ -1,66 +1,38 @@
-/**
- * Article pages. A shell with [data-guide-slug] is filled from data/guides.json.
- * Static articles are enhanced in place:
- *  - [data-product-inline="slug"]  → inline product recommendation card
- *  - [data-related-products="a,b"] → product card grid
- *  - [data-related-guides="a,b"]   → guide card grid
- *  - [[product:slug]] and [[products:a,b]] tokens inside CMS body HTML
- *  - table of contents scroll-spy
- * Each placeholder contains a plain link fallback, so articles still work
- * without JavaScript.
- */
 import { getCatalog, getGuides } from '../modules/data.js';
 import { productInline, productCard, guideCard, guideImage } from '../modules/cards.js';
 import { esc, url, absoluteUrl } from '../modules/site.js';
 import { icons } from '../modules/icons.js';
 import { SITE_CONFIG } from '../config.js';
 
-export default async function initGuide() {
-  const root = document.querySelector('[data-guide-slug]');
-  if (root && !root.querySelector('.prose')) {
-    await renderGuide(root);
-  }
-  enhanceEmbeds();
+export default function initGuide() {
+  if (!document.querySelector('[data-guide-prerendered]')) enhanceEmbeds();
   initToc();
 }
 
-async function renderGuide(root) {
-  const slug = root.dataset.guideSlug || '';
-  let catalog, guides;
-  try {
-    [catalog, guides] = await Promise.all([getCatalog(), getGuides()]);
-  } catch {
-    root.innerHTML = `<div class="container section"><div class="empty-state"><h1>Guide unavailable</h1><p>We couldn't load this guide right now. Please refresh, or <a href="${url('guides/')}">browse the guides</a>.</p></div></div>`;
-    return;
-  }
-  const g = guides.guideBySlug.get(slug);
-  if (!g) {
-    root.innerHTML = `<div class="container section"><div class="empty-state"><h1>Guide not found</h1><p>This guide may have been renamed or removed. <a href="${url('guides/')}">Browse all guides</a>.</p></div></div>`;
-    return;
-  }
-
-  document.title = `${g.title} | AquaGearZone`;
+export function renderGuide(g, catalog, guides, parse) {
   const topic = guides.topicById.get(g.topic)?.name || '';
   const img = guideImage(g, 1200);
   const related = (g.relatedProducts || []).map((s) => catalog.productBySlug.get(s)).filter(Boolean);
   const relatedGuides = [...new Set(g.relatedGuides || [])]
-    .filter((s) => s !== slug)
+    .filter((s) => s !== g.slug)
     .map((s) => guides.guideBySlug.get(s))
     .filter(Boolean);
-  const prepared = prepareHtml(g.body || '', catalog);
+  const prepared = prepareHtml(g.body || '', catalog, parse);
   if (related.length) prepared.headings.push({ id: 'related-gear', text: 'Gear in this guide', level: 'h2' });
   if (relatedGuides.length) prepared.headings.push({ id: 'related-guides', text: 'Related guides', level: 'h2' });
   const toc = prepared.headings.length
     ? `<nav class="toc" aria-label="On this page" data-toc><h2>On this page</h2><ol>${prepared.headings.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join('')}</ol></nav>`
     : '';
-  const updated = formatDate(g.updated || g.published);
+  const date = g.updated || g.published;
+  const updated = formatDate(date);
 
-  root.innerHTML = `
+  return `
   <header class="article-header">
     <div class="container">
       <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="${url('')}">Home</a></li><li><a href="${url('guides/')}">Guides</a></li><li><span aria-current="page">${esc(g.shortTitle || g.title)}</span></li></ol></nav>
-      <div class="article-meta"><span class="pill">${esc(topic)}</span><span>${esc(g.type)}</span><span>${icons.clock} ${g.readingMinutes} min read</span>${updated ? `<span>Updated ${esc(updated)}</span>` : ''}</div>
+      <div class="article-meta"><span class="pill">${esc(topic)}</span><span>${esc(g.type)}</span><span>${icons.clock} ${g.readingMinutes} min read</span>${updated ? `<time datetime="${esc(date)}">Updated ${esc(updated)}</time>` : ''}</div>
       <h1>${esc(g.title)}</h1>
+      <p class="article-byline">By <a href="${url('about/')}">AquaGearZone</a></p>
       <p class="lead">${esc(g.description)}</p>
     </div>
   </header>
@@ -76,7 +48,6 @@ async function renderGuide(root) {
     </article>
   </div>`;
 
-  injectGuideData(g, topic);
 }
 
 function enhanceEmbeds() {
@@ -110,23 +81,38 @@ function expandTokens(html, catalog) {
   });
 }
 
-function prepareHtml(html, catalog) {
-  const doc = new DOMParser().parseFromString(`<div id="agz-root">${expandTokens(html, catalog)}</div>`, 'text/html');
-  const root = doc.getElementById('agz-root');
-  root.querySelectorAll('script, style, iframe, object, embed, link, meta').forEach((node) => node.remove());
-  root.querySelectorAll('*').forEach((el) => {
-    [...el.attributes].forEach((attr) => {
-      const name = attr.name.toLowerCase();
-      if (name.startsWith('on')) el.removeAttribute(attr.name);
-      if ((name === 'href' || name === 'src') && /^\s*javascript:/i.test(attr.value)) el.removeAttribute(attr.name);
-    });
+function prepareHtml(html, catalog, parse) {
+  const allowedTags = new Set([
+    'a', 'blockquote', 'br', 'caption', 'code', 'dd', 'div', 'dl', 'dt', 'em', 'figcaption', 'figure',
+    'h2', 'h3', 'h4', 'hr', 'img', 'input', 'label', 'li', 'ol', 'p', 'pre', 'span', 'strong', 'table',
+    'tbody', 'td', 'tfoot', 'th', 'thead', 'tr', 'ul'
+  ]);
+  const allowedAttributes = new Set([
+    'alt', 'aria-label', 'class', 'colspan', 'data-product-inline', 'for', 'height', 'href',
+    'id', 'role', 'rowspan', 'scope', 'src', 'tabindex', 'type', 'width'
+  ]);
+  const raw = parse(html);
+  raw.querySelectorAll('*').forEach((el) => {
+    if (!allowedTags.has(el.localName) || (el.localName === 'input' && el.getAttribute('type') !== 'checkbox')) {
+      el.remove();
+      return;
+    }
+    for (const { name, value } of [...el.attributes]) {
+      if (!allowedAttributes.has(name) || !isContentAttributeAllowed(name, value)) el.removeAttribute(name);
+    }
+  });
+
+  const root = parse(expandTokens(raw.innerHTML, catalog));
+  root.querySelectorAll('[data-product-inline]').forEach((el) => {
+    const product = catalog.productBySlug.get(el.getAttribute('data-product-inline'));
+    if (product) el.outerHTML = productInline(product);
   });
   const used = new Set(['related-gear', 'related-guides']);
   const headings = [...root.querySelectorAll('h2, h3')].map((heading) => {
     const base = slugify(heading.textContent) || 'section';
     let id = base;
     let n = 2;
-    while (used.has(id) || doc.getElementById(id)) {
+    while (used.has(id) || root.querySelector(`[id="${id}"]`)) {
       id = `${base}-${n++}`;
     }
     used.add(id);
@@ -136,20 +122,29 @@ function prepareHtml(html, catalog) {
   return { html: root.innerHTML, headings };
 }
 
+function isContentAttributeAllowed(name, value) {
+  if (name !== 'href' && name !== 'src') return true;
+  try {
+    return ['http:', 'https:', ...(name === 'href' ? ['mailto:'] : [])].includes(new URL(value, SITE_CONFIG.siteUrl).protocol);
+  } catch {
+    return false;
+  }
+}
+
 function slugify(value) {
   return String(value || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 }
 
 function formatDate(iso) {
   if (!iso) return '';
-  const date = new Date(`${iso}T00:00:00`);
+  const date = new Date(`${iso}T00:00:00Z`);
   if (Number.isNaN(date.getTime())) return iso;
   return date.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 }
 
-function injectGuideData(g, topic) {
+export function guideStructuredData(g, topic) {
   const pageUrl = absoluteUrl(`guides/${g.slug}/`, SITE_CONFIG.siteUrl);
-  const data = {
+  return {
     '@context': 'https://schema.org',
     '@graph': [
       {
@@ -159,6 +154,8 @@ function injectGuideData(g, topic) {
         datePublished: g.published,
         dateModified: g.updated || g.published,
         articleSection: topic,
+        author: { '@type': 'Organization', name: 'AquaGearZone', url: absoluteUrl('about/', SITE_CONFIG.siteUrl) },
+        image: new URL(guideImage(g, 1200).src, SITE_CONFIG.siteUrl).href,
         url: pageUrl,
         mainEntityOfPage: pageUrl
       },
@@ -172,10 +169,6 @@ function injectGuideData(g, topic) {
       }
     ]
   };
-  const script = document.createElement('script');
-  script.type = 'application/ld+json';
-  script.textContent = JSON.stringify(data);
-  document.head.appendChild(script);
 }
 
 function initToc() {

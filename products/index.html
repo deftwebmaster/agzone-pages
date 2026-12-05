@@ -93,16 +93,746 @@
   </aside>
   <div class="results">
     <div class="toolbar">
-      <div class="toolbar__search"><label class="sr-only" for="catalog-q">Search products</label><div class="input-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input class="input" id="catalog-q" type="search" placeholder="Search by name, brand or use — e.g. “sponge”, “nano”, “tweezers”" autocomplete="off"></div></div>
-      <p class="toolbar__count" id="catalog-count" aria-live="polite">Loading products…</p>
+      <div class="toolbar__search"><label class="sr-only" for="catalog-q">Search products</label><div class="input-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input class="input" id="catalog-q" disabled type="search" placeholder="Search by name, brand or use — e.g. “sponge”, “nano”, “tweezers”" autocomplete="off"></div></div>
+      <p class="toolbar__count" id="catalog-count" aria-live="polite">Showing all <strong>43</strong> products</p>
       <div class="toolbar__right">
-        <button class="btn btn--outline btn--sm filters-toggle" type="button" data-filters-open aria-controls="filters" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Filters <span data-filter-count></span></button>
-        <div class="toolbar__sort"><label for="catalog-sort">Sort by</label><select class="select" id="catalog-sort"><option value="featured">Featured</option><option value="name-asc">Name: A–Z</option><option value="name-desc">Name: Z–A</option><option value="category">Category</option></select></div>
+        <button class="btn btn--outline btn--sm filters-toggle" type="button" data-filters-open disabled aria-controls="filters" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Filters <span data-filter-count></span></button>
+        <div class="toolbar__sort"><label for="catalog-sort">Sort by</label><select class="select" id="catalog-sort" disabled><option value="featured">Featured</option><option value="name-asc">Name: A–Z</option><option value="name-desc">Name: Z–A</option><option value="category">Category</option></select></div>
       </div>
     </div>
     <div class="active-filters" id="active-filters" aria-label="Active filters"></div>
-    <ul class="product-grid" id="catalog-grid" aria-busy="true" aria-label="Products">
-      <li aria-hidden="true"><div class="skeleton skeleton-card"></div></li><li aria-hidden="true"><div class="skeleton skeleton-card"></div></li><li aria-hidden="true"><div class="skeleton skeleton-card"></div></li><li aria-hidden="true"><div class="skeleton skeleton-card"></div></li><li aria-hidden="true"><div class="skeleton skeleton-card"></div></li><li aria-hidden="true"><div class="skeleton skeleton-card"></div></li>
+    <ul class="product-grid" id="catalog-grid" aria-busy="false" aria-label="Products">
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Nano Tanks</span>
+      <img src="../assets/images/products/hygger/8-gallon-fish-tank-kit/01-primary.webp" alt="Hygger 8 Gallon Fish Tank Kit (HG906)" width="800" height="600"  decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/8-gallon-fish-tank-kit/">8 Gallon Fish Tank Kit</a></h2>
+      <p class="product-card__desc">A compact aquarium with built-in scenery and bundled equipment.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Nano tanks</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Aquascaping</span>
+      <img src="../assets/images/products/hygger/aquarium-aquascaping-tools-kit/01-primary.webp" alt="Hygger Aquarium Aquascaping Tools Kit (HG030)" width="800" height="600"  decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/aquarium-aquascaping-tools-kit/">Aquarium Aquascaping Tools Kit</a></h2>
+      <p class="product-card__desc">Planting and trimming tools with storage accessories.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Planted aquascapes</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Shrimp</span>
+      <img src="../assets/images/products/hygger/aquarium-biochemical-sponge-filter/01-primary.webp" alt="Hygger Aquarium Biochemical Sponge Filter (HG120)" width="800" height="600"  decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/aquarium-biochemical-sponge-filter/">Aquarium Biochemical Sponge Filter</a></h2>
+      <p class="product-card__desc">Sponge-based filtration with surfaces for microbial colonization.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Nano tanks · Shrimp tanks</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Nano Tanks</span>
+      <img src="../assets/images/products/hygger/aquarium-digital-mini-heater/01-primary.webp" alt="Hygger Aquarium Digital Mini Heater (HG083)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/aquarium-digital-mini-heater/">Aquarium Digital Mini Heater</a></h2>
+      <p class="product-card__desc">Small heater with external digital adjustment.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Nano tanks</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Lighting</span>
+      <img src="../assets/images/products/hygger/flex-clip-on-aquarium-light/01-primary.webp" alt="Hygger Flex Clip-On Aquarium Light (HG297)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/flex-clip-on-aquarium-light/">Flex Clip-On Aquarium Light</a></h2>
+      <p class="product-card__desc">Clip-mounted light available in several power levels.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Nano tanks · Planted aquascapes</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Filtration</span>
+      <img src="../assets/images/products/hygger/hang-on-back-canister-filter/01-primary.webp" alt="Hygger Hang-on-back Canister Filter (HG108)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/hang-on-back-canister-filter/">Hang-on-back Canister Filter</a></h2>
+      <p class="product-card__desc">External hang-on filtration with surface-cleaning capability.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Nano tanks</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Shrimp</span>
+      <img src="../assets/images/products/hygger/minipro-clip-aquarium-air-pump/01-primary.webp" alt="Hygger MiniPro Clip Aquarium Air Pump (HG258)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/minipro-clip-aquarium-air-pump/">MiniPro Clip Aquarium Air Pump</a></h2>
+      <p class="product-card__desc">Small clip-mounted aeration device.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Nano tanks · Shrimp tanks</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Filtration</span>
+      <img src="../assets/images/products/hygger/pinch-siphon-aquarium-water-changer/01-primary.webp" alt="Hygger Pinch Siphon Aquarium Water Changer (HG328)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/pinch-siphon-aquarium-water-changer/">Pinch Siphon Aquarium Water Changer</a></h2>
+      <p class="product-card__desc">Extendable siphon for removing water during maintenance.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Air pump</span>
+      <img src="../assets/images/products/hygger/ac-ultra-quiet-air-pump/01-primary.webp" alt="Hygger AC Ultra Quiet Air Pump (HG095)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/ac-ultra-quiet-air-pump/">AC Ultra Quiet Air Pump</a></h2>
+      <p class="product-card__desc">AC-powered aquarium air pump available in three wattages.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Filtration</span>
+      <img src="../assets/images/products/hygger/aquarium-cleaning-water-changer-kit/01-primary.webp" alt="Hygger Aquarium Cleaning Water Changer Kit (HG080)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/aquarium-cleaning-water-changer-kit/">Aquarium Cleaning Water Changer Kit</a></h2>
+      <p class="product-card__desc">Squeeze-bulb water changer with interchangeable aquarium maintenance attachments.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Filtration</span>
+      <img src="../assets/images/products/hygger/aquarium-gravel-cleaner/01-primary.webp" alt="Hygger Aquarium Gravel Cleaner (HG955)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/aquarium-gravel-cleaner/">Aquarium Gravel Cleaner</a></h2>
+      <p class="product-card__desc">Powered tool for substrate cleaning and water maintenance.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Lighting</span>
+      <img src="../assets/images/products/hygger/aquarium-led-plant-light/01-primary.webp" alt="Hygger Aquarium LED Plant Light (HG075)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/aquarium-led-plant-light/">Aquarium LED Plant Light</a></h2>
+      <p class="product-card__desc">Timed LED lighting for planted aquariums, available in several sizes.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Nano tanks · Planted aquascapes</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Nano Tanks</span>
+      <img src="../assets/images/products/hygger/aquarium-mini-clip-on-light/01-primary.webp" alt="Hygger Aquarium Mini Clip On Light (HG033)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/aquarium-mini-clip-on-light/">Aquarium Mini Clip On Light</a></h2>
+      <p class="product-card__desc">Compact directional lamp for small freshwater displays.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Nano tanks · Planted aquascapes</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Nano Tanks</span>
+      <img src="../assets/images/products/hygger/aquarium-mini-portable-heater/01-primary.webp" alt="Hygger Aquarium Mini Portable Heater (HG031)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/aquarium-mini-portable-heater/">Aquarium Mini Portable Heater</a></h2>
+      <p class="product-card__desc">Compact aquarium heater available in several wattages.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Nano tanks</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Lighting</span>
+      <img src="../assets/images/products/hygger/auto-on-off-led-aquarium-light/01-primary.webp" alt="Hygger Auto On Off LED Aquarium Light (HG999)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/auto-on-off-led-aquarium-light/">Auto On Off LED Aquarium Light</a></h2>
+      <p class="product-card__desc">Programmable WRGB aquarium light with automatic on and off scheduling.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Planted aquascapes</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Filtration</span>
+      <img src="../assets/images/products/hygger/backpack-aquarium-filter/01-primary.webp" alt="Hygger Backpack Aquarium Filter (HG150)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/backpack-aquarium-filter/">Backpack Aquarium Filter</a></h2>
+      <p class="product-card__desc">Rear-mounted multi-function filtration unit.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Nano tanks</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Filtration</span>
+      <img src="../assets/images/products/hygger/ceramic-blade-magnetic-cleaning-brush/01-primary.webp" alt="Hygger Ceramic Blade Magnetic Cleaning Brush (HGY0002)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/ceramic-blade-magnetic-cleaning-brush/">Ceramic Blade Magnetic Cleaning Brush</a></h2>
+      <p class="product-card__desc">Magnetic scraper for removing buildup on aquarium walls.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Aquascaping</span>
+      <img src="../assets/images/products/hygger/co2-mini-regulator/01-primary.webp" alt="Hygger CO2 Mini Regulator (HC021)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/co2-mini-regulator/">CO2 Mini Regulator</a></h2>
+      <p class="product-card__desc">Regulator for controlling gas supply to planted tanks.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Planted aquascapes</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Aquascaping</span>
+      <img src="../assets/images/products/hygger/hc015-co2-spiral-diffuser/01-primary.webp" alt="Hygger HC015 CO2 Spiral Diffuser (HC015)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/hc015-co2-spiral-diffuser/">CO2 Spiral Diffuser</a></h2>
+      <p class="product-card__desc">Component for introducing supplemental carbon dioxide into planted water.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Planted aquascapes</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Wave pump</span>
+      <img src="../assets/images/products/hygger/cross-flow-wave-pump/01-primary.webp" alt="Hygger Cross-flow Wave Pump (HG070)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/cross-flow-wave-pump/">Cross-flow Wave Pump</a></h2>
+      <p class="product-card__desc">Cross-flow pump for aquariums that need strong circulation.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Shrimp</span>
+      <img src="../assets/images/products/hygger/double-biochemical-sponge-filter/01-primary.webp" alt="Hygger Double Biochemical Sponge Filter (HG256)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/double-biochemical-sponge-filter/">Double Biochemical Sponge Filter</a></h2>
+      <p class="product-card__desc">Expanded sponge filtration for established tanks.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Shrimp tanks</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Lighting</span>
+      <img src="../assets/images/products/hygger/dunker-pro-submersible-aquarium-led-light/01-primary.webp" alt="Hygger Dunker Pro Submersible Aquarium LED Light (HG135)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/dunker-pro-submersible-aquarium-led-light/">Dunker Pro Submersible Aquarium LED Light</a></h2>
+      <p class="product-card__desc">Submersible freshwater LED fixture with multiple length and power options.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Heater</span>
+      <img src="../assets/images/products/hygger/etl-certification-aquarium-heater/01-primary.webp" alt="Hygger ETL Certification Aquarium Heater (HG998)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/etl-certification-aquarium-heater/">ETL Certification Aquarium Heater</a></h2>
+      <p class="product-card__desc">Adjustable aquarium heater available in several wattages.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Aquascaping</span>
+      <img src="../assets/images/products/hygger/fish-tank-cleaner-tool-kit/01-primary.webp" alt="Hygger Fish Tank Cleaner Tool Kit (HG965)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/fish-tank-cleaner-tool-kit/">Fish Tank Cleaner Tool Kit</a></h2>
+      <p class="product-card__desc">Multi-purpose hand tools for aquarium layout upkeep.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Planted aquascapes</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Shrimp</span>
+      <img src="../assets/images/products/hygger/fish-tank-water-filter/01-primary.webp" alt="Hygger Fish Tank Water Filter (HG908)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/fish-tank-water-filter/">Fish Tank Water Filter</a></h2>
+      <p class="product-card__desc">Air-driven aquarium filter with single- and dual-sponge options.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Nano tanks · Shrimp tanks</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Lighting</span>
+      <img src="../assets/images/products/hygger/full-spectrum-clip-on-light/01-primary.webp" alt="Hygger Full Spectrum Clip On Light (HG018)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/full-spectrum-clip-on-light/">Full Spectrum Clip On Light</a></h2>
+      <p class="product-card__desc">Full-spectrum clip-on aquarium light available in multiple lengths.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Planted aquascapes</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Lighting</span>
+      <img src="../assets/images/products/hygger/led-fish-tank-lights/01-primary.webp" alt="Hygger LED Fish Tank Lights (HG978)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/led-fish-tank-lights/">LED Fish Tank Lights</a></h2>
+      <p class="product-card__desc">Aquarium LED fixture with adjustable brightness and timing.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Planted aquascapes</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Shrimp</span>
+      <img src="../assets/images/products/hygger/mini-air-pump/01-primary.webp" alt="Hygger Mini Air Pump (HG811)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/mini-air-pump/">Mini Air Pump</a></h2>
+      <p class="product-card__desc">Low-power air supply for compact tanks.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Nano tanks · Shrimp tanks</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Nano Tanks</span>
+      <img src="../assets/images/products/hygger/mini-pro-aquarium-plant-light/01-primary.webp" alt="Hygger Mini Pro Aquarium Plant Light (HG325)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/mini-pro-aquarium-plant-light/">Mini Pro Aquarium Plant Light</a></h2>
+      <p class="product-card__desc">High-output lamp for compact planted displays.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Nano tanks · Planted aquascapes</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Shrimp</span>
+      <img src="../assets/images/products/hygger/mixed-neocaridina-shrimp-assortment/01-primary.webp" alt="Hygger Mixed Neocaridina Shrimp Assortment (HC016)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/mixed-neocaridina-shrimp-assortment/">Mixed Neocaridina Shrimp Assortment</a></h2>
+      <p class="product-card__desc">A live assortment of mixed Neocaridina shrimp, offered in several group sizes.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Shrimp tanks</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Heater</span>
+      <img src="../assets/images/products/hygger/mono-tube-aquarium-heater/01-primary.webp" alt="Hygger Mono Tube Aquarium Heater (HG326)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/mono-tube-aquarium-heater/">Mono Tube Aquarium Heater</a></h2>
+      <p class="product-card__desc">Tube-style heater offered in a wide range of outputs.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Lighting</span>
+      <img src="../assets/images/products/hygger/naturelite-aquarium-light/01-primary.jpg" alt="Hygger NatureLite Aquarium Light (HG248)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/naturelite-aquarium-light/">NatureLite Aquarium Light</a></h2>
+      <p class="product-card__desc">Lighting fixture family for freshwater displays.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Planted aquascapes</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Lighting</span>
+      <img src="../assets/images/products/hygger/planted-aquarium-lighting/01-primary.webp" alt="Hygger Planted Aquarium Lighting (HG957)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/planted-aquarium-lighting/">Planted Aquarium Lighting</a></h2>
+      <p class="product-card__desc">Overhead lighting family for freshwater planted aquariums.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Planted aquascapes</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Air pump</span>
+      <img src="../assets/images/products/hygger/powerview-portable-air-pump/01-primary.webp" alt="Hygger PowerView Portable Air Pump (HG309)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/powerview-portable-air-pump/">PowerView Portable Air Pump</a></h2>
+      <p class="product-card__desc">Rechargeable portable aeration unit.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Light bracket</span>
+      <img src="../assets/images/products/hygger/retractable-aquarium-light-bracket/01-primary.webp" alt="Hygger Retractable Aquarium Light Bracket (HGY0014)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/retractable-aquarium-light-bracket/">Retractable Aquarium Light Bracket</a></h2>
+      <p class="product-card__desc">Height-adjustable bracket for raising a compatible aquarium light.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Lighting</span>
+      <img src="../assets/images/products/hygger/slim-led-light/01-primary.webp" alt="Hygger Slim LED Light (HG128)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/slim-led-light/">Slim LED Light</a></h2>
+      <p class="product-card__desc">Slim full-spectrum aquarium light with adjustable output.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Planted aquascapes</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Nano Tanks</span>
+      <img src="../assets/images/products/hygger/small-aquarium-heater/01-primary.webp" alt="Hygger Small Aquarium Heater (HG097)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/small-aquarium-heater/">Small Aquarium Heater</a></h2>
+      <p class="product-card__desc">Adjustable aquarium heater offered in several wattages for smaller tanks.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Nano tanks</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Nano Tanks</span>
+      <img src="../assets/images/products/hygger/smart-aquarium-starter-kit/01-primary.webp" alt="Hygger Smart Aquarium Starter Kit (HG146)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/smart-aquarium-starter-kit/">Smart Aquarium Starter Kit</a></h2>
+      <p class="product-card__desc">Integrated small aquarium with lighting and circulation equipment.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Nano tanks</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Aquascaping</span>
+      <img src="../assets/images/products/hygger/hc009-spiral-bubble-counter/01-primary.webp" alt="Hygger HC009 Spiral Bubble Counter (HC009)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/hc009-spiral-bubble-counter/">Spiral Bubble Counter</a></h2>
+      <p class="product-card__desc">Visual indicator of CO2 bubble delivery.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Planted aquascapes</span>
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Lighting</span>
+      <img src="../assets/images/products/hygger/submersible-aquarium-led-light/01-primary.webp" alt="Hygger Submersible Aquarium LED Light (HG005)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/submersible-aquarium-led-light/">Submersible Aquarium LED Light</a></h2>
+      <p class="product-card__desc">Submersible LED fixture with natural and custom lighting modes.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Heater</span>
+      <img src="../assets/images/products/hygger/submersible-double-quartz-heater/01-primary.webp" alt="Hygger Submersible Double Quartz Heater (HG043)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/submersible-double-quartz-heater/">Submersible Double Quartz Heater</a></h2>
+      <p class="product-card__desc">Submersible double-quartz heater for larger aquariums.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Filtration</span>
+      <img src="../assets/images/products/hygger/sweeper-aquarium-clean-light/01-primary.webp" alt="Hygger Sweeper Aquarium Clean Light (HG191)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/sweeper-aquarium-clean-light/">Sweeper Aquarium Clean Light</a></h2>
+      <p class="product-card__desc">UV-C aquarium unit offered in several wattages for different tank sizes.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+
+      </div>
+    </div>
+  </article>
+</li>
+<li>
+  <article class="product-card">
+    <div class="product-card__media">
+      <span class="product-card__tag pill pill--light">Shrimp</span>
+      <img src="../assets/images/products/hygger/usb-electric-aquarium-sponge-filter/01-primary.webp" alt="Hygger USB Electric Aquarium Sponge Filter (HG176)" width="800" height="600" loading="lazy" decoding="async">
+    </div>
+    <div class="product-card__body">
+      <p class="product-card__brand">Hygger</p>
+      <h2 class="product-card__title"><a href="../products/usb-electric-aquarium-sponge-filter/">USB Electric Aquarium Sponge Filter</a></h2>
+      <p class="product-card__desc">Powered sponge filter that collects suspended debris.</p>
+      <div class="product-card__foot">
+        <span class="product-card__cta" aria-hidden="true">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="product-card__setups">Nano tanks · Shrimp tanks</span>
+      </div>
+    </div>
+  </article>
+</li>
     </ul>
     <div class="empty-state" id="catalog-empty" hidden>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8.5 11h5"/></svg>
@@ -113,7 +843,6 @@
     <noscript>
       <div class="notice">Search and filters need JavaScript. Browse by category instead:</div>
       <ul class="cat-pager mt-2"><li><a href="../categories/nano-aquariums/"><img src="../assets/images/photos/nano-cube-aquarium-thumb.webp" alt="" width="52" height="52">Nano Aquariums</a></li><li><a href="../categories/shrimp-tank-essentials/"><img src="../assets/images/photos/cherry-shrimp-carpet-thumb.webp" alt="" width="52" height="52">Shrimp Tank Essentials</a></li><li><a href="../categories/aquascaping-tools/"><img src="../assets/images/photos/planting-anubias-tweezers-thumb.webp" alt="" width="52" height="52">Aquascaping Tools</a></li><li><a href="../categories/filtration-maintenance/"><img src="../assets/images/photos/planted-tank-lily-pipes-thumb.webp" alt="" width="52" height="52">Filtration &amp; Maintenance</a></li><li><a href="../categories/lighting-equipment/"><img src="../assets/images/photos/planted-tank-led-pendants-thumb.webp" alt="" width="52" height="52">Lighting &amp; Equipment</a></li></ul>
-      <!-- catalog-links --><ul><li><a href="../products/8-gallon-fish-tank-kit/">8 Gallon Fish Tank Kit</a></li><li><a href="../products/smart-aquarium-starter-kit/">Smart Aquarium Starter Kit</a></li><li><a href="../products/aquarium-digital-mini-heater/">Aquarium Digital Mini Heater</a></li><li><a href="../products/aquarium-mini-clip-on-light/">Aquarium Mini Clip On Light</a></li><li><a href="../products/mini-pro-aquarium-plant-light/">Mini Pro Aquarium Plant Light</a></li><li><a href="../products/small-aquarium-heater/">Small Aquarium Heater</a></li><li><a href="../products/aquarium-mini-portable-heater/">Aquarium Mini Portable Heater</a></li><li><a href="../products/aquarium-biochemical-sponge-filter/">Aquarium Biochemical Sponge Filter</a></li><li><a href="../products/double-biochemical-sponge-filter/">Double Biochemical Sponge Filter</a></li><li><a href="../products/usb-electric-aquarium-sponge-filter/">USB Electric Aquarium Sponge Filter</a></li><li><a href="../products/minipro-clip-aquarium-air-pump/">MiniPro Clip Aquarium Air Pump</a></li><li><a href="../products/mini-air-pump/">Mini Air Pump</a></li><li><a href="../products/mixed-neocaridina-shrimp-assortment/">Mixed Neocaridina Shrimp Assortment</a></li><li><a href="../products/fish-tank-water-filter/">Fish Tank Water Filter</a></li><li><a href="../products/aquarium-aquascaping-tools-kit/">Aquarium Aquascaping Tools Kit</a></li><li><a href="../products/fish-tank-cleaner-tool-kit/">Fish Tank Cleaner Tool Kit</a></li><li><a href="../products/hc015-co2-spiral-diffuser/">CO2 Spiral Diffuser</a></li><li><a href="../products/hc009-spiral-bubble-counter/">Spiral Bubble Counter</a></li><li><a href="../products/co2-mini-regulator/">CO2 Mini Regulator</a></li><li><a href="../products/hang-on-back-canister-filter/">Hang-on-back Canister Filter</a></li><li><a href="../products/backpack-aquarium-filter/">Backpack Aquarium Filter</a></li><li><a href="../products/aquarium-gravel-cleaner/">Aquarium Gravel Cleaner</a></li><li><a href="../products/ceramic-blade-magnetic-cleaning-brush/">Ceramic Blade Magnetic Cleaning Brush</a></li><li><a href="../products/pinch-siphon-aquarium-water-changer/">Pinch Siphon Aquarium Water Changer</a></li><li><a href="../products/sweeper-aquarium-clean-light/">Sweeper Aquarium Clean Light</a></li><li><a href="../products/aquarium-cleaning-water-changer-kit/">Aquarium Cleaning Water Changer Kit</a></li><li><a href="../products/planted-aquarium-lighting/">Planted Aquarium Lighting</a></li><li><a href="../products/naturelite-aquarium-light/">NatureLite Aquarium Light</a></li><li><a href="../products/flex-clip-on-aquarium-light/">Flex Clip-On Aquarium Light</a></li><li><a href="../products/mono-tube-aquarium-heater/">Mono Tube Aquarium Heater</a></li><li><a href="../products/powerview-portable-air-pump/">PowerView Portable Air Pump</a></li><li><a href="../products/retractable-aquarium-light-bracket/">Retractable Aquarium Light Bracket</a></li><li><a href="../products/led-fish-tank-lights/">LED Fish Tank Lights</a></li><li><a href="../products/auto-on-off-led-aquarium-light/">Auto On Off LED Aquarium Light</a></li><li><a href="../products/submersible-double-quartz-heater/">Submersible Double Quartz Heater</a></li><li><a href="../products/ac-ultra-quiet-air-pump/">AC Ultra Quiet Air Pump</a></li><li><a href="../products/submersible-aquarium-led-light/">Submersible Aquarium LED Light</a></li><li><a href="../products/full-spectrum-clip-on-light/">Full Spectrum Clip On Light</a></li><li><a href="../products/etl-certification-aquarium-heater/">ETL Certification Aquarium Heater</a></li><li><a href="../products/slim-led-light/">Slim LED Light</a></li><li><a href="../products/cross-flow-wave-pump/">Cross-flow Wave Pump</a></li><li><a href="../products/aquarium-led-plant-light/">Aquarium LED Plant Light</a></li><li><a href="../products/dunker-pro-submersible-aquarium-led-light/">Dunker Pro Submersible Aquarium LED Light</a></li></ul><!-- /catalog-links -->
     </noscript>
   </div>
 </div>

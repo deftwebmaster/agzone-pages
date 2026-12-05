@@ -34,28 +34,39 @@ function normalizeProduct(p) {
   };
 }
 
+export function prepareCatalog(data) {
+  const categoryById = new Map(data.categories.map((c, i) => [c.id, { ...c, order: i }]));
+  const setupById = new Map(data.setups.map((s) => [s.id, s]));
+  const retailerById = new Map(data.retailers.map((r) => [r.id, r]));
+  const products = data.products.map((p) => ({ ...normalizeProduct(p), categoryData: categoryById.get(p.category) }));
+  const productBySlug = new Map(products.map((p) => [p.slug, p]));
+  return { ...data, products, categoryById, setupById, retailerById, productBySlug };
+}
+
+export function prepareGuides(data) {
+  const topicById = new Map(data.topics.map((t) => [t.id, t]));
+  const guideBySlug = new Map(data.guides.map((g) => [g.slug, {
+    ...g,
+    cover: g.cover ? String(g.cover).replace(/^\/+/, '') : g.cover
+  }]));
+  return { ...data, topicById, guideBySlug };
+}
+
 export function getCatalog() {
-  catalogPromise ??= getJSON('data/products.json').then((data) => {
-    const categoryById = new Map(data.categories.map((c, i) => [c.id, { ...c, order: i }]));
-    const setupById = new Map(data.setups.map((s) => [s.id, s]));
-    const retailerById = new Map(data.retailers.map((r) => [r.id, r]));
-    const products = data.products.map((p) => ({ ...normalizeProduct(p), categoryData: categoryById.get(p.category) }));
-    const productBySlug = new Map(products.map((p) => [p.slug, p]));
-    return { ...data, products, categoryById, setupById, retailerById, productBySlug };
-  });
+  catalogPromise ??= getJSON('data/products.json').then(prepareCatalog);
   return catalogPromise;
 }
 
 export function getGuides() {
-  guidesPromise ??= getJSON('data/guides.json').then((data) => {
-    const topicById = new Map(data.topics.map((t) => [t.id, t]));
-    const guideBySlug = new Map(data.guides.map((g) => [g.slug, {
-      ...g,
-      cover: g.cover ? String(g.cover).replace(/^\/+/, '') : g.cover
-    }]));
-    return { ...data, topicById, guideBySlug };
-  });
+  guidesPromise ??= getJSON('data/guides.json').then(prepareGuides);
   return guidesPromise;
+}
+
+export function compareFeatured(a, b, scoreDifference = 0) {
+  return Number(Boolean(a.demo)) - Number(Boolean(b.demo))
+    || Number(Boolean(b.featured)) - Number(Boolean(a.featured))
+    || scoreDifference
+    || a.name.localeCompare(b.name);
 }
 
 /* ---------- Search ---------- */
@@ -70,7 +81,7 @@ function productIndex(p, catalog) {
       name: normalise(p.name),
       brand: normalise(p.brand),
       tags: normalise((p.tags || []).join(' ')),
-      rest: normalise([p.categoryData?.name, p.summary, p.description, ...setups, ...(p.features || [])].join(' '))
+      rest: normalise([p.categoryData?.name, p.equipmentType, p.summary, p.description, ...setups, ...(p.features || [])].join(' '))
     });
   }
   return indexCache.get(p);

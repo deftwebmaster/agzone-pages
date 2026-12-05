@@ -5,6 +5,7 @@
   "name": "Aquarium LED Plant Light",
   "brand": "Hygger",
   "category": "lighting-equipment",
+  "equipmentType": "Lighting",
   "setups": [
     "nano",
     "planted"

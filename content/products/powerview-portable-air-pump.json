@@ -5,6 +5,7 @@
   "name": "PowerView Portable Air Pump",
   "brand": "Hygger",
   "category": "lighting-equipment",
+  "equipmentType": "Air pump",
   "setups": [],
   "featured": false,
   "summary": "Rechargeable portable aeration unit.",

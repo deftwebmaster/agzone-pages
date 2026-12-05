@@ -11,6 +11,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { parseHTML } from 'linkedom';
+import { productCard, guideCard } from '../assets/js/modules/cards.js';
+import { compareFeatured, prepareCatalog, prepareGuides } from '../assets/js/modules/data.js';
+import { renderProduct, productStructuredData } from '../assets/js/pages/product.js';
+import { renderGuide, guideStructuredData } from '../assets/js/pages/guide.js';
+import { renderFeaturedGuide } from '../assets/js/pages/guides.js';
+
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://aquagearzone.com';
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -106,6 +113,7 @@ function loadContent() {
       name: item.name,
       brand: item.brand,
       category: item.category,
+      ...(item.equipmentType && { equipmentType: item.equipmentType }),
       setups: item.setups || [],
       featured: Boolean(item.featured),
       summary: item.summary,
@@ -265,70 +273,65 @@ function writeGenerated(file, html) {
   return writeIfChanged(file, html);
 }
 
-function productPage(product, category) {
-  const og = ogFor(category?.photo, category?.photoAlt);
-  const description = `${product.summary} Specs, suitable setups, pros and limitations.`;
-  const title = `${product.name} — ${product.brand} | AquaGearZone`;
-  const features = (product.features || []).map((feature) => `<li>${esc(feature)}</li>`).join('');
+function relativePaths(html, prefix) {
+  return html.replace(/^[ \t]+$/gm, '').replace(/\b(href|src|srcset|data-image-src|data-image-srcset)="([^"]*)"/g, (attribute, name, value) => {
+    const relative = value.replace(/(^|,\s+)\/(?!\/)/g, `$1${prefix}`);
+    return relative === value ? attribute : `${name}="${relative}"`;
+  });
+}
+
+function structuredData(data) {
+  return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
+}
+
+function parseGuideBody(html) {
+  const { document } = parseHTML('<html><head></head><body></body></html>');
+  document.body.innerHTML = html;
+  return document.body;
+}
+
+function productPage(product, catalog, guides) {
+  const category = product.categoryData;
+  const og = ogFor(category.photo, category.photoAlt);
   return page({
-    title,
-    description,
+    title: `${product.name} — ${product.brand} | AquaGearZone`,
+    description: `${product.summary} Specs, suitable setups, pros and limitations.`,
     canonicalPath: `/products/${product.slug}/`,
     ogType: 'product',
     image: og.src,
     imageAlt: og.alt,
-    preload: `<link rel="preload" href="../../data/products.json" as="fetch" crossorigin>\n<link rel="preload" href="../../${mediaPath(product.image.src)}" as="image">`,
-    bodyAttrs: 'data-page="product" data-dynamic="true"',
+    bodyAttrs: 'data-page="product"',
+    jsonLd: structuredData(productStructuredData(product, category)),
     main: {
-      attrs: ` data-product-slug="${esc(product.slug)}"`,
-      html: `<div class="container"><div class="product-skeleton" aria-hidden="true"><div class="skeleton"></div><div class="skeleton"></div></div></div>
-<noscript><div class="container section">
-  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../products/">Products</a></li>${category ? `<li><a href="../../categories/${category.id}/">${esc(category.name)}</a></li>` : ''}<li><span aria-current="page">${esc(product.name)}</span></li></ol></nav>
-  <p class="product-info__brand">${esc(product.brand)}</p><h1>${esc(product.name)}</h1><p class="lead">${esc(product.description)}</p>
-  ${features ? `<ul>${features}</ul>` : ''}
-  <p class="notice">Enable JavaScript to see the full product page with specifications and retailer links.</p>
-</div></noscript>`
+      attrs: ` data-product-slug="${esc(product.slug)}" data-product-id="${esc(product.id)}" data-product-name="${esc(product.name)}" data-product-brand="${esc(product.brand)}" data-product-category="${esc(category.name)}"`,
+      html: relativePaths(renderProduct(product, catalog, guides), '../../')
     }
   });
 }
 
-function guidePage(guide, data) {
+function guidePage(guide, catalog, guides) {
   const og = ogFor(guide.photo, guide.photoAlt);
-  const title = `${guide.title} | AquaGearZone`;
-  const relatedProducts = guide.relatedProducts
-    .map((slug) => data.catalog.products.find((product) => product.slug === slug)).filter(Boolean);
-  const relatedGuides = guide.relatedGuides
-    .filter((slug) => slug !== guide.slug)
-    .map((slug) => data.guides.guides.find((item) => item.slug === slug)).filter(Boolean);
+  const topic = guides.topicById.get(guide.topic)?.name || '';
   return page({
-    title,
+    title: `${guide.title} | AquaGearZone`,
     description: guide.description,
     canonicalPath: `/guides/${guide.slug}/`,
     ogType: 'article',
     image: og.src,
     imageAlt: og.alt,
-    preload: `<link rel="preload" href="../../data/guides.json" as="fetch" crossorigin>`,
-    bodyAttrs: 'data-page="guide" data-dynamic="true"',
+    bodyAttrs: 'data-page="guide"',
+    jsonLd: structuredData(guideStructuredData(guide, topic)),
     main: {
-      attrs: ` data-guide-slug="${esc(guide.slug)}"`,
-      html: `<div class="container"><div class="product-skeleton" aria-hidden="true"><div class="skeleton"></div></div></div>
-<noscript><div class="container section">
-  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../guides/">Guides</a></li><li><span aria-current="page">${esc(guide.title)}</span></li></ol></nav>
-  <h1>${esc(guide.title)}</h1>
-  <p class="lead">${esc(guide.description)}</p>
-  <p class="notice">Enable JavaScript to read the full guide.</p>
-  ${relatedProducts.length ? `<h2>Gear in this guide</h2><ul>${productLinks(relatedProducts, '../../')}</ul>` : ''}
-  ${relatedGuides.length ? `<h2>Related guides</h2><ul>${relatedGuides.map((item) => `<li><a href="../../guides/${item.slug}/">${esc(item.title)}</a></li>`).join('')}</ul>` : ''}
-</div></noscript>`
+      attrs: ` data-guide-slug="${esc(guide.slug)}" data-guide-prerendered`,
+      html: relativePaths(renderGuide(guide, catalog, guides, parseGuideBody), '../../')
     }
   });
 }
 
-function productLinks(products, prefix, summaries = false) {
-  return products.map((product) => {
-    const summary = summaries ? ` — ${esc(product.summary)}` : '';
-    return `<li><a href="${prefix}products/${product.slug}/">${esc(product.name)}</a>${summary}</li>`;
-  }).join('');
+function gridCards(items, catalog, { prefix, headingLevel, eager = 0 }) {
+  const cards = [...items].sort(compareFeatured)
+    .map((product, i) => productCard(product, catalog, { headingLevel, eager: i < eager })).join('\n');
+  return relativePaths(cards, prefix);
 }
 
 function categoryPage(category, catalog, credits) {
@@ -341,7 +344,7 @@ function categoryPage(category, catalog, credits) {
     ? `<img src="../../assets/images/photos/${category.photo}-1200.webp" srcset="../../assets/images/photos/${category.photo}-480.webp 480w, ../../assets/images/photos/${category.photo}-800.webp 800w, ../../assets/images/photos/${category.photo}-1200.webp 1200w" sizes="100vw" alt="" fetchpriority="high" decoding="async">`
     : '';
   const creditHtml = credit ? `<p class="page-header__credit">Photo: ${esc(credit.author)}, ${esc(credit.license)}</p>` : '';
-  const noscript = productLinks(products, '../../', true);
+  const cards = gridCards(products, catalog, { prefix: '../../', headingLevel: 3, eager: 4 });
   const pager = others.map((item) => `<li><a href="../../categories/${item.id}/">${item.photo ? `<img src="../../assets/images/photos/${item.photo}-thumb.webp" alt="" width="52" height="52" loading="lazy">` : ''}${esc(item.name)}</a></li>`).join('');
   return page({
     title,
@@ -377,13 +380,12 @@ function categoryPage(category, catalog, credits) {
 <section class="section section--tight" aria-labelledby="cat-products-title">
   <div class="container">
     <div class="flex-between" style="margin-bottom:1.5rem">
-      <div><h2 id="cat-products-title" style="margin:0">${esc(category.name)} products</h2><p class="toolbar__count" id="category-count" aria-live="polite" style="margin-top:.25rem">Loading products…</p></div>
-      <div class="toolbar__sort"><label for="category-sort">Sort by</label><select class="select" id="category-sort"><option value="featured">Featured</option><option value="name-asc">Name: A–Z</option><option value="name-desc">Name: Z–A</option></select></div>
+      <div><h2 id="cat-products-title" style="margin:0">${esc(category.name)} products</h2><p class="toolbar__count" id="category-count" aria-live="polite" style="margin-top:.25rem"><strong>${products.length}</strong> product${products.length === 1 ? '' : 's'} in this category</p></div>
+      <div class="toolbar__sort"><label for="category-sort">Sort by</label><select class="select" id="category-sort" disabled><option value="featured">Featured</option><option value="name-asc">Name: A–Z</option><option value="name-desc">Name: Z–A</option></select></div>
     </div>
-    <ul class="product-grid" id="category-grid" aria-busy="true" aria-label="${esc(category.name)} products">
-      <li aria-hidden="true"><div class="skeleton skeleton-card"></div></li><li aria-hidden="true"><div class="skeleton skeleton-card"></div></li><li aria-hidden="true"><div class="skeleton skeleton-card"></div></li><li aria-hidden="true"><div class="skeleton skeleton-card"></div></li>
+    <ul class="product-grid" id="category-grid" aria-busy="false" aria-label="${esc(category.name)} products">
+      ${cards}
     </ul>
-    <noscript><ul>${noscript}</ul></noscript>
     <p class="mt-2"><a class="link-arrow" href="../../products/?category=${category.id}">Search and filter within ${esc(category.name.toLowerCase())}</a></p>
   </div>
 </section>
@@ -400,15 +402,15 @@ function categoryPage(category, catalog, credits) {
 function publishPages(data) {
   const creditsPath = path.join(root, 'data/image-credits.json');
   const credits = fs.existsSync(creditsPath) ? readJson(creditsPath) : { images: [] };
-  const categories = new Map(data.catalog.categories.map((category) => [category.id, category]));
+
   let written = 0;
   for (const product of data.catalog.products) {
     const file = path.join(root, 'products', product.slug, 'index.html');
-    if (writeGenerated(file, productPage(product, categories.get(product.category)))) written += 1;
+    if (writeGenerated(file, productPage(product, data.catalog, data.guides))) written += 1;
   }
   for (const guide of data.guides.guides) {
     const file = path.join(root, 'guides', guide.slug, 'index.html');
-    if (writeGenerated(file, guidePage(guide, data))) written += 1;
+    if (writeGenerated(file, guidePage(guide, data.catalog, data.guides))) written += 1;
   }
   for (const category of data.catalog.categories) {
     const file = path.join(root, 'categories', category.id, 'index.html');
@@ -417,31 +419,42 @@ function publishPages(data) {
   return written;
 }
 
-function updateCatalogFallbacks(catalog) {
-  const update = (file, links) => {
-    const html = fs.readFileSync(file, 'utf8');
-    writeIfChanged(file, html.replace(
-      /(<!-- catalog-links -->)[\s\S]*?(<!-- \/catalog-links -->)/,
-      () => `<!-- catalog-links --><ul>${links}</ul><!-- /catalog-links -->`
-    ));
-  };
-  update(path.join(root, 'products/index.html'), productLinks(catalog.products, '../'));
+function updateCatalogGrids(catalog) {
+  const file = path.join(root, 'products/index.html');
+  const html = fs.readFileSync(file, 'utf8');
+  const cards = gridCards(catalog.products, catalog, { prefix: '../', headingLevel: 2, eager: 3 });
+  writeIfChanged(file, html
+    .replace(/(<ul[^>]* id="catalog-grid"[^>]*>)[\s\S]*?\n    <\/ul>/,
+      (_, opening) => `${opening}\n${cards}\n    </ul>`)
+    .replace(/(<p[^>]* id="catalog-count"[^>]*>).*?<\/p>/,
+      (_, opening) => `${opening}Showing all <strong>${catalog.products.length}</strong> products</p>`));
+
   for (const category of catalog.categories) {
-    const products = catalog.products.filter((product) => product.category === category.id);
-    update(path.join(root, 'categories', category.id, 'index.html'), productLinks(products, '../../', true));
+    const file = path.join(root, 'categories', category.id, 'index.html');
+    const page = fs.readFileSync(file, 'utf8');
+    if (page.includes('agz:generated')) continue;
+    const items = catalog.products.filter((product) => product.category === category.id);
+    const cards = gridCards(items, catalog, { prefix: '../../', headingLevel: 3, eager: 4 });
+    writeIfChanged(file, page
+      .replace(/(<ul[^>]* id="category-grid"[^>]*>)[\s\S]*?\n    <\/ul>/,
+        (_, opening) => `${opening}\n${cards}\n    </ul>`)
+      .replace(/(<p[^>]* id="category-count"[^>]*>).*?<\/p>/,
+        (_, opening) => `${opening}<strong>${items.length}</strong> product${items.length === 1 ? '' : 's'} in this category</p>`));
   }
 }
 
 function updateGuideArchive(guides) {
   const file = path.join(root, 'guides/index.html');
+  const ordered = [...guides.guides].sort((a, b) => b.published.localeCompare(a.published));
+  const cards = relativePaths(ordered.map((guide) => guideCard(guide, guides)).join('\n'), '../');
   const html = fs.readFileSync(file, 'utf8');
-  const links = guides.map((guide) =>
-    `<li><a href="../guides/${guide.slug}/">${esc(guide.title)}</a></li>`
-  ).join('\n');
-  writeIfChanged(file, html.replace(
-    /(<!-- guide-links -->)[\s\S]*?(<!-- \/guide-links -->)/,
-    () => `<!-- guide-links -->\n${links}\n<!-- /guide-links -->`
-  ));
+  const featured = ordered.find((guide) => guide.featured) || ordered[0];
+  const feature = featured ? relativePaths(renderFeaturedGuide(featured, guides), '../') : '';
+  writeIfChanged(file, html
+    .replace(/(<!-- featured-guide -->)[\s\S]*?(<!-- \/featured-guide -->)/,
+      (_, start, end) => start + feature + end)
+    .replace(/(<!-- guide-links -->)[\s\S]*?(<!-- \/guide-links -->)/,
+      () => `<!-- guide-links -->\n${cards}\n<!-- /guide-links -->`));
 }
 
 function prune(dir, valid) {
@@ -488,9 +501,11 @@ const dataChanged = [
   writeIfChanged(path.join(root, 'data/products.json'), `${JSON.stringify(data.catalog, null, 2)}\n`),
   writeIfChanged(path.join(root, 'data/guides.json'), `${JSON.stringify(data.guides, null, 2)}\n`)
 ].filter(Boolean).length;
-const pages = publishPages(data);
-updateCatalogFallbacks(data.catalog);
-updateGuideArchive(data.guides.guides);
+const catalog = prepareCatalog(data.catalog);
+const guides = prepareGuides(data.guides);
+const pages = publishPages({ catalog, guides });
+updateCatalogGrids(catalog);
+updateGuideArchive(guides);
 prune('products', new Set(data.catalog.products.map((product) => product.slug)));
 prune('guides', new Set(data.guides.guides.map((guide) => guide.slug)));
 prune('categories', new Set(data.catalog.categories.map((category) => category.id)));

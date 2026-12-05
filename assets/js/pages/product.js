@@ -1,37 +1,24 @@
-/**
- * Product detail page. The page shell (/products/<slug>/index.html) holds the
- * static <head> metadata; everything in <main> is rendered from
- * data/products.json so product content is maintained in one place.
- *
- * Renders: breadcrumbs, gallery, summary, retailer box, overview/features,
- * specifications, suitable setups, pros & limitations, related guides and
- * related products. Injects Product + BreadcrumbList JSON-LD (no prices,
- * ratings or availability are ever emitted).
- */
-import { getCatalog, getGuides } from '../modules/data.js';
-import { productCard, guideCard, categoryUrl, productUrl } from '../modules/cards.js';
-import { esc, url, absoluteUrl, photoSrc, photoSrcset, pathSlug } from '../modules/site.js';
+import { productCard, guideCard, categoryUrl } from '../modules/cards.js';
+import { esc, url, absoluteUrl, photoSrc, photoSrcset } from '../modules/site.js';
 import { icons } from '../modules/icons.js';
 import { track, analyticsConfig } from '../modules/analytics.js';
 import { SITE_CONFIG } from '../config.js';
 
-export default async function initProduct() {
-  const main = document.querySelector('[data-product-slug]') || document.querySelector('main');
-  const slug = main?.dataset.productSlug || pathSlug('products');
-  let catalog, guides;
-  try {
-    [catalog, guides] = await Promise.all([getCatalog(), getGuides()]);
-  } catch (err) {
-    main.innerHTML = `<div class="container section"><div class="empty-state"><h1>Product unavailable</h1><p>We couldn't load this product right now. Please refresh, or <a href="${url('products/')}">browse the catalog</a>.</p></div></div>`;
-    return;
-  }
-  const p = catalog.productBySlug.get(slug);
-  if (p) document.title = `${p.name} — ${p.brand} | AquaGearZone`;
-  if (!p) {
-    main.innerHTML = `<div class="container section"><div class="empty-state"><h1>Product not found</h1><p>This product may have been renamed or removed. <a href="${url('products/')}">Browse all products</a>.</p></div></div>`;
-    return;
-  }
+/** Enhance the generated product page without replacing its content. */
+export default function initProduct() {
+  const main = document.querySelector('[data-product-slug]');
+  if (!main) return;
 
+  initGallery(main.querySelector('[data-gallery]'));
+  initSubnav(main.querySelector('.subnav'));
+
+  if (analyticsConfig.trackProductViews) {
+    const { productId, productName, productBrand, productCategory } = main.dataset;
+    track('view_item', { items: [{ item_id: productId, item_name: productName, item_brand: productBrand, item_category: productCategory }] });
+  }
+}
+
+export function renderProduct(p, catalog, guides) {
   const cat = p.categoryData;
   const images = buildImages(p);
   const relatedGuides = (p.relatedGuides || []).map((s) => guides.guideBySlug.get(s)).filter(Boolean);
@@ -43,7 +30,7 @@ export default async function initProduct() {
   const hasSetups = Boolean(fit || p.suitableFor?.length);
   const hasPros = Boolean(p.pros?.length);
 
-  main.innerHTML = `
+  return `
   <div class="container">
     <nav class="breadcrumbs" aria-label="Breadcrumb" style="margin-top:1.5rem">
       <ol>
@@ -139,13 +126,6 @@ export default async function initProduct() {
     </section>` : ''}
   </div>`;
 
-  initGallery(main.querySelector('[data-gallery]'), images);
-  initSubnav(main.querySelector('.subnav'));
-  injectStructuredData(p, cat, images);
-
-  if (analyticsConfig.trackProductViews) {
-    track('view_item', { items: [{ item_id: p.id, item_name: p.name, item_brand: p.brand, item_category: cat.name }] });
-  }
 }
 
 /* ---------- builders ---------- */
@@ -174,7 +154,7 @@ function galleryHTML(images) {
     </figure>
     <p class="gallery__caption" data-gallery-caption aria-live="polite">${esc(first.caption)}</p>
     ${multi ? `<ul class="gallery__thumbs" aria-label="Choose an image">
-      ${images.map((im, i) => `<li><button class="gallery__thumb" type="button" data-index="${i}" aria-label="Image ${i + 1} of ${images.length}: ${esc(im.alt || im.caption)}" ${i === 0 ? 'aria-current="true"' : ''}><img class="${im.srcset ? 'is-photo' : ''}" src="${im.thumb || im.src}" alt="" width="86" height="64" loading="lazy" decoding="async"></button></li>`).join('')}
+      ${images.map((im, i) => `<li><button class="gallery__thumb" type="button" data-index="${i}" data-image-src="${esc(im.src)}" data-image-srcset="${esc(im.srcset)}" data-image-alt="${esc(im.alt)}" data-image-caption="${esc(im.caption)}" data-image-label="${esc(im.label)}" aria-label="Image ${i + 1} of ${images.length}: ${esc(im.alt || im.caption)}" ${i === 0 ? 'aria-current="true"' : ''}><img class="${im.srcset ? 'is-photo' : ''}" src="${im.thumb || im.src}" alt="" width="86" height="64" loading="lazy" decoding="async"></button></li>`).join('')}
     </ul>` : ''}
   </div>`;
 }
@@ -219,12 +199,20 @@ function relatedProducts(p, catalog) {
 }
 
 /* ---------- interactions ---------- */
-function initGallery(root, images) {
-  if (!root || images.length < 2) return;
+function initGallery(root) {
+  if (!root) return;
   const main = root.querySelector('[data-gallery-main]');
   const caption = root.querySelector('[data-gallery-caption]');
   const label = root.querySelector('[data-gallery-label]');
   const thumbs = [...root.querySelectorAll('.gallery__thumb')];
+  if (thumbs.length < 2) return;
+  const images = thumbs.map(({ dataset }) => ({
+    src: dataset.imageSrc,
+    srcset: dataset.imageSrcset,
+    alt: dataset.imageAlt,
+    caption: dataset.imageCaption,
+    label: dataset.imageLabel
+  }));
   let index = 0;
 
   const show = (i, focusThumb = false) => {
@@ -280,11 +268,11 @@ function initSubnav(nav) {
   sections.forEach((s) => io.observe(s));
 }
 
-function injectStructuredData(p, cat, images) {
+export function productStructuredData(p, cat) {
   const origin = SITE_CONFIG.siteUrl;
   const pageUrl = absoluteUrl(`products/${p.slug}/`, origin);
   const imageUrls = [absoluteUrl(p.image.src, origin)];
-  const data = {
+  return {
     '@context': 'https://schema.org',
     '@graph': [
       {
@@ -312,10 +300,4 @@ function injectStructuredData(p, cat, images) {
       }
     ]
   };
-  const s = document.createElement('script');
-  s.type = 'application/ld+json';
-  s.textContent = JSON.stringify(data);
-  document.head.appendChild(s);
 }
-
-export { productUrl };

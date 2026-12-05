@@ -4,12 +4,12 @@
  * the URL (?q=&category=&setup=&sort=) so filtered views are shareable and
  * category links such as /products/?category=aquascaping-tools work.
  */
-import { getCatalog, scoreProduct } from '../modules/data.js';
+import { compareFeatured, getCatalog, scoreProduct } from '../modules/data.js';
 import { productCard } from '../modules/cards.js';
 import { esc, debounce } from '../modules/site.js';
 
 const SORTS = {
-  featured: (a, b) => (Number(Boolean(a.p.demo)) - Number(Boolean(b.p.demo))) || (b.p.featured - a.p.featured) || (b.score - a.score) || a.p.name.localeCompare(b.p.name),
+  featured: (a, b) => compareFeatured(a.p, b.p, b.score - a.score),
   relevance: (a, b) => (b.score - a.score) || (b.p.featured - a.p.featured) || a.p.name.localeCompare(b.p.name),
   'name-asc': (a, b) => a.p.name.localeCompare(b.p.name),
   'name-desc': (a, b) => b.p.name.localeCompare(a.p.name),
@@ -35,10 +35,8 @@ export default async function initCatalog() {
   let catalog;
   try {
     catalog = await getCatalog();
-  } catch (err) {
-    count.textContent = 'Products could not be loaded. Please refresh the page.';
-    grid.innerHTML = '';
-    console.error(err);
+  } catch {
+    count.textContent = 'Showing the full catalog. Refresh to try search and filters again.';
     return;
   }
 
@@ -49,8 +47,11 @@ export default async function initCatalog() {
     q: params.get('q') || '',
     categories: new Set(list(params.get('category')).filter((id) => catalog.categoryById.has(id))),
     setups: new Set(list(params.get('setup')).filter((id) => catalog.setupById.has(id))),
-    sort: SORTS[params.get('sort')] ? params.get('sort') : (params.get('q') ? 'relevance' : 'featured')
+    sort: Object.hasOwn(SORTS, params.get('sort')) ? params.get('sort') : (params.get('q') ? 'relevance' : 'featured')
   };
+  qInput.disabled = false;
+  sortSelect.disabled = false;
+  openBtn.disabled = false;
   qInput.value = state.q;
   if (state.sort === 'relevance' && !sortSelect.querySelector('[value="relevance"]')) addRelevanceOption();
   sortSelect.value = state.sort;
@@ -61,7 +62,7 @@ export default async function initCatalog() {
   setupBox.innerHTML = catalog.setups.map((s) => checkbox('setup', s.id, s.name, countBy('setup', s.id), state.setups.has(s.id))).join('');
 
   function checkbox(name, value, label, n, checked) {
-    return `<label class="check"><input type="checkbox" name="${name}" value="${esc(value)}" ${checked ? 'checked' : ''}><span>${esc(label)}</span><span class="count" aria-label="${n} products">${n}</span></label>`;
+    return `<label class="check"><input type="checkbox" name="${name}" value="${esc(value)}" ${checked ? 'checked' : ''}><span>${esc(label)}</span><span class="count" aria-hidden="true">${n}</span><span class="sr-only">, ${n} products</span></label>`;
   }
 
   function addRelevanceOption() {
@@ -72,7 +73,7 @@ export default async function initCatalog() {
   }
 
   // ---- Render ----
-  function render() {
+  function render({ keepInitialGrid = false } = {}) {
     const results = catalog.products
       .map((p) => ({ p, score: scoreProduct(p, state.q, catalog) }))
       .filter(({ p, score }) => score > 0
@@ -80,7 +81,7 @@ export default async function initCatalog() {
         && (!state.setups.size || [...state.setups].every((s) => p.setups?.includes(s))))
       .sort(SORTS[state.sort] || SORTS.featured);
 
-    grid.innerHTML = results.map(({ p }) => productCard(p, catalog, { headingLevel: 2 })).join('');
+    if (!keepInitialGrid) grid.innerHTML = results.map(({ p }) => productCard(p, catalog, { headingLevel: 2 })).join('');
     grid.setAttribute('aria-busy', 'false');
     grid.hidden = results.length === 0;
     empty.hidden = results.length !== 0;
@@ -198,5 +199,6 @@ export default async function initCatalog() {
   });
   window.matchMedia('(min-width: 901px)').addEventListener('change', (e) => { if (e.matches) setDrawer(false); });
 
-  render();
+  render({ keepInitialGrid: Boolean(grid.querySelector('.product-card'))
+    && !state.q && !state.categories.size && !state.setups.size && state.sort === 'featured' });
 }
